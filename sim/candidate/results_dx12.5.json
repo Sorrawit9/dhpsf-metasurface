@@ -1,0 +1,41 @@
+[
+  {
+    "kind": "bare",
+    "width_x_nm": 0,
+    "width_y_nm": 0,
+    "grid_nm": 12.5,
+    "transmission": 0.9644711024307129,
+    "reflection": 0.03552909936399971,
+    "energy_balance": 1.0000002017947125,
+    "phase_relative_bare_deg": -0.0,
+    "amplitude_relative_bare": 1.0,
+    "runtime_s": 0,
+    "final_max_e": 2.9057744654892304e-07
+  },
+  {
+    "kind": "pillar",
+    "width_x_nm": 75,
+    "width_y_nm": 250,
+    "grid_nm": 12.5,
+    "transmission": 0.973982898004314,
+    "reflection": 0.026028083876361723,
+    "energy_balance": 1.0000109818806757,
+    "phase_relative_bare_deg": 70.1279966254861,
+    "amplitude_relative_bare": 1.00489912425457,
+    "runtime_s": 11.263056099996902,
+    "final_max_e": 0.002864142879843712
+  },
+  {
+    "kind": "pillar",
+    "width_x_nm": 250,
+    "width_y_nm": 75,
+    "grid_nm": 12.5,
+    "transmission": 0.9782651942213925,
+    "reflection": 0.021861288580316846,
+    "energy_balance": 1.0001264828017093,
+    "phase_relative_bare_deg": 179.01355337326623,
+    "amplitude_relative_bare": 1.0071067395363025,
+    "runtime_s": 12.452523599989945,
+    "final_max_e": 0.017908800393342972
+  }
+]

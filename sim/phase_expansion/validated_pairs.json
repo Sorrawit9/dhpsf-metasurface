@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "pillar",
+    "width_x_nm": 250.0,
+    "width_y_nm": 137.5,
+    "grid_nm": 12.5,
+    "duration_fs": 2200.0,
+    "transmission": 0.9988769734814842,
+    "reflection": 0.0022676751634749586,
+    "energy_balance": 1.0011446486449591,
+    "phase_relative_bare_deg": -32.051277332880474,
+    "amplitude_relative_bare": 1.0176796517208098,
+    "runtime_s": 132.352304,
+    "final_max_e": 0.013276493176817894,
+    "phase_drift_from_800fs_deg": -0.34778727591328057,
+    "previous_800fs": {
+      "kind": "pillar",
+      "width_x_nm": 250.0,
+      "width_y_nm": 137.5,
+      "grid_nm": 12.5,
+      "transmission": 1.015513580996574,
+      "reflection": 0.0028399904140430994,
+      "energy_balance": 1.018353571410617,
+      "phase_relative_bare_deg": -31.703490056967198,
+      "amplitude_relative_bare": 1.0261186563699363,
+      "runtime_s": 48.79973079999945,
+      "final_max_e": 0.08283095806837082
+    }
+  }
+]

@@ -1,0 +1,27 @@
+FORWARD diagnostic_ids00_02_09 flat_control
+FORWARD diagnostic_ids00_02_09 defocus
+FORWARD diagnostic_ids00_02_09 astigmatism
+diagnostic_partial_B flat_control LCP LCP 3.4415 nm
+diagnostic_partial_B flat_control LP LCP 17.1510 nm
+diagnostic_partial_B flat_control LP RCP 10.6116 nm
+diagnostic_partial_B flat_control RCP RCP 3.8838 nm
+diagnostic_partial_B defocus LCP LCP 6.0608 nm
+diagnostic_partial_B defocus LP LCP 19.3432 nm
+diagnostic_partial_B defocus LP RCP 10.9420 nm
+diagnostic_partial_B defocus RCP RCP 5.2828 nm
+diagnostic_partial_B astigmatism LCP LCP 6.6901 nm
+diagnostic_partial_B astigmatism LP LCP 17.6557 nm
+diagnostic_partial_B astigmatism LP RCP 11.4555 nm
+diagnostic_partial_B astigmatism RCP RCP 6.4869 nm
+diagnostic_partial_C flat_control LCP LCP 0.0000 nm
+diagnostic_partial_C flat_control LP LCP 0.0000 nm
+diagnostic_partial_C flat_control LP RCP 0.0000 nm
+diagnostic_partial_C flat_control RCP RCP 0.0000 nm
+diagnostic_partial_C defocus LCP LCP 4.5204 nm
+diagnostic_partial_C defocus LP LCP 5.0320 nm
+diagnostic_partial_C defocus LP RCP 4.2490 nm
+diagnostic_partial_C defocus RCP RCP 4.1973 nm
+diagnostic_partial_C astigmatism LCP LCP 6.0002 nm
+diagnostic_partial_C astigmatism LP LCP 6.2163 nm
+diagnostic_partial_C astigmatism LP RCP 5.4236 nm
+diagnostic_partial_C astigmatism RCP RCP 5.2957 nm

@@ -1,0 +1,40 @@
+{
+  "pillar_count": 41073,
+  "accepted_2x2_sites": [
+    "edge_left",
+    "edge_right",
+    "edge_top"
+  ],
+  "new_changes": [
+    {
+      "site": "edge_left",
+      "x_um": -36.05,
+      "y_um": 4.8999999999999995,
+      "old_width_nm": 137.5,
+      "old_length_nm": 250.0,
+      "new_width_nm": 62.5,
+      "new_length_nm": 262.5
+    },
+    {
+      "site": "edge_top",
+      "x_um": 2.8,
+      "y_um": 36.4,
+      "old_width_nm": 137.5,
+      "old_length_nm": 250.0,
+      "new_width_nm": 62.5,
+      "new_length_nm": 262.5
+    },
+    {
+      "site": "edge_right",
+      "x_um": 33.949999999999996,
+      "y_um": 5.25,
+      "old_width_nm": 137.5,
+      "old_length_nm": 250.0,
+      "new_width_nm": 62.5,
+      "new_length_nm": 262.5
+    }
+  ],
+  "rejected_recent_sites": [],
+  "previous_three_changes_preserved": true,
+  "status": "Sparse periodic 2x2 screening for recent three edge repairs. Previous center/middle repairs still have pair-only evidence. Not full-lens validation."
+}

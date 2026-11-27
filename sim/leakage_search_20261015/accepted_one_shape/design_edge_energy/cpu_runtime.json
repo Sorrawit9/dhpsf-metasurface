@@ -1,0 +1,13 @@
+{
+  "pid": 15204,
+  "physical_cores_reported": 20,
+  "logical_cpus_reported": 20,
+  "allowed_cpu_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "affinity_verified": true,
+  "note": "On this host physical/logical counts are both 20; the four selected CPU IDs represent four cores. Affinity is enforced before importing JAX."
+}

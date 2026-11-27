@@ -1,0 +1,18 @@
+{
+  "n": 2.2,
+  "width_nm": 100,
+  "length_nm": 225,
+  "grid_nm": 8.333333333333334,
+  "duration_fs": 800,
+  "transmission": 1.0014764501387057,
+  "reflection": 0.0011722531954972083,
+  "energy_balance": 1.0026487033342029,
+  "energy_error": 0.002648703334202862,
+  "cross_power": 1.0002584456047467,
+  "co_power": 0.001218004533959309,
+  "converted_phase_deg": 127.63190780811908,
+  "retardance_deg": -176.0059356689453,
+  "final_max_e": 0.09805598109960556,
+  "raw_power_overshoot": true,
+  "legacy_absolute_tail_gate": false
+}

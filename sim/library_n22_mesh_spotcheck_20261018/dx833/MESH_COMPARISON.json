@@ -1,0 +1,48 @@
+{
+  "status": "COMPLETE_REPRESENTATIVE_MESH_COMPARISON",
+  "checks": [
+    {
+      "shape_nm": [
+        75,
+        250
+      ],
+      "max_mesh_power_change": 0.001673152755308438,
+      "max_mesh_phase_change_deg": 0.9836804531811936,
+      "fine_time_check": {
+        "max_power_change": 0.004673560122699261,
+        "max_diagonal_phase_change_deg": 0.1311143293432906,
+        "axis_energy_gate": true,
+        "passed": true
+      },
+      "fine_energy_error": 0.0013580806553818991,
+      "fine_raw_overshoot": false,
+      "coarse_conversion": 0.9684959275047367,
+      "fine_conversion": 0.9700942975670717,
+      "representative_mesh_gate_passed": true
+    },
+    {
+      "shape_nm": [
+        125,
+        200
+      ],
+      "max_mesh_power_change": 0.006016028674620366,
+      "max_mesh_phase_change_deg": 1.6040089471163412,
+      "fine_time_check": {
+        "max_power_change": 0.0007926049755124787,
+        "max_diagonal_phase_change_deg": 0.04300877117594837,
+        "axis_energy_gate": true,
+        "passed": true
+      },
+      "fine_energy_error": 0.00015149321008434136,
+      "fine_raw_overshoot": false,
+      "coarse_conversion": 0.7982462089625174,
+      "fine_conversion": 0.8042622376371377,
+      "representative_mesh_gate_passed": true
+    }
+  ],
+  "criteria": {
+    "max_mesh_power_change": 0.02,
+    "max_mesh_phase_change_deg": 5
+  },
+  "limitation": "Two representative shapes only; not all-nine convergence or asymptotic convergence proof."
+}

@@ -1,0 +1,60 @@
+{
+  "jones_real": [
+    [
+      -0.4793749860544662,
+      -0.0006072018679975206
+    ],
+    [
+      -0.0009722580251509208,
+      -0.24477725464726185
+    ]
+  ],
+  "jones_imag": [
+    [
+      0.8761822541001886,
+      0.006424509689311101
+    ],
+    [
+      0.00639542386755094,
+      -0.9629657105859113
+    ]
+  ],
+  "transmission_x": 0.9975375663869201,
+  "transmission_y": 0.9872605071757359,
+  "reflection_x": 0.002473822180906623,
+  "reflection_y": 0.017214273382048045,
+  "energy_x": 1.0000113885678268,
+  "energy_y": 1.0044747805577838,
+  "max_axis_energy_error": 0.004474780557783831,
+  "amplitude_x": 0.9987470749167715,
+  "amplitude_y": 0.9935888808540883,
+  "phase_x_deg": 118.68385809113909,
+  "phase_y_deg": -104.26202327929504,
+  "cross_plus_to_minus": 0.8594683776858182,
+  "cross_minus_to_plus": 0.8593657108043744,
+  "co_plus": 0.13297668340016694,
+  "co_minus": 0.1329873016722958,
+  "cross_power_mean": 0.8594170442450964,
+  "phase_mod_pi_deg": 97.66841740783363,
+  "off_diagonal_power_max": 4.184673211311059e-05,
+  "raw_power_overshoot": false,
+  "duration_fs": 1600,
+  "final_max_e_x": 0.0004542296228464693,
+  "final_max_e_y": 0.10713586211204529,
+  "width_nm": 100,
+  "length_nm": 200,
+  "n": 2.2,
+  "grid_nm": 12.5,
+  "height_nm": 1000,
+  "pitch_nm": 350,
+  "temporal_check": {
+    "max_power_change": 0.0057740766750888906,
+    "max_diagonal_phase_change_deg": 0.0530728957683948,
+    "axis_energy_gate": false,
+    "passed": false
+  },
+  "accepted_for_trial": false,
+  "mesh_verified_full_jones": false,
+  "legacy_absolute_tail_gate": false,
+  "status": "NEEDS_MORE_VALIDATION"
+}

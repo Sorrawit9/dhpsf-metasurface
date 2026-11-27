@@ -1,0 +1,3 @@
+BUILD dx=12.5 nm grid=(1, 28, 28, 280) steps=279852
+BUILD dx=12.5 nm grid=(1, 28, 28, 280) steps=279852
+n2.250_id05 x 200 fs

@@ -1,0 +1,52 @@
+{
+  "status": "COMPLETE_ROTATION_TRIAL",
+  "shape_nm": [
+    100,
+    225
+  ],
+  "grid_nm": 12.5,
+  "checks": [
+    {
+      "angle_deg": 0,
+      "grid_nm": 12.5,
+      "converted_power": 0.9926734633513838,
+      "max_rotation_cross_power_error": 0.0,
+      "max_rotation_cross_phase_error_deg": 0.0,
+      "matrix_relative_error": 0.0,
+      "time_usable": true,
+      "formula_agrees_at_declared_tolerance": null
+    },
+    {
+      "angle_deg": 90,
+      "grid_nm": 12.5,
+      "converted_power": 0.9926733429459286,
+      "max_rotation_cross_power_error": 1.2040545571689876e-07,
+      "max_rotation_cross_phase_error_deg": 6.147421578511524e-07,
+      "matrix_relative_error": 7.955599891183731e-08,
+      "time_usable": true,
+      "formula_agrees_at_declared_tolerance": true
+    },
+    {
+      "angle_deg": 45,
+      "grid_nm": 12.5,
+      "converted_power": 0.9745859703330646,
+      "max_rotation_cross_power_error": 0.0180874971058963,
+      "max_rotation_cross_phase_error_deg": 2.5082517199834378,
+      "matrix_relative_error": 0.08268053617097951,
+      "time_usable": true,
+      "formula_agrees_at_declared_tolerance": true
+    }
+  ],
+  "criteria": {
+    "max_power_error": 0.02,
+    "max_cross_phase_error_deg": 5
+  },
+  "limitations": [
+    "One geometry only.",
+    "0deg is the baseline, not an independent formula check.",
+    "90deg tests square-lattice rotational symmetry.",
+    "45deg changes orientation relative to a fixed square lattice.",
+    "Binary staircase mesh: two-grid comparison required; not conformal subpixel.",
+    "No new-post neighbor or whole-chip validation."
+  ]
+}

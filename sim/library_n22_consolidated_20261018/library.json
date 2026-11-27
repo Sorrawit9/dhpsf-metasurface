@@ -1,0 +1,559 @@
+{
+  "status": "TIME_SCREENED_TRIAL_NOT_MESH_VALIDATED",
+  "entries": [
+    {
+      "jones_real": [
+        [
+          -0.6647104585233169,
+          4.53688785225098e-17
+        ],
+        [
+          1.4017405617362606e-16,
+          0.5554226034161932
+        ]
+      ],
+      "jones_imag": [
+        [
+          0.7465957941031567,
+          -5.428617039908882e-17
+        ],
+        [
+          1.6324969483679407e-16,
+          -0.8288308670168245
+        ]
+      ],
+      "transmission_x": 0.9992452734428016,
+      "transmission_y": 0.9954548745054825,
+      "reflection_x": 0.0007559000423967247,
+      "reflection_y": 0.002071057870453501,
+      "energy_x": 1.0000011734851983,
+      "energy_y": 0.997525932375936,
+      "max_axis_energy_error": 0.0024740676240639914,
+      "amplitude_x": 0.9996225654929971,
+      "amplitude_y": 0.9977248490969256,
+      "phase_x_deg": 131.67936708372105,
+      "phase_y_deg": -56.17286141455538,
+      "cross_plus_to_minus": 0.9926734633513842,
+      "cross_minus_to_plus": 0.9926734633513835,
+      "co_plus": 0.004676610622757979,
+      "co_minus": 0.004676610622757988,
+      "cross_power_mean": 0.9926734633513838,
+      "phase_mod_pi_deg": 127.75698895717242,
+      "off_diagonal_power_max": 4.629922888847326e-32,
+      "raw_power_overshoot": false,
+      "duration_fs": 1600,
+      "tail_x": 1.9820981833618134e-06,
+      "tail_y": 0.09742585569620132,
+      "width_nm": 100,
+      "length_nm": 225,
+      "n": 2.2,
+      "grid_nm": 12.5,
+      "temporal_check": {
+        "max_power_change": 0.0005577181657404617,
+        "max_diagonal_phase_change_deg": 0.23589789404996964,
+        "axis_energy_gate": true,
+        "passed": true
+      },
+      "accepted_for_trial": true,
+      "source_folder": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\library_n22_yee_fulljones_20261016\\100x225",
+      "source_durations_fs": [
+        800,
+        1600
+      ]
+    },
+    {
+      "jones_real": [
+        [
+          0.3515274268362307,
+          1.8147577330781155e-16
+        ],
+        [
+          -8.917300276635551e-18,
+          -0.9898343044249762
+        ]
+      ],
+      "jones_imag": [
+        [
+          0.9225604114369358,
+          -2.171449917636025e-16
+        ],
+        [
+          -9.965509995880167e-17,
+          -0.014018941484133192
+        ]
+      ],
+      "transmission_x": 0.9746892445687897,
+      "transmission_y": 0.9799684809368124,
+      "reflection_x": 0.02530937473023227,
+      "reflection_y": 0.0200185652572737,
+      "energy_x": 0.999998619299022,
+      "energy_y": 0.9999870461940862,
+      "max_axis_energy_error": 1.2953805913817895e-05,
+      "amplitude_x": 0.9872635132368611,
+      "amplitude_y": 0.9899335740022216,
+      "phase_x_deg": 69.1414288514129,
+      "phase_y_deg": -179.18857885885723,
+      "cross_plus_to_minus": 0.6691080446025277,
+      "cross_minus_to_plus": 0.6691080446025272,
+      "co_plus": 0.30822081815027325,
+      "co_minus": 0.30822081815027313,
+      "cross_power_mean": 0.6691080446025275,
+      "phase_mod_pi_deg": 34.92391090248697,
+      "off_diagonal_power_max": 8.00854037456832e-32,
+      "raw_power_overshoot": false,
+      "duration_fs": 1600,
+      "tail_x": 1.215686097566504e-06,
+      "tail_y": 5.694118044630159e-06,
+      "width_nm": 75,
+      "length_nm": 200,
+      "n": 2.2,
+      "grid_nm": 12.5,
+      "temporal_check": {
+        "max_power_change": 2.9681527406899555e-05,
+        "max_diagonal_phase_change_deg": 0.0006683724807032831,
+        "axis_energy_gate": true,
+        "passed": true
+      },
+      "accepted_for_trial": true,
+      "source_folder": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\library_n22_yee_fulljones_20261016\\75x200",
+      "source_durations_fs": [
+        800,
+        1600
+      ]
+    },
+    {
+      "jones_real": [
+        [
+          0.2391077229778432,
+          -2.7143130480715315e-17
+        ],
+        [
+          2.268445758929733e-17,
+          -0.7877367263941677
+        ]
+      ],
+      "jones_imag": [
+        [
+          0.9594992721403782,
+          -2.268447710433587e-17
+        ],
+        [
+          -2.7143109075154608e-17,
+          -0.5892286281423107
+        ]
+      ],
+      "transmission_x": 0.9778113564255643,
+      "transmission_y": 0.9677195263326694,
+      "reflection_x": 0.022183122540652935,
+      "reflection_y": 0.032520988210202766,
+      "energy_x": 0.9999944789662172,
+      "energy_y": 1.000240514542872,
+      "max_axis_energy_error": 0.0002405145428721056,
+      "amplitude_x": 0.9888434438401079,
+      "amplitude_y": 0.9837273638222479,
+      "phase_x_deg": 76.00687664107205,
+      "phase_y_deg": -143.20343877599814,
+      "cross_plus_to_minus": 0.8632419080800335,
+      "cross_minus_to_plus": 0.8632419080800335,
+      "co_plus": 0.10952353329908325,
+      "co_minus": 0.10952353329908321,
+      "cross_power_mean": 0.8632419080800335,
+      "phase_mod_pi_deg": 56.45464911274703,
+      "off_diagonal_power_max": 1.2513350337902754e-33,
+      "raw_power_overshoot": false,
+      "duration_fs": 1600,
+      "tail_x": 1.1081848469984834e-06,
+      "tail_y": 0.009523741900920868,
+      "width_nm": 75,
+      "length_nm": 225,
+      "n": 2.2,
+      "grid_nm": 12.5,
+      "temporal_check": {
+        "max_power_change": 0.00012110563413458841,
+        "max_diagonal_phase_change_deg": 0.028125151487188305,
+        "axis_energy_gate": true,
+        "passed": true
+      },
+      "accepted_for_trial": true,
+      "source_folder": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\library_n22_yee_fulljones_20261016\\75x225",
+      "source_durations_fs": [
+        800,
+        1600
+      ]
+    },
+    {
+      "jones_real": [
+        [
+          0.12662091906166012,
+          0.0
+        ],
+        [
+          -1.5394145661951172e-16,
+          -0.3339596893648102
+        ]
+      ],
+      "jones_imag": [
+        [
+          0.9824014319616318,
+          0.0
+        ],
+        [
+          -3.645163633306845e-17,
+          -0.9311944535796313
+        ]
+      ],
+      "transmission_x": 0.981145430664284,
+      "transmission_y": 0.9786521844981086,
+      "reflection_x": 0.018851073330034378,
+      "reflection_y": 0.019971150574954976,
+      "energy_x": 0.9999965039943183,
+      "energy_y": 0.9986233350730637,
+      "max_axis_energy_error": 0.001376664926936333,
+      "amplitude_x": 0.9905278545625479,
+      "amplitude_y": 0.9892685098081858,
+      "phase_x_deg": 82.65568407039399,
+      "phase_y_deg": -109.72965226223889,
+      "cross_plus_to_minus": 0.9684959275047365,
+      "cross_minus_to_plus": 0.9684959275047369,
+      "co_plus": 0.011402880076459277,
+      "co_minus": 0.011402880076459263,
+      "cross_power_mean": 0.9684959275047367,
+      "phase_mod_pi_deg": 76.46697045947948,
+      "off_diagonal_power_max": 2.5026693857495284e-32,
+      "raw_power_overshoot": false,
+      "duration_fs": 6400,
+      "tail_x": 1.102486862691876e-06,
+      "tail_y": 0.0525069497525692,
+      "width_nm": 75,
+      "length_nm": 250,
+      "n": 2.2,
+      "grid_nm": 12.5,
+      "temporal_check": {
+        "max_power_change": 0.0034174540296014744,
+        "max_diagonal_phase_change_deg": 0.05758324147922167,
+        "axis_energy_gate": true,
+        "passed": true
+      },
+      "accepted_for_trial": true,
+      "source_folder": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\library_n22_time_extension_20261018\\75x250",
+      "source_durations_fs": [
+        3200,
+        6400
+      ]
+    },
+    {
+      "jones_real": [
+        [
+          -0.49404493944969885,
+          -5.428604637859963e-17
+        ],
+        [
+          2.1395477134337775e-16,
+          -0.29168359014156714
+        ]
+      ],
+      "jones_imag": [
+        [
+          0.8681866012912796,
+          -4.5368774874187086e-17
+        ],
+        [
+          1.85292575857672e-16,
+          -0.9474230637754968
+        ]
+      ],
+      "transmission_x": 0.9978283768575597,
+      "transmission_y": 0.9826897785316231,
+      "reflection_x": 0.0021953988575357897,
+      "reflection_y": 0.01730313033056725,
+      "energy_x": 1.0000237757150954,
+      "energy_y": 0.9999929088621904,
+      "max_axis_energy_error": 2.377571509537546e-05,
+      "amplitude_x": 0.9989135982944469,
+      "amplitude_y": 0.9913071060633142,
+      "phase_x_deg": 119.64220749684657,
+      "phase_y_deg": -107.11205394366335,
+      "cross_plus_to_minus": 0.834347142894425,
+      "cross_minus_to_plus": 0.8343471428944246,
+      "co_plus": 0.1559119348001663,
+      "co_minus": 0.1559119348001664,
+      "cross_power_mean": 0.8343471428944248,
+      "phase_mod_pi_deg": 96.35973434200871,
+      "off_diagonal_power_max": 8.010998284856818e-32,
+      "raw_power_overshoot": false,
+      "duration_fs": 6400,
+      "tail_x": 1.0544000588197378e-06,
+      "tail_y": 0.004299625288695097,
+      "width_nm": 100,
+      "length_nm": 200,
+      "n": 2.2,
+      "grid_nm": 12.5,
+      "temporal_check": {
+        "max_power_change": 0.000756500236044011,
+        "max_diagonal_phase_change_deg": 0.07191201739425424,
+        "axis_energy_gate": true,
+        "passed": true
+      },
+      "accepted_for_trial": true,
+      "source_folder": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\library_n22_time_extension_20261018\\100x200",
+      "source_durations_fs": [
+        3200,
+        6400
+      ]
+    },
+    {
+      "jones_real": [
+        [
+          -0.7997418938728943,
+          -1.8147653332810856e-16
+        ],
+        [
+          -5.428622162175403e-17,
+          0.7600127067000949
+        ]
+      ],
+      "jones_imag": [
+        [
+          0.5988287504582542,
+          2.1714590116653892e-16
+        ],
+        [
+          -4.536891807980404e-17,
+          -0.46604367277470954
+        ]
+      ],
+      "transmission_x": 0.9981829691907976,
+      "transmission_y": 0.7948160192789451,
+      "reflection_x": 0.0018131998065206018,
+      "reflection_y": 0.20429193470199916,
+      "energy_x": 0.9999961689973182,
+      "energy_y": 0.9991079539809442,
+      "max_axis_energy_error": 0.0008920460190557922,
+      "amplitude_x": 0.999091071519908,
+      "amplitude_y": 0.8915245477713696,
+      "phase_x_deg": 143.17495621703583,
+      "phase_y_deg": -31.51683834742317,
+      "cross_plus_to_minus": 0.891696922942662,
+      "cross_minus_to_plus": 0.891696922942662,
+      "co_plus": 0.004802571292209078,
+      "co_minus": 0.004802571292209086,
+      "cross_power_mean": 0.891696922942662,
+      "phase_mod_pi_deg": 145.67794608199443,
+      "off_diagonal_power_max": 8.008607454221638e-32,
+      "raw_power_overshoot": false,
+      "duration_fs": 1600,
+      "tail_x": 1.916402425194974e-06,
+      "tail_y": 0.02550717629492283,
+      "width_nm": 100,
+      "length_nm": 250,
+      "n": 2.2,
+      "grid_nm": 12.5,
+      "temporal_check": {
+        "max_power_change": 0.002930937543155765,
+        "max_diagonal_phase_change_deg": 0.0541698355157223,
+        "axis_energy_gate": true,
+        "passed": true
+      },
+      "accepted_for_trial": true,
+      "source_folder": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\library_n22_yee_fulljones_20261016\\100x250",
+      "source_durations_fs": [
+        800,
+        1600
+      ]
+    },
+    {
+      "jones_real": [
+        [
+          -0.9605376663922669,
+          -2.7534455030585404e-17
+        ],
+        [
+          3.64516233819182e-17,
+          0.7863641886482344
+        ]
+      ],
+      "jones_imag": [
+        [
+          -0.23598084480625675,
+          2.5359765444389447e-16
+        ],
+        [
+          -1.5394140192460267e-16,
+          -0.6119046997371801
+        ]
+      ],
+      "transmission_x": 0.9783195676737768,
+      "transmission_y": 0.9927959987488443,
+      "reflection_x": 0.021676819491997203,
+      "reflection_y": 0.007386025412938585,
+      "energy_x": 0.999996387165774,
+      "energy_y": 1.000182024161783,
+      "max_axis_energy_error": 0.00018202416178292324,
+      "amplitude_x": 0.9891003830116418,
+      "amplitude_y": 0.9963914886975123,
+      "phase_x_deg": -166.19717795691182,
+      "phase_y_deg": -37.888060997618965,
+      "cross_plus_to_minus": 0.7982462089625176,
+      "cross_minus_to_plus": 0.7982462089625172,
+      "co_plus": 0.18731157424879288,
+      "co_minus": 0.18731157424879274,
+      "cross_power_mean": 0.7982462089625174,
+      "phase_mod_pi_deg": 167.8554628409197,
+      "off_diagonal_power_max": 6.506991655327624e-32,
+      "raw_power_overshoot": false,
+      "duration_fs": 6400,
+      "tail_x": 1.0167044592890306e-06,
+      "tail_y": 0.0020181473810225725,
+      "width_nm": 125,
+      "length_nm": 200,
+      "n": 2.2,
+      "grid_nm": 12.5,
+      "temporal_check": {
+        "max_power_change": 0.0014004696252050142,
+        "max_diagonal_phase_change_deg": 0.027948099051371855,
+        "axis_energy_gate": true,
+        "passed": true
+      },
+      "accepted_for_trial": true,
+      "source_folder": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\library_n22_time_extension_20261018\\125x200",
+      "source_durations_fs": [
+        3200,
+        6400
+      ]
+    },
+    {
+      "jones_real": [
+        [
+          -0.831523680769732,
+          2.268444617064305e-17
+        ],
+        [
+          -1.0430912272255773e-16,
+          0.9194091972374553
+        ]
+      ],
+      "jones_imag": [
+        [
+          -0.5287369057104796,
+          -2.714309346697871e-17
+        ],
+        [
+          9.722996556510517e-17,
+          0.10717138945979562
+        ]
+      ],
+      "transmission_x": 0.9709943471411361,
+      "transmission_y": 0.8567989786835654,
+      "reflection_x": 0.028998310361867705,
+      "reflection_y": 0.14358028213084817,
+      "energy_x": 0.9999926575030038,
+      "energy_y": 1.0003792608144135,
+      "max_axis_energy_error": 0.000379260814413529,
+      "amplitude_x": 0.9853904541556793,
+      "amplitude_y": 0.925634365548063,
+      "phase_x_deg": -147.54914232017737,
+      "phase_y_deg": 6.648706188556865,
+      "cross_plus_to_minus": 0.8675363257882241,
+      "cross_minus_to_plus": 0.867536325788224,
+      "co_plus": 0.046360337124126,
+      "co_minus": 0.04636033712412604,
+      "cross_power_mean": 0.867536325788224,
+      "phase_mod_pi_deg": 19.960139052916638,
+      "off_diagonal_power_max": 2.0334059286941142e-32,
+      "raw_power_overshoot": false,
+      "duration_fs": 1600,
+      "tail_x": 4.143479145568563e-06,
+      "tail_y": 0.078238345682621,
+      "width_nm": 125,
+      "length_nm": 225,
+      "n": 2.2,
+      "grid_nm": 12.5,
+      "temporal_check": {
+        "max_power_change": 0.0010418555984628153,
+        "max_diagonal_phase_change_deg": 0.02430658955194076,
+        "axis_energy_gate": true,
+        "passed": true
+      },
+      "accepted_for_trial": true,
+      "source_folder": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\library_n22_yee_fulljones_20261016\\125x225",
+      "source_durations_fs": [
+        800,
+        1600
+      ]
+    },
+    {
+      "jones_real": [
+        [
+          -0.6352309289724226,
+          5.4286190345142625e-17
+        ],
+        [
+          1.4967834252414348e-16,
+          0.5136663137105835
+        ]
+      ],
+      "jones_imag": [
+        [
+          -0.7502649318503133,
+          4.536889519213459e-17
+        ],
+        [
+          -1.515164611931595e-16,
+          0.783270480963871
+        ]
+      ],
+      "transmission_x": 0.9664158010875222,
+      "transmission_y": 0.8773657281903932,
+      "reflection_x": 0.03356801638896309,
+      "reflection_y": 0.12290167461591593,
+      "energy_x": 0.9999838174764853,
+      "energy_y": 1.000267402806309,
+      "max_axis_energy_error": 0.0002674028063089917,
+      "amplitude_x": 0.9830644948768734,
+      "amplitude_y": 0.9366780280279843,
+      "phase_x_deg": -130.25377132146187,
+      "phase_y_deg": 56.74326373210048,
+      "cross_plus_to_minus": 0.9179239341499457,
+      "cross_minus_to_plus": 0.9179239341499458,
+      "co_plus": 0.0039668304890116204,
+      "co_minus": 0.003966830489011593,
+      "cross_power_mean": 0.9179239341499457,
+      "phase_mod_pi_deg": 53.1601068670038,
+      "off_diagonal_power_max": 4.5360844233273033e-32,
+      "raw_power_overshoot": false,
+      "duration_fs": 1600,
+      "tail_x": 3.952981387556065e-06,
+      "tail_y": 0.045243341475725174,
+      "width_nm": 125,
+      "length_nm": 250,
+      "n": 2.2,
+      "grid_nm": 12.5,
+      "temporal_check": {
+        "max_power_change": 0.00011147566018454569,
+        "max_diagonal_phase_change_deg": 0.01674616694575093,
+        "axis_energy_gate": true,
+        "passed": true
+      },
+      "accepted_for_trial": true,
+      "source_folder": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\library_n22_yee_fulljones_20261016\\125x250",
+      "source_durations_fs": [
+        800,
+        1600
+      ]
+    }
+  ],
+  "accepted_count": 9,
+  "coverage": {
+    "threshold": 0.7,
+    "count": 8,
+    "largest_gap_mod_pi_deg": 33.19996781408716,
+    "gap_start_deg": 19.960139052916638,
+    "gap_end_unwrapped_deg": 53.1601068670038
+  },
+  "limitations": [
+    "Constant assumed lossless n=2.2.",
+    "Separate source snapshot recomputation is not an independent Maxwell solver.",
+    "Only pilot geometry had previous second-grid checks.",
+    "No production chip replacement; no neighbor verification."
+  ]
+}

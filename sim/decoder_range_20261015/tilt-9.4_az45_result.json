@@ -1,0 +1,38 @@
+{
+  "input_signed_angle_deg": -9.4,
+  "azimuth_deg": 45.0,
+  "passed": true,
+  "unique_global_registration": true,
+  "global_registration": {
+    "shift_um": [
+      -55.171897549212524,
+      -55.149340576127976
+    ],
+    "competing_peak_ratio": 0.3629547699399831,
+    "at_bound": false
+  },
+  "channels": [
+    {
+      "channel": "LCP",
+      "apertures": 324,
+      "recovered_signed_angle_deg": -9.423533408008801,
+      "mean_angular_error_deg": 0.023633505163808216,
+      "p95_angular_error_deg": 0.02809466744199744,
+      "max_angular_error_deg": 0.029168671030481014,
+      "success_fraction": 1.0,
+      "failed_or_bound_fits": 0,
+      "median_image_fit_rmse": 0.026882656570281837
+    },
+    {
+      "channel": "RCP",
+      "apertures": 289,
+      "recovered_signed_angle_deg": -9.43102525413073,
+      "mean_angular_error_deg": 0.03128832697843009,
+      "p95_angular_error_deg": 0.04810917100100868,
+      "max_angular_error_deg": 0.050017747895512846,
+      "success_fraction": 1.0,
+      "failed_or_bound_fits": 0,
+      "median_image_fit_rmse": 0.026707261416382393
+    }
+  ]
+}

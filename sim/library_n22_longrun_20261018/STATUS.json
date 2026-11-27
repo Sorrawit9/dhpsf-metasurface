@@ -1,0 +1,8 @@
+{
+  "stage": "COMPLETE_BOUNDED_TRIAL_WORKFLOW",
+  "worker_pid": 21508,
+  "elapsed_s": 9649.724428653717,
+  "updated_unix": 1792332268.5712814,
+  "accepted_count": 12,
+  "phase_gap_deg": 31.397254615163718
+}

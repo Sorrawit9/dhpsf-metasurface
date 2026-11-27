@@ -1,0 +1,74 @@
+validate_n22_index_sensitivity.py analyze --reuse-nominal --allow-provisional
+FORWARD camera_n2.25 flat_control
+FORWARD camera_n2.25 defocus
+FORWARD camera_n2.25 astigmatism
+A_nominal flat_control LCP LCP 0.0000 nm
+A_nominal flat_control LP LCP 0.0000 nm
+A_nominal flat_control LP RCP 0.0000 nm
+A_nominal flat_control RCP RCP 0.0000 nm
+A_nominal defocus LCP LCP 4.3885 nm
+A_nominal defocus LP LCP 4.8866 nm
+A_nominal defocus LP RCP 4.3442 nm
+A_nominal defocus RCP RCP 4.0515 nm
+A_nominal astigmatism LCP LCP 6.0410 nm
+A_nominal astigmatism LP LCP 6.3608 nm
+A_nominal astigmatism LP RCP 5.2432 nm
+A_nominal astigmatism RCP RCP 5.1648 nm
+B_mismatch flat_control LCP LCP 6.2984 nm
+B_mismatch flat_control LP LCP 25.3801 nm
+B_mismatch flat_control LP RCP 18.1741 nm
+B_mismatch flat_control RCP RCP 3.1338 nm
+B_mismatch defocus LCP LCP 7.2363 nm
+B_mismatch defocus LP LCP 27.5550 nm
+B_mismatch defocus LP RCP 19.7124 nm
+B_mismatch defocus RCP RCP 4.9220 nm
+B_mismatch astigmatism LCP LCP 8.0159 nm
+B_mismatch astigmatism LP LCP 26.0926 nm
+B_mismatch astigmatism LP RCP 19.8086 nm
+B_mismatch astigmatism RCP RCP 5.8123 nm
+C_recalibrated flat_control LCP LCP 0.0000 nm
+C_recalibrated flat_control LP LCP 0.0000 nm
+C_recalibrated flat_control LP RCP 0.0000 nm
+C_recalibrated flat_control RCP RCP 0.0000 nm
+C_recalibrated defocus LCP LCP 4.4254 nm
+C_recalibrated defocus LP LCP 6.0088 nm
+C_recalibrated defocus LP RCP 4.3099 nm
+C_recalibrated defocus RCP RCP 4.1495 nm
+C_recalibrated astigmatism LCP LCP 6.1049 nm
+C_recalibrated astigmatism LP LCP 6.6200 nm
+C_recalibrated astigmatism LP RCP 5.4661 nm
+C_recalibrated astigmatism RCP RCP 5.3152 nm
+report_n22_index_sensitivity.py
+VERIFIED 36 decoded cases
+diagnose_n22_index_sensitivity.py tilt --allow-provisional
+FORWARD tilts_n2.25 tilt_x_plus
+FORWARD tilts_n2.25 tilt_x_minus
+FORWARD tilts_n2.25 tilt_y_plus
+FORWARD tilts_n2.25 tilt_y_minus
+TILT TRANSFER defocus LCP LCP 4.4254232707466645 4.36555327399934
+TILT TRANSFER astigmatism LCP LCP 6.104855132415966 6.055857604136986
+TILT TRANSFER defocus LP LCP 6.0088053321892785 5.907156896741976
+TILT TRANSFER astigmatism LP LCP 6.619971767620859 6.568020687059827
+TILT TRANSFER defocus LP RCP 4.309864649051543 3.727972035137153
+TILT TRANSFER astigmatism LP RCP 5.466119134453886 5.315326057798626
+TILT TRANSFER defocus RCP RCP 4.149461703146668 3.598403405383822
+TILT TRANSFER astigmatism RCP RCP 5.315201194450918 5.168978542981759
+diagnose_n22_index_sensitivity.py noise
+NOISE 100 defocus LCP LCP
+NOISE 100 astigmatism LCP LCP
+NOISE 100 defocus LP LCP
+NOISE 100 astigmatism LP LCP
+NOISE 100 defocus LP RCP
+NOISE 100 astigmatism LP RCP
+NOISE 100 defocus RCP RCP
+NOISE 100 astigmatism RCP RCP
+NOISE 1000 defocus LCP LCP
+NOISE 1000 astigmatism LCP LCP
+NOISE 1000 defocus LP LCP
+NOISE 1000 astigmatism LP LCP
+NOISE 1000 defocus LP RCP
+NOISE 1000 astigmatism LP RCP
+NOISE 1000 defocus RCP RCP
+NOISE 1000 astigmatism RCP RCP
+report_n22_index_sensitivity.py
+VERIFIED 36 decoded cases

@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "bare",
+    "width_x_nm": 0,
+    "width_y_nm": 0,
+    "grid_nm": 10.0,
+    "transmission": 0.9646754913563552,
+    "reflection": 0.035324578714446886,
+    "energy_balance": 1.000000070070802,
+    "phase_relative_bare_deg": -0.0,
+    "amplitude_relative_bare": 1.0,
+    "runtime_s": 0,
+    "final_max_e": 1.4746609622307005e-07,
+    "circular_cross_power": 4.004941922341023e-13,
+    "circular_co_power": 0.9646754913563552
+  },
+  {
+    "kind": "pillar",
+    "width_x_nm": 110.0,
+    "width_y_nm": 260.0,
+    "grid_nm": 10.0,
+    "transmission": 1.0120382180439893,
+    "reflection": 0.0068565975086837165,
+    "energy_balance": 1.018894815552673,
+    "phase_relative_bare_deg": 138.7863557506978,
+    "amplitude_relative_bare": 1.0161827733698692,
+    "runtime_s": 98.84007009999914,
+    "final_max_e": 0.136683389544487,
+    "circular_cross_power": 0.8598262999163401,
+    "circular_co_power": 0.1522119030471046
+  }
+]

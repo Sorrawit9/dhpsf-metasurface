@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "temporal_power_max": 0.005,
+    "temporal_phase_max_deg": 2.0,
+    "energy_error_max": 0.005,
+    "mesh_power_max": 0.02,
+    "mesh_phase_max_deg": 5.0,
+    "minimum_duration_fs": 1600
+  },
+  "grid_nm": 6.25,
+  "n": 2.2,
+  "shape_nm": [
+    100,
+    225
+  ],
+  "wavelength_nm": 532,
+  "cores": 8,
+  "milestones_fs": [
+    400,
+    800,
+    1600,
+    3200,
+    6400
+  ],
+  "strategy": "Continue complete state in 25 fs chunks; stop at >=1.6 ps if two successive milestones pass target-frequency temporal and energy gates.",
+  "tail_gate": "Reported separately; no claim that full residual field has vanished.",
+  "measured_film_index": false
+}

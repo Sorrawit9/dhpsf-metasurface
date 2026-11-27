@@ -1,0 +1,9 @@
+{
+  "measured_T": 0.9655935547122375,
+  "measured_R": 0.03440746134207194,
+  "energy_error": 1.016054309355141e-06,
+  "theoretical_T": 0.9650340405843083,
+  "transmission_error": 0.000559514127929206,
+  "passed": true,
+  "output_angle_air_deg": 0.0
+}

@@ -1,0 +1,751 @@
+{
+  "criteria": {
+    "energy_error_max": 0.005,
+    "temporal_power_change_max": 0.005,
+    "temporal_phase_drift_max_deg": 2.0,
+    "coarse_fine_power_change_max": 0.02,
+    "coarse_fine_phase_drift_max_deg": 5.0,
+    "fine_remaining_field_max": 0.02,
+    "note": "Finite acceptance tolerances for this exploratory iteration, not proof of asymptotic convergence or measured-film accuracy."
+  },
+  "checks": [
+    {
+      "width_nm": 75.0,
+      "length_nm": 262.5,
+      "temporal_pass": true,
+      "finer_grid_pass": true,
+      "accepted": true,
+      "temporal_cross_change": 6.886659913452053e-05,
+      "temporal_co_change": 1.607422226318489e-05,
+      "temporal_phase_drift_deg": 0.0010803119261083012,
+      "coarse_fine_cross_change": 0.008873740902093585,
+      "coarse_fine_co_change": 0.009519077786304175,
+      "coarse_fine_phase_drift_deg": 0.918133489106202,
+      "fine_energy_error": 4.7887267580870585e-05,
+      "fine_remaining_field": 0.004533756989985704
+    },
+    {
+      "width_nm": 87.5,
+      "length_nm": 250.0,
+      "temporal_pass": true,
+      "finer_grid_pass": true,
+      "accepted": true,
+      "temporal_cross_change": 0.0001652932180661315,
+      "temporal_co_change": 1.0994468497504961e-05,
+      "temporal_phase_drift_deg": 0.0007171457011396765,
+      "coarse_fine_cross_change": 0.008957940994531288,
+      "coarse_fine_co_change": 0.008888138302623111,
+      "coarse_fine_phase_drift_deg": 1.0293363979147634,
+      "fine_energy_error": 1.562130999610556e-05,
+      "fine_remaining_field": 0.011124915443360806
+    },
+    {
+      "width_nm": 100.0,
+      "length_nm": 262.5,
+      "temporal_pass": true,
+      "finer_grid_pass": false,
+      "accepted": false,
+      "temporal_cross_change": 0.0007780247278057484,
+      "temporal_co_change": 0.00025417934013757804,
+      "temporal_phase_drift_deg": 0.02074789418430286,
+      "coarse_fine_cross_change": 0.014781890493312133,
+      "coarse_fine_co_change": 0.006606282154095089,
+      "coarse_fine_phase_drift_deg": 1.2196718545841505,
+      "fine_energy_error": 0.0037969241677605625,
+      "fine_remaining_field": 0.05243038386106491
+    },
+    {
+      "width_nm": 112.5,
+      "length_nm": 262.5,
+      "temporal_pass": false,
+      "finer_grid_pass": false,
+      "accepted": false,
+      "temporal_cross_change": 0.006681008790519027,
+      "temporal_co_change": 0.0014629517162513261,
+      "temporal_phase_drift_deg": 0.11830640795516514
+    },
+    {
+      "width_nm": 125.0,
+      "length_nm": 262.5,
+      "temporal_pass": false,
+      "finer_grid_pass": false,
+      "accepted": false,
+      "temporal_cross_change": 0.0007856577617117999,
+      "temporal_co_change": 0.010053772751284773,
+      "temporal_phase_drift_deg": 0.8892972532365749
+    },
+    {
+      "width_nm": 150.0,
+      "length_nm": 262.5,
+      "temporal_pass": false,
+      "finer_grid_pass": false,
+      "accepted": false
+    },
+    {
+      "width_nm": 162.5,
+      "length_nm": 250.0,
+      "temporal_pass": false,
+      "finer_grid_pass": false,
+      "accepted": false
+    }
+  ],
+  "qualified_additions": [
+    {
+      "width_nm": 75.0,
+      "length_nm": 262.5,
+      "grid_nm": 6.25,
+      "duration_fs": 400.0,
+      "c_real": 0.6378519275776764,
+      "c_imag": 0.5462291019838478,
+      "a_real": -0.33723938701593587,
+      "a_imag": 0.39327809615904746,
+      "cross_power": 0.7052213133686381,
+      "co_power": 0.2683980650733692,
+      "phase_mod_pi_deg": 40.575335422588026,
+      "retardance_deg": -116.65768432617188,
+      "energy_error": 4.7887267580870585e-05,
+      "cross_flux_agreement": 4.768686012734946e-07,
+      "raw_scalar_norm": 0.9736202142665829,
+      "amplitude_flux_normalization_factor": 0.9999995707644815,
+      "final_max_e": 0.004533756989985704,
+      "energy_pass": true,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\leakage_search_20261015\\fine400\\pillar_75.0_262.5_dx6.25.npz",
+      "note": "Fine-grid circular Jones response, with coarse temporal stability, coarse-fine sensitivity and a low-remaining-field screen. Fine-grid duration itself has only one run.",
+      "validation": {
+        "width_nm": 75.0,
+        "length_nm": 262.5,
+        "temporal_pass": true,
+        "finer_grid_pass": true,
+        "accepted": true,
+        "temporal_cross_change": 6.886659913452053e-05,
+        "temporal_co_change": 1.607422226318489e-05,
+        "temporal_phase_drift_deg": 0.0010803119261083012,
+        "coarse_fine_cross_change": 0.008873740902093585,
+        "coarse_fine_co_change": 0.009519077786304175,
+        "coarse_fine_phase_drift_deg": 0.918133489106202,
+        "fine_energy_error": 4.7887267580870585e-05,
+        "fine_remaining_field": 0.004533756989985704
+      }
+    },
+    {
+      "width_nm": 87.5,
+      "length_nm": 250.0,
+      "grid_nm": 6.25,
+      "duration_fs": 400.0,
+      "c_real": 0.4379659058316645,
+      "c_imag": 0.7299022017697541,
+      "a_real": -0.4270388860888042,
+      "a_imag": 0.2612312416526178,
+      "cross_power": 0.7245713588192852,
+      "co_power": 0.2506039718473351,
+      "phase_mod_pi_deg": 59.0348244798601,
+      "retardance_deg": -119.08104705810547,
+      "energy_error": 1.562130999610556e-05,
+      "cross_flux_agreement": 4.491200894518599e-07,
+      "raw_scalar_norm": 0.9751755909407422,
+      "amplitude_flux_normalization_factor": 0.9999998665501157,
+      "final_max_e": 0.011124915443360806,
+      "energy_pass": true,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\leakage_search_20261015\\fine400\\pillar_87.5_250.0_dx6.25.npz",
+      "note": "Fine-grid circular Jones response, with coarse temporal stability, coarse-fine sensitivity and a low-remaining-field screen. Fine-grid duration itself has only one run.",
+      "validation": {
+        "width_nm": 87.5,
+        "length_nm": 250.0,
+        "temporal_pass": true,
+        "finer_grid_pass": true,
+        "accepted": true,
+        "temporal_cross_change": 0.0001652932180661315,
+        "temporal_co_change": 1.0994468497504961e-05,
+        "temporal_phase_drift_deg": 0.0007171457011396765,
+        "coarse_fine_cross_change": 0.008957940994531288,
+        "coarse_fine_co_change": 0.008888138302623111,
+        "coarse_fine_phase_drift_deg": 1.0293363979147634,
+        "fine_energy_error": 1.562130999610556e-05,
+        "fine_remaining_field": 0.011124915443360806
+      }
+    }
+  ],
+  "accepted_additions": [
+    {
+      "width_nm": 75.0,
+      "length_nm": 262.5,
+      "grid_nm": 6.25,
+      "duration_fs": 400.0,
+      "c_real": 0.6378519275776764,
+      "c_imag": 0.5462291019838478,
+      "a_real": -0.33723938701593587,
+      "a_imag": 0.39327809615904746,
+      "cross_power": 0.7052213133686381,
+      "co_power": 0.2683980650733692,
+      "phase_mod_pi_deg": 40.575335422588026,
+      "retardance_deg": -116.65768432617188,
+      "energy_error": 4.7887267580870585e-05,
+      "cross_flux_agreement": 4.768686012734946e-07,
+      "raw_scalar_norm": 0.9736202142665829,
+      "amplitude_flux_normalization_factor": 0.9999995707644815,
+      "final_max_e": 0.004533756989985704,
+      "energy_pass": true,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\leakage_search_20261015\\fine400\\pillar_75.0_262.5_dx6.25.npz",
+      "note": "Fine-grid circular Jones response, with coarse temporal stability, coarse-fine sensitivity and a low-remaining-field screen. Fine-grid duration itself has only one run.",
+      "validation": {
+        "width_nm": 75.0,
+        "length_nm": 262.5,
+        "temporal_pass": true,
+        "finer_grid_pass": true,
+        "accepted": true,
+        "temporal_cross_change": 6.886659913452053e-05,
+        "temporal_co_change": 1.607422226318489e-05,
+        "temporal_phase_drift_deg": 0.0010803119261083012,
+        "coarse_fine_cross_change": 0.008873740902093585,
+        "coarse_fine_co_change": 0.009519077786304175,
+        "coarse_fine_phase_drift_deg": 0.918133489106202,
+        "fine_energy_error": 4.7887267580870585e-05,
+        "fine_remaining_field": 0.004533756989985704
+      }
+    }
+  ],
+  "library": [
+    {
+      "width_nm": 100,
+      "length_nm": 200,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": 0.44983856403391514,
+      "c_imag": 0.46537060545231174,
+      "a_real": -0.5393910056005495,
+      "a_imag": 0.5244565130076585,
+      "cross_power": 0.41892453411114594,
+      "co_power": 0.5659972909589244,
+      "phase_mod_pi_deg": 45.97227500321251,
+      "energy_error": 0.0002614834644456554,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 75,
+      "length_nm": 250,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": 0.6621850379601404,
+      "c_imag": 0.45554697932572014,
+      "a_real": -0.32672262685878967,
+      "a_imag": 0.472574429426823,
+      "cross_power": 0.6460120748710607,
+      "co_power": 0.3300742662495953,
+      "phase_mod_pi_deg": 34.52583823168421,
+      "energy_error": 0.0001264828017093489,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\candidate\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 62.5,
+      "length_nm": 262.5,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": 0.7362902558676243,
+      "c_imag": 0.20522128734998382,
+      "a_real": -0.17680336943364056,
+      "a_imag": 0.6041568335697045,
+      "cross_power": 0.5842391176671963,
+      "co_power": 0.39626491099206007,
+      "phase_mod_pi_deg": 15.574395172499711,
+      "energy_error": 0.0001900295498264981,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\search_round2\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 87.5,
+      "length_nm": 262.5,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": 0.3245499857477672,
+      "c_imag": 0.8349166135039143,
+      "a_real": -0.3881558023791217,
+      "a_imag": 0.15640497982316431,
+      "cross_power": 0.8024184447537206,
+      "co_power": 0.17512744463406418,
+      "phase_mod_pi_deg": 68.75782887702039,
+      "energy_error": 0.0027715583309919634,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\search_round2\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 62.5,
+      "length_nm": 225.0,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": 0.6164210220781342,
+      "c_imag": -0.03503249829095628,
+      "a_real": 0.030725244024708,
+      "a_imag": 0.7752295527820485,
+      "cross_power": 0.3812021523963575,
+      "co_power": 0.6019249001270329,
+      "phase_mod_pi_deg": 176.7472597799603,
+      "energy_error": 0.00013363915690800532,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\search_round2\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 87.5,
+      "length_nm": 225.0,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": 0.554833031807657,
+      "c_imag": 0.5155387150027072,
+      "a_real": -0.43246391030527065,
+      "a_imag": 0.4672198408538367,
+      "cross_power": 0.573619859851519,
+      "co_power": 0.4053194134040097,
+      "phase_mod_pi_deg": 42.897564150685966,
+      "energy_error": 0.000254606513055311,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\search_round2\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 112.5,
+      "length_nm": 225.0,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": -0.04081233527744865,
+      "c_imag": 0.7896854952613823,
+      "a_real": -0.5996542761699011,
+      "a_imag": -0.021980040855630267,
+      "cross_power": 0.6252688281370135,
+      "co_power": 0.3600683731248632,
+      "phase_mod_pi_deg": 92.9585144612223,
+      "energy_error": 0.002021395337508336,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\search_round2\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 125.0,
+      "length_nm": 250.0,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": -0.7236652837938746,
+      "c_imag": 0.5153645753526743,
+      "a_real": -0.2588815804267537,
+      "a_imag": -0.3667637226541128,
+      "cross_power": 0.7892920884969115,
+      "co_power": 0.2015353009393567,
+      "phase_mod_pi_deg": 144.5430979198183,
+      "energy_error": 0.002507689175108463,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\search_round2\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 100.0,
+      "length_nm": 250.0,
+      "grid_nm": 12.5,
+      "duration_fs_x": 800.0,
+      "duration_fs_y": 800.0,
+      "c_real": 0.04164014814907194,
+      "c_imag": 0.8865615778224147,
+      "a_real": -0.44294996811077436,
+      "a_imag": 0.027295438542793926,
+      "cross_power": 0.7877253332088463,
+      "co_power": 0.19694971521457946,
+      "phase_mod_pi_deg": 87.31090004500821,
+      "energy_error": 0.001394433326460498,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\phase_expansion\\results_dx12.5.json",
+      "extension_source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\phase_expansion\\validated_pairs.json"
+    },
+    {
+      "width_nm": 137.5,
+      "length_nm": 250.0,
+      "grid_nm": 12.5,
+      "duration_fs_x": 800.0,
+      "duration_fs_y": 2200.0,
+      "c_real": -0.8741255829627395,
+      "c_imag": 0.06530804758491698,
+      "a_real": -0.0270287245540341,
+      "a_imag": -0.46507153921190986,
+      "cross_power": 0.7683606758693029,
+      "co_power": 0.2170220885359528,
+      "phase_mod_pi_deg": 175.72723133189731,
+      "energy_error": 0.001144648644959112,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\phase_expansion\\results_dx12.5.json",
+      "extension_source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\phase_expansion\\validated_pairs.json"
+    },
+    {
+      "width_nm": 110.0,
+      "length_nm": 260.0,
+      "grid_nm": 10.0,
+      "duration_fs": 1400.0,
+      "c_real": -0.4142496745716806,
+      "c_imag": 0.8269212258488805,
+      "a_real": -0.33654855333498623,
+      "a_imag": -0.1689443981300595,
+      "cross_power": 0.8554015066421584,
+      "co_power": 0.1418071384114001,
+      "phase_mod_pi_deg": 116.60877253050622,
+      "energy_error": 0.001917327861536089,
+      "phase_drift_500_to_1400fs_deg": 0.8268314599990845,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\fine_duration_validation.npz"
+    },
+    {
+      "width_nm": 75.0,
+      "length_nm": 262.5,
+      "grid_nm": 6.25,
+      "duration_fs": 400.0,
+      "c_real": 0.6378519275776764,
+      "c_imag": 0.5462291019838478,
+      "a_real": -0.33723938701593587,
+      "a_imag": 0.39327809615904746,
+      "cross_power": 0.7052213133686381,
+      "co_power": 0.2683980650733692,
+      "phase_mod_pi_deg": 40.575335422588026,
+      "retardance_deg": -116.65768432617188,
+      "energy_error": 4.7887267580870585e-05,
+      "cross_flux_agreement": 4.768686012734946e-07,
+      "raw_scalar_norm": 0.9736202142665829,
+      "amplitude_flux_normalization_factor": 0.9999995707644815,
+      "final_max_e": 0.004533756989985704,
+      "energy_pass": true,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\leakage_search_20261015\\fine400\\pillar_75.0_262.5_dx6.25.npz",
+      "note": "Fine-grid circular Jones response, with coarse temporal stability, coarse-fine sensitivity and a low-remaining-field screen. Fine-grid duration itself has only one run.",
+      "validation": {
+        "width_nm": 75.0,
+        "length_nm": 262.5,
+        "temporal_pass": true,
+        "finer_grid_pass": true,
+        "accepted": true,
+        "temporal_cross_change": 6.886659913452053e-05,
+        "temporal_co_change": 1.607422226318489e-05,
+        "temporal_phase_drift_deg": 0.0010803119261083012,
+        "coarse_fine_cross_change": 0.008873740902093585,
+        "coarse_fine_co_change": 0.009519077786304175,
+        "coarse_fine_phase_drift_deg": 0.918133489106202,
+        "fine_energy_error": 4.7887267580870585e-05,
+        "fine_remaining_field": 0.004533756989985704
+      }
+    }
+  ],
+  "baseline": {
+    "samples": 265225,
+    "mean_cross_power": 0.755077615840955,
+    "mean_co_power": 0.2302873518808423,
+    "desired_pupil_mode_overlap_LCP": 0.7392235339681934,
+    "desired_pupil_mode_overlap_RCP": 0.7392235339691835,
+    "phase_RMS_deg": 7.551504283806411,
+    "usage": [
+      {
+        "width_nm": 100,
+        "length_nm": 200,
+        "fraction": 0.0
+      },
+      {
+        "width_nm": 75,
+        "length_nm": 250,
+        "fraction": 0.11096239042322556
+      },
+      {
+        "width_nm": 62.5,
+        "length_nm": 262.5,
+        "fraction": 0.07392214157790555
+      },
+      {
+        "width_nm": 87.5,
+        "length_nm": 262.5,
+        "fraction": 0.1409859553209539
+      },
+      {
+        "width_nm": 62.5,
+        "length_nm": 225.0,
+        "fraction": 0.0
+      },
+      {
+        "width_nm": 87.5,
+        "length_nm": 225.0,
+        "fraction": 0.0476010934112546
+      },
+      {
+        "width_nm": 112.5,
+        "length_nm": 225.0,
+        "fraction": 0.01312847582241493
+      },
+      {
+        "width_nm": 125.0,
+        "length_nm": 250.0,
+        "fraction": 0.16962955980771044
+      },
+      {
+        "width_nm": 100.0,
+        "length_nm": 250.0,
+        "fraction": 0.12157602036007163
+      },
+      {
+        "width_nm": 137.5,
+        "length_nm": 250.0,
+        "fraction": 0.15737958337260816
+      },
+      {
+        "width_nm": 110.0,
+        "length_nm": 260.0,
+        "fraction": 0.1648147799038552
+      }
+    ]
+  },
+  "expanded": {
+    "samples": 265225,
+    "mean_cross_power": 0.7887701127686959,
+    "mean_co_power": 0.19674090571740657,
+    "desired_pupil_mode_overlap_LCP": 0.7633205565521521,
+    "desired_pupil_mode_overlap_RCP": 0.7633205565527844,
+    "phase_RMS_deg": 10.234339145335024,
+    "usage": [
+      {
+        "width_nm": 100,
+        "length_nm": 200,
+        "fraction": 0.0
+      },
+      {
+        "width_nm": 75,
+        "length_nm": 250,
+        "fraction": 0.0
+      },
+      {
+        "width_nm": 62.5,
+        "length_nm": 262.5,
+        "fraction": 0.0
+      },
+      {
+        "width_nm": 87.5,
+        "length_nm": 262.5,
+        "fraction": 0.1800056555754548
+      },
+      {
+        "width_nm": 62.5,
+        "length_nm": 225.0,
+        "fraction": 0.0
+      },
+      {
+        "width_nm": 87.5,
+        "length_nm": 225.0,
+        "fraction": 0.0
+      },
+      {
+        "width_nm": 112.5,
+        "length_nm": 225.0,
+        "fraction": 0.0
+      },
+      {
+        "width_nm": 125.0,
+        "length_nm": 250.0,
+        "fraction": 0.1516335187105288
+      },
+      {
+        "width_nm": 100.0,
+        "length_nm": 250.0,
+        "fraction": 0.09949665378452258
+      },
+      {
+        "width_nm": 137.5,
+        "length_nm": 250.0,
+        "fraction": 0.2124573475351117
+      },
+      {
+        "width_nm": 110.0,
+        "length_nm": 260.0,
+        "fraction": 0.21095673484777075
+      },
+      {
+        "width_nm": 75.0,
+        "length_nm": 262.5,
+        "fraction": 0.14545008954661137
+      }
+    ]
+  },
+  "subset_screen": [
+    {
+      "shapes": [
+        [
+          75.0,
+          262.5
+        ]
+      ],
+      "mapping_weight": 0.0,
+      "mode_overlap_proxy": 0.7488046498537184,
+      "mean_co_power": 0.22088696739985222,
+      "phase_RMS_deg": 7.565411936869494
+    },
+    {
+      "shapes": [
+        [
+          75.0,
+          262.5
+        ]
+      ],
+      "mapping_weight": 0.5,
+      "mode_overlap_proxy": 0.7569186901087254,
+      "mean_co_power": 0.21067215780655682,
+      "phase_RMS_deg": 8.28261916132436
+    },
+    {
+      "shapes": [
+        [
+          75.0,
+          262.5
+        ]
+      ],
+      "mapping_weight": 1.0,
+      "mode_overlap_proxy": 0.7613234142141136,
+      "mean_co_power": 0.20280771400497713,
+      "phase_RMS_deg": 9.265538362931187
+    },
+    {
+      "shapes": [
+        [
+          75.0,
+          262.5
+        ]
+      ],
+      "mapping_weight": 2.0,
+      "mode_overlap_proxy": 0.7633205565521521,
+      "mean_co_power": 0.19674090571740657,
+      "phase_RMS_deg": 10.234339145335024
+    },
+    {
+      "shapes": [
+        [
+          87.5,
+          250.0
+        ]
+      ],
+      "mapping_weight": 0.0,
+      "mode_overlap_proxy": 0.7417992290466503,
+      "mean_co_power": 0.22903180616858898,
+      "phase_RMS_deg": 7.210642355523515
+    },
+    {
+      "shapes": [
+        [
+          87.5,
+          250.0
+        ]
+      ],
+      "mapping_weight": 0.5,
+      "mode_overlap_proxy": 0.750997663991464,
+      "mean_co_power": 0.21751479799448728,
+      "phase_RMS_deg": 8.039260251235966
+    },
+    {
+      "shapes": [
+        [
+          87.5,
+          250.0
+        ]
+      ],
+      "mapping_weight": 1.0,
+      "mode_overlap_proxy": 0.7553617402561109,
+      "mean_co_power": 0.2097946062315348,
+      "phase_RMS_deg": 9.018775470149414
+    },
+    {
+      "shapes": [
+        [
+          87.5,
+          250.0
+        ]
+      ],
+      "mapping_weight": 2.0,
+      "mode_overlap_proxy": 0.7576826151275861,
+      "mean_co_power": 0.20149245818078804,
+      "phase_RMS_deg": 10.435699978119699
+    },
+    {
+      "shapes": [
+        [
+          75.0,
+          262.5
+        ],
+        [
+          87.5,
+          250.0
+        ]
+      ],
+      "mapping_weight": 0.0,
+      "mode_overlap_proxy": 0.7474932854490043,
+      "mean_co_power": 0.22372486302463795,
+      "phase_RMS_deg": 7.1094345656451265
+    },
+    {
+      "shapes": [
+        [
+          75.0,
+          262.5
+        ],
+        [
+          87.5,
+          250.0
+        ]
+      ],
+      "mapping_weight": 0.5,
+      "mode_overlap_proxy": 0.7561821065352399,
+      "mean_co_power": 0.21276690178169805,
+      "phase_RMS_deg": 7.918921079815709
+    },
+    {
+      "shapes": [
+        [
+          75.0,
+          262.5
+        ],
+        [
+          87.5,
+          250.0
+        ]
+      ],
+      "mapping_weight": 1.0,
+      "mode_overlap_proxy": 0.7610203964337108,
+      "mean_co_power": 0.20412862639502521,
+      "phase_RMS_deg": 9.027203907685244
+    },
+    {
+      "shapes": [
+        [
+          75.0,
+          262.5
+        ],
+        [
+          87.5,
+          250.0
+        ]
+      ],
+      "mapping_weight": 2.0,
+      "mode_overlap_proxy": 0.763320415052025,
+      "mean_co_power": 0.19674969065503695,
+      "phase_RMS_deg": 10.232573149183837
+    }
+  ],
+  "mapping_leakage_weight": 2.0,
+  "selection_note": "Qualified subsets and leakage weights [0,0.5,1,2] ranked by the lower desired pupil-mode overlap power, with co leakage below baseline and phase RMS <=12 deg. This is a screening proxy; whole-chip fixed-ROI energy must still improve both channels.",
+  "limitations": [
+    "n(SiNx)=2 and n(silica)=1.46 remain assumed and lossless.",
+    "The baseline library retains its existing mixed-grid validation; this iteration checks new additions only.",
+    "The fine-grid 400 fs duration is not separately doubled. Do not claim fully converged Maxwell response."
+  ]
+}

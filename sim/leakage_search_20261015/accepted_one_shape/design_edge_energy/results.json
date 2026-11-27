@@ -1,0 +1,227 @@
+{
+  "status": "COMPLETE_STEPS_1_2",
+  "energy_budgets": [
+    {
+      "channel": "LCP",
+      "complete_apertures": 324,
+      "partial_boundary_ROIs_excluded": 0,
+      "radii": [
+        {
+          "radius_um": 3.0,
+          "partition_of_incident": {
+            "useful_cross": 0.47316142072679207,
+            "other_cross": 0.2908216607707939,
+            "co_leakage": 0.22080237432533356,
+            "unaccounted_scalar_norm": 0.015214544177080458
+          },
+          "co_in_spot_ROIs_fraction_of_incident": 0.0017048013950623211,
+          "ideal_complete_ROI_fraction_of_incident": 0.6319052319241146,
+          "useful_cross_relative_to_ideal": 0.7487854140502099
+        },
+        {
+          "radius_um": 4.0,
+          "partition_of_incident": {
+            "useful_cross": 0.5752581309884738,
+            "other_cross": 0.18872495050911217,
+            "co_leakage": 0.22080237432533356,
+            "unaccounted_scalar_norm": 0.015214544177080458
+          },
+          "co_in_spot_ROIs_fraction_of_incident": 0.0029292212115257774,
+          "ideal_complete_ROI_fraction_of_incident": 0.7679876765125557,
+          "useful_cross_relative_to_ideal": 0.7490460440729078
+        },
+        {
+          "radius_um": 5.0,
+          "partition_of_incident": {
+            "useful_cross": 0.6239594570085629,
+            "other_cross": 0.14002362448902309,
+            "co_leakage": 0.22080237432533356,
+            "unaccounted_scalar_norm": 0.015214544177080458
+          },
+          "co_in_spot_ROIs_fraction_of_incident": 0.004322811047834056,
+          "ideal_complete_ROI_fraction_of_incident": 0.8327135670145591,
+          "useful_cross_relative_to_ideal": 0.7493086239072332
+        }
+      ],
+      "camera_window_cross_fraction": 0.7619672487013099,
+      "camera_window_co_fraction": 0.21825624910780358,
+      "negative_camera_subtraction_fraction": -0.0,
+      "full_plane_cross_fraction": 0.763983081497586,
+      "full_plane_co_fraction": 0.22080237432533356,
+      "useful_scope": "Sum of disjoint ROIs around complete-aperture spot pairs, divided by incident scalar norm over the whole chip."
+    },
+    {
+      "channel": "RCP",
+      "complete_apertures": 289,
+      "partial_boundary_ROIs_excluded": 72,
+      "radii": [
+        {
+          "radius_um": 3.0,
+          "partition_of_incident": {
+            "useful_cross": 0.4057591854307535,
+            "other_cross": 0.3582199295057331,
+            "co_leakage": 0.22080237432533356,
+            "unaccounted_scalar_norm": 0.015218510738179813
+          },
+          "co_in_spot_ROIs_fraction_of_incident": 0.0011565867758035057,
+          "ideal_complete_ROI_fraction_of_incident": 0.5410487117163931,
+          "useful_cross_relative_to_ideal": 0.7499494530604193
+        },
+        {
+          "radius_um": 4.0,
+          "partition_of_incident": {
+            "useful_cross": 0.4951856054253479,
+            "other_cross": 0.26879350951113873,
+            "co_leakage": 0.22080237432533356,
+            "unaccounted_scalar_norm": 0.015218510738179813
+          },
+          "co_in_spot_ROIs_fraction_of_incident": 0.0022332297824202017,
+          "ideal_complete_ROI_fraction_of_incident": 0.6602515735693846,
+          "useful_cross_relative_to_ideal": 0.7499953430604126
+        },
+        {
+          "radius_um": 5.0,
+          "partition_of_incident": {
+            "useful_cross": 0.5412707268517469,
+            "other_cross": 0.22270838808473967,
+            "co_leakage": 0.22080237432533356,
+            "unaccounted_scalar_norm": 0.015218510738179813
+          },
+          "co_in_spot_ROIs_fraction_of_incident": 0.0037302691756350556,
+          "ideal_complete_ROI_fraction_of_incident": 0.721717538620835,
+          "useful_cross_relative_to_ideal": 0.7499758532764597
+        }
+      ],
+      "camera_window_cross_fraction": 0.7618169884602956,
+      "camera_window_co_fraction": 0.21825624910780358,
+      "negative_camera_subtraction_fraction": -0.0,
+      "full_plane_cross_fraction": 0.7639791149364866,
+      "full_plane_co_fraction": 0.22080237432533356,
+      "useful_scope": "Sum of disjoint ROIs around complete-aperture spot pairs, divided by incident scalar norm over the whole chip."
+    }
+  ],
+  "region_summaries": [
+    {
+      "channel": "LCP",
+      "region": "centre",
+      "count": 16,
+      "registered": 16,
+      "median_abs_differential_rotation_deg": 0.06592818986863762,
+      "p95_abs_differential_rotation_deg": 0.14019741247801631,
+      "median_template_rmse": 0.0018074629370693632,
+      "median_useful_cross_per_nominal_cell": 0.5746602861167178,
+      "median_useful_cross_relative_to_ideal": 0.7486142293056504
+    },
+    {
+      "channel": "LCP",
+      "region": "perimeter",
+      "count": 68,
+      "registered": 68,
+      "median_abs_differential_rotation_deg": 0.08147118072731688,
+      "p95_abs_differential_rotation_deg": 0.1428688631406976,
+      "median_template_rmse": 0.0016098883167790941,
+      "median_useful_cross_per_nominal_cell": 0.5732303968411276,
+      "median_useful_cross_relative_to_ideal": 0.7486121552035983
+    },
+    {
+      "channel": "LCP",
+      "region": "corner",
+      "count": 4,
+      "registered": 4,
+      "median_abs_differential_rotation_deg": 0.08589448904593136,
+      "p95_abs_differential_rotation_deg": 0.10945691362975242,
+      "median_template_rmse": 0.0014603334941787557,
+      "median_useful_cross_per_nominal_cell": 0.570611009767648,
+      "median_useful_cross_relative_to_ideal": 0.7486668207535114
+    },
+    {
+      "channel": "LCP",
+      "region": "interior",
+      "count": 240,
+      "registered": 240,
+      "median_abs_differential_rotation_deg": 0.07094418922651081,
+      "p95_abs_differential_rotation_deg": 0.1490350515280235,
+      "median_template_rmse": 0.0018396662516629182,
+      "median_useful_cross_per_nominal_cell": 0.5749264248763197,
+      "median_useful_cross_relative_to_ideal": 0.7487239421967216
+    },
+    {
+      "channel": "RCP",
+      "region": "centre",
+      "count": 25,
+      "registered": 25,
+      "median_abs_differential_rotation_deg": 0.06343709822540142,
+      "p95_abs_differential_rotation_deg": 0.08475569741076601,
+      "median_template_rmse": 0.0015647363462587512,
+      "median_useful_cross_per_nominal_cell": 0.5437141364281638,
+      "median_useful_cross_relative_to_ideal": 0.7518632721158806
+    },
+    {
+      "channel": "RCP",
+      "region": "perimeter",
+      "count": 64,
+      "registered": 64,
+      "median_abs_differential_rotation_deg": 0.057815946939412305,
+      "p95_abs_differential_rotation_deg": 0.07829765429233398,
+      "median_template_rmse": 0.001569996827842287,
+      "median_useful_cross_per_nominal_cell": 0.5479012899722255,
+      "median_useful_cross_relative_to_ideal": 0.7519803121899924
+    },
+    {
+      "channel": "RCP",
+      "region": "corner",
+      "count": 4,
+      "registered": 4,
+      "median_abs_differential_rotation_deg": 0.06782875002117408,
+      "p95_abs_differential_rotation_deg": 0.07432611843613886,
+      "median_template_rmse": 0.0014837162748837776,
+      "median_useful_cross_per_nominal_cell": 0.5473228207880221,
+      "median_useful_cross_relative_to_ideal": 0.7522532125090153
+    },
+    {
+      "channel": "RCP",
+      "region": "interior",
+      "count": 200,
+      "registered": 200,
+      "median_abs_differential_rotation_deg": 0.05001884300386676,
+      "p95_abs_differential_rotation_deg": 0.07890191840925437,
+      "median_template_rmse": 0.001697827688147845,
+      "median_useful_cross_per_nominal_cell": 0.5619986233615845,
+      "median_useful_cross_relative_to_ideal": 0.7487801762803428
+    }
+  ],
+  "complete_apertures_measured": 613,
+  "registration_flags": 0,
+  "definition": {
+    "primary_ROI": "Union of two 4 um radius disks centred on ideal-reference fitted spot positions; fixed for the actual image.",
+    "other_radii_um": [
+      3,
+      5
+    ],
+    "pixel_assignment": "32x32 area fractions within each 1.67 um camera pixel, assuming uniform intensity within that pixel.",
+    "normalization": "Incident scalar norm: actual model chip area 4114^2*(0.35 um)^2; NOT Maxwell Poynting flux.",
+    "useful": "Converted-polarization intensity inside complete-aperture spot ROIs.",
+    "other_cross": "Converted intensity elsewhere in the full FFT plane; includes sidelobes, background, partial edge spots and light outside camera.",
+    "co_leakage": "Orthogonal co-polarized scalar intensity over the full FFT plane; including any inside spot ROIs.",
+    "remainder": "Unaccounted scalar norm, not an independently measured material absorption."
+  },
+  "limitations": [
+    "Only pure LCP/RCP inputs at zero imposed tilt; no new noise, LP budget or decoder validation.",
+    "RCP has 289 complete apertures and 72 partial boundary windows; partial spots are excluded from useful ROIs, but remain in the energy denominator and other-cross category.",
+    "Local 80x80 um normalization is a spatial diagnostic; coherent array light cannot be assigned uniquely to individual lenses.",
+    "ROI choice and pixel sampling affect energy values. Grid/FFT convergence and new FDTDX neighbor simulations (steps 3-4) were not run.",
+    "Ideal and actual models share reconstructed layout, assumed material library and omitted package stack; no claim of measured chip efficiency."
+  ],
+  "cpu_cores": 4,
+  "geometry_changed": false,
+  "elapsed_seconds": 95.00841209999999,
+  "source_fingerprint": "083ae6779b94f60cf4d73169bfe2fe64319fc4b0ec10176cbf94fe9c12eb0c87",
+  "source_camera_sha256": "ce6d7ea1799559c81a0970cef76e923a65c0639e1e9c9496d30569b7e2ffe51e",
+  "analysis_hashes": {
+    "audit_chip_edges_energy.py": "866ca61b256bfab147f244986c8e2f1ee3a9b88fadd40bb8f2dd22068816b24e",
+    "psf_template_registration.py": "6f46412463b9ac608106959a11d7a15d3296d2465d5c27611b0e06191b52a990",
+    "fit_psf_pair.py": "14798fc0535b4d221ba6a447d1522c375dc13b88ca9cd9e13634538b882fcf48",
+    "chip_energy_metrics.py": "38fb8c6dea4833183ea9068a98814f48bf6783768db514a593d94b3a39147b50"
+  },
+  "peak_process_working_set_GiB": 3.4130325317382812
+}

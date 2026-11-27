@@ -1,0 +1,94 @@
+{
+  "status": "IMPROVED_OPTICAL_MODEL",
+  "comparison": [
+    {
+      "channel": "LCP",
+      "before": {
+        "useful_cross": 0.5679563072145414,
+        "other_cross": 0.18697225928239067,
+        "co_leakage": 0.23027685456280267,
+        "unaccounted_scalar_norm": 0.014794578940265146
+      },
+      "after": {
+        "useful_cross": 0.5868162854740766,
+        "other_cross": 0.20187056074136156,
+        "co_leakage": 0.19665766510546817,
+        "unaccounted_scalar_norm": 0.014655488679093609
+      },
+      "useful_gain_percentage_points": 1.8859978259535226,
+      "leakage_change_percentage_points": -3.36191894573345
+    },
+    {
+      "channel": "RCP",
+      "before": {
+        "useful_cross": 0.4890273817447703,
+        "other_cross": 0.26589785319860265,
+        "co_leakage": 0.23027685456280267,
+        "unaccounted_scalar_norm": 0.014797910493824284
+      },
+      "after": {
+        "useful_cross": 0.5049231109847339,
+        "other_cross": 0.2837614031144328,
+        "co_leakage": 0.19665766510546817,
+        "unaccounted_scalar_norm": 0.01465782079536504
+      },
+      "useful_gain_percentage_points": 1.5895729239963574,
+      "leakage_change_percentage_points": -3.36191894573345
+    }
+  ],
+  "original_outputs_preserved": true,
+  "registration_flags": 0,
+  "original_GDS_reproduced": false,
+  "full_chip_Maxwell_simulated": false,
+  "mapping_leakage_weight": 2.0,
+  "limitations": [
+    "n(SiNx)=2 and n(silica)=1.46 remain assumed and lossless.",
+    "The baseline library retains its existing mixed-grid validation; this iteration checks new additions only.",
+    "The fine-grid 400 fs duration is not separately doubled. Do not claim fully converged Maxwell response.",
+    "Only pure LCP/RCP inputs at zero imposed tilt; no new noise, LP budget or decoder validation.",
+    "RCP has 289 complete apertures and 72 partial boundary windows; partial spots are excluded from useful ROIs, but remain in the energy denominator and other-cross category.",
+    "Local 80x80 um normalization is a spatial diagnostic; coherent array light cannot be assigned uniquely to individual lenses.",
+    "ROI choice and pixel sampling affect energy values. Grid/FFT convergence and new FDTDX neighbor simulations (steps 3-4) were not run.",
+    "Ideal and actual models share reconstructed layout, assumed material library and omitted package stack; no claim of measured chip efficiency."
+  ],
+  "source_library_sha256": "95ff90e9d1bfa84390476804bc87aff91ce9a6f2b65f9e2d80d73a4d5b3c5fb8",
+  "final_screening_complete": true,
+  "selected_physical_signature": "6c8926c349afcbd50f272b503eb1e3c2ebc5c83f369954dbeb97fc3250d2b827",
+  "latest_validation_sha256": "2894a4b6ef8b8fb0e47539568dfa165d16f6881aa8d817face97c74b147ef51c",
+  "selection_metadata_refreshed_without_resimulation": true,
+  "PSF_shape_screen": [
+    {
+      "channel": "LCP",
+      "count": 324,
+      "p95_abs_rotation_from_ideal_deg": 0.3514284869290695,
+      "p95_template_rmse_fraction_of_peak": 0.0024315602323595966
+    },
+    {
+      "channel": "RCP",
+      "count": 289,
+      "p95_abs_rotation_from_ideal_deg": 0.06786901722475593,
+      "p95_template_rmse_fraction_of_peak": 0.0027550682730209555
+    }
+  ],
+  "qualified_new_shapes": [
+    [
+      75.0,
+      262.5
+    ],
+    [
+      87.5,
+      250.0
+    ]
+  ],
+  "selected_new_shapes": [
+    [
+      75.0,
+      262.5
+    ]
+  ],
+  "screening": {
+    "coarse_400fs_shapes": 8,
+    "coarse_800fs_shapes": 5,
+    "fine_6p25nm_400fs_shapes": 3
+  }
+}

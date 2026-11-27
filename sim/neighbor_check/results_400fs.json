@@ -1,0 +1,138 @@
+[
+  {
+    "scene": "uniform_control",
+    "duration_fs": 400,
+    "grid_nm": 12.5,
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": 0.0,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": 0.0,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      },
+      {
+        "cell_x": 0,
+        "cell_y": 1,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": 0.0,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 1,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": 0.0,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      }
+    ],
+    "location": null,
+    "transmission": 0.9761595754129591,
+    "reflection": 0.02383149958015295,
+    "energy_balance": 0.999991074993112,
+    "passes_energy": true,
+    "zeroth_order_transmission": 0.9761595754129591,
+    "other_order_transmission": 0.0,
+    "cross_zeroth_power_measured": 0.6461704751775953,
+    "cross_zeroth_power_predicted": 0.6460120748710607,
+    "cross_phase_difference_deg": -0.4249438551851582,
+    "cross_complex_relative_error": 0.007418120036493628,
+    "co_complex_relative_error": 0.00023548140978881402,
+    "final_max_e": 0.0044422755017876625,
+    "runtime_s": 153.50256479999916,
+    "field_power_vs_flux_error": 1.3480155214296019e-08
+  },
+  {
+    "scene": "mixed",
+    "duration_fs": 400,
+    "grid_nm": 12.5,
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": 9.294787029977076e-16,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": 9.399517959817253e-16,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      },
+      {
+        "cell_x": 0,
+        "cell_y": 1,
+        "width_nm": 87.5,
+        "length_nm": 225.0,
+        "theta_rad": -0.21469158979473055,
+        "c_real": 0.554833031807657,
+        "c_imag": 0.5155387150027072,
+        "a_real": -0.43246391030527065,
+        "a_imag": 0.4672198408538367
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 1,
+        "width_nm": 87.5,
+        "length_nm": 225.0,
+        "theta_rad": -0.12254052808362023,
+        "c_real": 0.554833031807657,
+        "c_imag": 0.5155387150027072,
+        "a_real": -0.43246391030527065,
+        "a_imag": 0.4672198408538367
+      }
+    ],
+    "location": {
+      "x_um": -14.7,
+      "y_um": 0.0,
+      "contrast_score": 0.03776262789713918
+    },
+    "transmission": 0.9775557424563477,
+    "reflection": 0.022368173718571513,
+    "energy_balance": 0.9999239161749192,
+    "passes_energy": true,
+    "zeroth_order_transmission": 0.9470725354321003,
+    "other_order_transmission": 0.03048320702424734,
+    "cross_zeroth_power_measured": 0.5557675499836483,
+    "cross_zeroth_power_predicted": 0.5720533394641506,
+    "cross_phase_difference_deg": -2.1585674752335557,
+    "cross_complex_relative_error": 0.04005472820909862,
+    "co_complex_relative_error": 0.03633822216816904,
+    "final_max_e": 0.0043960209004580975,
+    "runtime_s": 160.20820019999883,
+    "field_power_vs_flux_error": -9.763888331182358e-07
+  }
+]

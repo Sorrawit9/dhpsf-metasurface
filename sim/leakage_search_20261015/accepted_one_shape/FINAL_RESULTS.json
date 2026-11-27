@@ -1,0 +1,54 @@
+{
+  "status": "IMPROVED_OPTICAL_MODEL",
+  "comparison": [
+    {
+      "channel": "LCP",
+      "before": {
+        "useful_cross": 0.5679563072145414,
+        "other_cross": 0.18697225928239067,
+        "co_leakage": 0.23027685456280267,
+        "unaccounted_scalar_norm": 0.014794578940265146
+      },
+      "after": {
+        "useful_cross": 0.5752581309884738,
+        "other_cross": 0.18872495050911217,
+        "co_leakage": 0.22080237432533356,
+        "unaccounted_scalar_norm": 0.015214544177080458
+      },
+      "useful_gain_percentage_points": 0.7301823773932403,
+      "leakage_change_percentage_points": -0.9474480237469107
+    },
+    {
+      "channel": "RCP",
+      "before": {
+        "useful_cross": 0.4890273817447703,
+        "other_cross": 0.26589785319860265,
+        "co_leakage": 0.23027685456280267,
+        "unaccounted_scalar_norm": 0.014797910493824284
+      },
+      "after": {
+        "useful_cross": 0.4951856054253479,
+        "other_cross": 0.26879350951113873,
+        "co_leakage": 0.22080237432533356,
+        "unaccounted_scalar_norm": 0.015218510738179813
+      },
+      "useful_gain_percentage_points": 0.6158223680577612,
+      "leakage_change_percentage_points": -0.9474480237469107
+    }
+  ],
+  "original_outputs_preserved": true,
+  "registration_flags": 0,
+  "original_GDS_reproduced": false,
+  "full_chip_Maxwell_simulated": false,
+  "limitations": [
+    "n(SiNx)=2 and n(silica)=1.46 remain assumed and lossless.",
+    "The baseline library retains its existing mixed-grid validation; this iteration checks new additions only.",
+    "The fine-grid 400 fs duration is not separately doubled. Do not claim fully converged Maxwell response.",
+    "Only pure LCP/RCP inputs at zero imposed tilt; no new noise, LP budget or decoder validation.",
+    "RCP has 289 complete apertures and 72 partial boundary windows; partial spots are excluded from useful ROIs, but remain in the energy denominator and other-cross category.",
+    "Local 80x80 um normalization is a spatial diagnostic; coherent array light cannot be assigned uniquely to individual lenses.",
+    "ROI choice and pixel sampling affect energy values. Grid/FFT convergence and new FDTDX neighbor simulations (steps 3-4) were not run.",
+    "Ideal and actual models share reconstructed layout, assumed material library and omitted package stack; no claim of measured chip efficiency."
+  ],
+  "source_library_sha256": "140fa02a3ade84a6cae0962962aa97213d0a91f52af43936a816fe0bd395364a"
+}

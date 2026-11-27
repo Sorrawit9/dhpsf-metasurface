@@ -1,0 +1,153 @@
+{
+  "status": "PASS_DIFFERENTIAL_TEMPLATE_AUDIT",
+  "synthetic_controls": {
+    "cases": 6,
+    "max_angle_error_deg": 0.01436101402735468
+  },
+  "central_apertures": [
+    {
+      "channel": "LCP",
+      "count": 16,
+      "converged": 16,
+      "median_abs_differential_rotation_deg": 0.0941645847736341,
+      "p95_abs_differential_rotation_deg": 0.14477919274161552,
+      "max_abs_differential_rotation_deg": 0.14634201628543234,
+      "median_gaussian_nominal_error_deg": 0.8092743327563809,
+      "median_gaussian_ideal_error_deg": 0.6850529426334901,
+      "median_rmse_before": 0.002050346743650442,
+      "median_rmse_after": 0.0019989564911541565
+    },
+    {
+      "channel": "RCP",
+      "count": 25,
+      "converged": 25,
+      "median_abs_differential_rotation_deg": 0.06426206970428888,
+      "p95_abs_differential_rotation_deg": 0.08240253469784327,
+      "max_abs_differential_rotation_deg": 0.08476026535425159,
+      "median_gaussian_nominal_error_deg": 0.32529881653107395,
+      "median_gaussian_ideal_error_deg": 0.2595916773872773,
+      "median_rmse_before": 0.0017786782153702953,
+      "median_rmse_after": 0.0016700181489359123
+    }
+  ],
+  "representative_pairs": [
+    {
+      "rotation_deg": 0.05516188012274742,
+      "shift_x_um": -0.009473422509729199,
+      "shift_y_um": -0.001471840451898113,
+      "intensity_scale": 1.1376926097504487,
+      "background_offset": 0.0028260302270177134,
+      "converged": true,
+      "normalized_rmse_before": 0.0022422610718548196,
+      "normalized_rmse_after": 0.002173853088515191,
+      "nfev": 5,
+      "fit_at_rigid_bound": false,
+      "channel": "LCP",
+      "centre_um": [
+        40,
+        40
+      ],
+      "nominal_deg": 90.0,
+      "gaussian_nominal_error_deg": 0.9606996796953382,
+      "gaussian_ideal_nominal_error_deg": 0.8322437616333502,
+      "gaussian_differential_error_deg": 0.12845591806198797
+    },
+    {
+      "rotation_deg": -0.08263431823097399,
+      "shift_x_um": 0.0017382295728421717,
+      "shift_y_um": -0.0022275435866838896,
+      "intensity_scale": 1.1063259825022376,
+      "background_offset": 0.002526283781064115,
+      "converged": true,
+      "normalized_rmse_before": 0.0019451536125739742,
+      "normalized_rmse_after": 0.0018597647507534994,
+      "nfev": 5,
+      "fit_at_rigid_bound": false,
+      "channel": "RCP",
+      "centre_um": [
+        80,
+        80
+      ],
+      "nominal_deg": 90.0,
+      "gaussian_nominal_error_deg": 0.3535097487916943,
+      "gaussian_ideal_nominal_error_deg": 0.43651552293529505,
+      "gaussian_differential_error_deg": -0.08300577414360077
+    }
+  ],
+  "leakage_controls": [
+    {
+      "rotation_deg": 0.023046325831460567,
+      "shift_x_um": -0.006288983648716247,
+      "shift_y_um": -0.0016236282791218903,
+      "intensity_scale": 1.1415351841462007,
+      "background_offset": 0.0002505337778310876,
+      "converged": true,
+      "normalized_rmse_before": 0.0013889667219404646,
+      "normalized_rmse_after": 0.0013400383957881785,
+      "nfev": 9,
+      "fit_at_rigid_bound": false,
+      "channel": "LCP",
+      "source": "cross"
+    },
+    {
+      "rotation_deg": 0.0551621536212258,
+      "shift_x_um": -0.009473452685341603,
+      "shift_y_um": -0.0014718368410777335,
+      "intensity_scale": 1.1376926308603161,
+      "background_offset": 0.0028260299426789317,
+      "converged": true,
+      "normalized_rmse_before": 0.0022422613632236106,
+      "normalized_rmse_after": 0.002173852975364822,
+      "nfev": 5,
+      "fit_at_rigid_bound": false,
+      "channel": "LCP",
+      "source": "total"
+    },
+    {
+      "rotation_deg": -0.07017832925383904,
+      "shift_x_um": 0.0012158316806628487,
+      "shift_y_um": -0.002598733119960783,
+      "intensity_scale": 1.108313981240471,
+      "background_offset": 0.00017835865718867795,
+      "converged": true,
+      "normalized_rmse_before": 0.0013104000811376751,
+      "normalized_rmse_after": 0.001208929257551808,
+      "nfev": 22,
+      "fit_at_rigid_bound": false,
+      "channel": "RCP",
+      "source": "cross"
+    },
+    {
+      "rotation_deg": -0.08263436128170366,
+      "shift_x_um": 0.0017382526713940521,
+      "shift_y_um": -0.0022275397016558508,
+      "intensity_scale": 1.106326001770767,
+      "background_offset": 0.002526283519874774,
+      "converged": true,
+      "normalized_rmse_before": 0.0019451531124627908,
+      "normalized_rmse_after": 0.0018597641778520415,
+      "nfev": 7,
+      "fit_at_rigid_bound": false,
+      "channel": "RCP",
+      "source": "total"
+    }
+  ],
+  "max_camera_reintegration_relative_peak_error": 1.167935244074146e-07,
+  "geometry_changed": false,
+  "simulation_changed": false,
+  "cpu_cores": 4,
+  "interpretation": "Rigid rotation is the best-fit image-domain difference from that same aperture in the ideal reconstructed full-chip array. Zero is defined relative to this template; it does not establish zero physical aberration or reproduce the paper chip.",
+  "limits": [
+    "Only 41 central complete apertures with cached fine fields, not the whole 613-aperture population.",
+    "Ideal and library models share reconstructed layout, scalar propagation and omitted package stack.",
+    "Registration allows intensity scale, background and translation; fitted rotation is not a pillar-rotation correction or wavefront tilt.",
+    "Synthetic controls are noiseless; no noise, raw experimental PSF or wavefront decoder is validated."
+  ],
+  "hashes": {
+    "psf_template_registration.py": "72b5024b861586b9cad8666a155ca805a5b0c5faebf64d94139565aa1545f43e",
+    "test_template_registration.py": "f0d1753faafeb0acfe048346e6ced44b79b28b04253d31b4e265a1bde260c0d6",
+    "audit_psf_template.py": "f267e4aeeffb31c2441c75cc7a98d1ebd76d47243a1632ae7f16db0226c60bcb",
+    "full_chip_sim_v2\\camera_tilt_0.npz": "106fe86f2280ab1b88c3f572bf17a8f61a990e28dbfd3639ca88541aa5a92969",
+    "orientation_audit\\fine_fields.npz": "0ca0dde76c0a6490fe7dd977cf26322aa26b8d78bc045e574b0180f82c31e864"
+  }
+}

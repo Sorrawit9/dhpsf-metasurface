@@ -1,0 +1,35 @@
+{
+  "wavelength_nm": 532,
+  "pitch_nm": 350,
+  "height_nm": 1000,
+  "silica_n_assumed": 1.46,
+  "sin_n_assumed": 2.0,
+  "lossless_materials": true,
+  "grid_nm": 12.5,
+  "grid_cells": [
+    56,
+    56,
+    280
+  ],
+  "periods": [
+    2,
+    2
+  ],
+  "xy_boundaries": "periodic",
+  "z_boundaries": "PML, 300 nm",
+  "source": "normal circular plane pulse, both handednesses",
+  "observable": "complex spatial mean of transmitted cross-polarized zeroth-order field, normalized to incident power",
+  "target": "coherent mean of four ideal target-mask phasors",
+  "cpu_cores": 4,
+  "sha256": {
+    "run_unitcell.py": "70e043b236ab308cd43864de28e18a94b48b9c158fdbe37066f5f4202e0f36a5",
+    "check_neighbors.py": "b04e05d5a5c0e77e03358a6fa9c0cf5a90ca6e078d1d5dc6c92f4755168962b8",
+    "audit_neighbors.py": "adc00717b7bb92e91425660b515255049768c5725d0b80d618f77b7ba0405a87",
+    "validate_patch_repairs.py": "7f02e0c47680b61a7f21b8080be2fbbdaaecb4d749d16905d2fa500a354058c5",
+    "mapped_dhpsf/results.json": "61feab1be8964f55d7073c02289ea01ee1ca5d56b7a3598b65719ddc3aa70cfd",
+    "repaired_layout_round2/geometry.npz": "f6e72209f990d2abbd81427a9f794083d8260bd30dbc6332fa48ef12a848d7e8",
+    "repaired_layout_round3/geometry.npz": "914c76fe846204ef49c947d5741c131984e7c35516e71561e28cc825afbea551",
+    "ideal_dhpsf/LCP_target_phase.npz": "40d39b5b065263029f23baf8f5fdc8fa037506e298c0ada946db0500f9f55404",
+    "ideal_dhpsf/RCP_target_phase.npz": "7f6aefb41683ac31ebddbc5e74a5a1dff75e130c586f82a80f35b6d97aea99bc"
+  }
+}

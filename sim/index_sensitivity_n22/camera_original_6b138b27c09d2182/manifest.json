@@ -1,0 +1,11 @@
+{
+  "layout_sha256": "6880878323f1ec94fcb96ba80caecb6b6355cc703201c161e474bd61eb7aed8f",
+  "libraries": {
+    "library.json": "ad690d6b8ec93c25559591ede6fd82d9e402ff0553c8be252e879ed6e1992e0b"
+  },
+  "wavelength_nm": 532,
+  "distance_um": 470.0,
+  "grid": 8192,
+  "camera_pixel_um": 1.67,
+  "pipeline_sha256": "dc083fa8554c26be3bd160c9469b058c2297ef0f8653c9581294f9e28cbbe496"
+}

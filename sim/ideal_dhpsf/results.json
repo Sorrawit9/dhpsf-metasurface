@@ -1,0 +1,22 @@
+[
+  {
+    "channel": "LCP target",
+    "d_um": 30.0,
+    "M": 8,
+    "vortices": 17,
+    "main_lobe_separation_um": 7.941729643246188,
+    "phase_only_energy_fraction": 0.8157569473521181,
+    "threshold_fraction_of_peak": 0.05,
+    "note": "Ideal scalar phase-only aperture. Not nanopillar transmission efficiency."
+  },
+  {
+    "channel": "RCP target",
+    "d_um": 15.0,
+    "M": 10,
+    "vortices": 21,
+    "main_lobe_separation_um": 15.338177849264708,
+    "phase_only_energy_fraction": 0.8109163306362924,
+    "threshold_fraction_of_peak": 0.05,
+    "note": "Ideal scalar phase-only aperture. Not nanopillar transmission efficiency."
+  }
+]

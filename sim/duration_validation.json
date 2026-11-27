@@ -1,0 +1,18 @@
+{
+  "width_x_nm": 112.5,
+  "width_y_nm": 262.5,
+  "grid_nm": 12.5,
+  "short_duration_fs": 800,
+  "long_duration_fs": 1400,
+  "short_cross_power": 0.8692512363180429,
+  "long_cross_power": 0.874862020565131,
+  "change_percentage_points": 0.5610784247088052,
+  "transmission": 0.9999051776406838,
+  "reflection": 0.004669545830212239,
+  "energy_balance": 1.004574723470896,
+  "final_max_e": 0.07730351388454437,
+  "runtime_s": 89.91441659999873,
+  "passes_energy": true,
+  "passes_duration": false,
+  "reference_note": "80 fs homogeneous incident pulse; pulse-mode DFT; same source and grid."
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "kind": "bare",
+    "width_x_nm": 0,
+    "width_y_nm": 0,
+    "grid_nm": 12.5,
+    "transmission": 0.9644711024307129,
+    "reflection": 0.03552909936399971,
+    "energy_balance": 1.0000002017947125,
+    "phase_relative_bare_deg": -0.0,
+    "amplitude_relative_bare": 1.0,
+    "runtime_s": 0
+  },
+  {
+    "kind": "pillar",
+    "width_x_nm": 100,
+    "width_y_nm": 200,
+    "grid_nm": 12.5,
+    "transmission": 0.9878272897823053,
+    "reflection": 0.012195481157896645,
+    "energy_balance": 1.0000227709402019,
+    "phase_relative_bare_deg": 95.1696358159126,
+    "amplitude_relative_bare": 1.0120102820077836,
+    "runtime_s": 10.899444399998174
+  },
+  {
+    "kind": "pillar",
+    "width_x_nm": 200,
+    "width_y_nm": 100,
+    "grid_nm": 12.5,
+    "transmission": 0.9821151824394134,
+    "reflection": 0.018146301025032174,
+    "energy_balance": 1.0002614834644457,
+    "phase_relative_bare_deg": 176.58182896201606,
+    "amplitude_relative_bare": 1.0090804475256734,
+    "runtime_s": 11.398443900005077
+  },
+  {
+    "kind": "pillar",
+    "width_x_nm": 150,
+    "width_y_nm": 250,
+    "grid_nm": 12.5,
+    "transmission": 0.967010685348656,
+    "reflection": 0.03225857705414272,
+    "energy_balance": 0.9992692624027987,
+    "phase_relative_bare_deg": -122.4020797746322,
+    "amplitude_relative_bare": 1.0013055725896371,
+    "runtime_s": 11.433184900000924
+  },
+  {
+    "kind": "pillar",
+    "width_x_nm": 250,
+    "width_y_nm": 150,
+    "grid_nm": 12.5,
+    "transmission": 0.9508696006815421,
+    "reflection": 0.13211889262991897,
+    "energy_balance": 1.082988493311461,
+    "phase_relative_bare_deg": -26.967991157678167,
+    "amplitude_relative_bare": 0.9929132921364099,
+    "runtime_s": 11.019074800002272
+  },
+  {
+    "kind": "pillar",
+    "width_x_nm": 200,
+    "width_y_nm": 200,
+    "grid_nm": 12.5,
+    "transmission": 1.043607596657543,
+    "reflection": 0.018896674663873732,
+    "energy_balance": 1.0625042713214168,
+    "phase_relative_bare_deg": -38.823143703752656,
+    "amplitude_relative_bare": 1.0402046217161844,
+    "runtime_s": 11.585596899996744
+  }
+]

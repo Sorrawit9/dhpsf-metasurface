@@ -1,0 +1,29 @@
+{
+  "stage": "time6400",
+  "latest": {
+    "n": 2.2,
+    "width_nm": 100.0,
+    "length_nm": 225.0,
+    "grid_nm": 12.5,
+    "duration_fs": 6400,
+    "transmission": 0.9987608518922328,
+    "reflection": 0.0008548126917830365,
+    "energy_balance": 0.9996156645840159,
+    "energy_error": 0.00038433541598414944,
+    "cross_power": 0.9985749330860779,
+    "co_power": 0.00018591880615452495,
+    "converted_fraction_of_transmitted": 0.9998138505270779,
+    "retardance_deg": -178.4365234375,
+    "converted_phase_deg": 129.6145268709718,
+    "c_real": -0.6371648394387845,
+    "c_imag": 0.7698025074452707,
+    "a_real": -0.010459917098722672,
+    "a_imag": -0.008746938918408772,
+    "raw_scalar_norm": 0.9987577335971278,
+    "flux_normalization_factor": 1.0000015610856197,
+    "final_max_e": 0.02898751199245453,
+    "runtime_s": 373.1394027000006,
+    "post_voxel_count": 11520,
+    "screen_pass": false
+  }
+}

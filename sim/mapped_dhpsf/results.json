@@ -1,0 +1,334 @@
+{
+  "pillar_count": 41073,
+  "pitch_nm": 350,
+  "height_nm": 1000,
+  "library": [
+    {
+      "width_nm": 100,
+      "length_nm": 200,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": 0.44983856403391514,
+      "c_imag": 0.46537060545231174,
+      "a_real": -0.5393910056005495,
+      "a_imag": 0.5244565130076585,
+      "cross_power": 0.41892453411114594,
+      "co_power": 0.5659972909589244,
+      "phase_mod_pi_deg": 45.97227500321251,
+      "energy_error": 0.0002614834644456554,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 75,
+      "length_nm": 250,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": 0.6621850379601404,
+      "c_imag": 0.45554697932572014,
+      "a_real": -0.32672262685878967,
+      "a_imag": 0.472574429426823,
+      "cross_power": 0.6460120748710607,
+      "co_power": 0.3300742662495953,
+      "phase_mod_pi_deg": 34.52583823168421,
+      "energy_error": 0.0001264828017093489,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\candidate\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 62.5,
+      "length_nm": 262.5,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": 0.7362902558676243,
+      "c_imag": 0.20522128734998382,
+      "a_real": -0.17680336943364056,
+      "a_imag": 0.6041568335697045,
+      "cross_power": 0.5842391176671963,
+      "co_power": 0.39626491099206007,
+      "phase_mod_pi_deg": 15.574395172499711,
+      "energy_error": 0.0001900295498264981,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\search_round2\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 87.5,
+      "length_nm": 262.5,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": 0.3245499857477672,
+      "c_imag": 0.8349166135039143,
+      "a_real": -0.3881558023791217,
+      "a_imag": 0.15640497982316431,
+      "cross_power": 0.8024184447537206,
+      "co_power": 0.17512744463406418,
+      "phase_mod_pi_deg": 68.75782887702039,
+      "energy_error": 0.0027715583309919634,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\search_round2\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 62.5,
+      "length_nm": 225.0,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": 0.6164210220781342,
+      "c_imag": -0.03503249829095628,
+      "a_real": 0.030725244024708,
+      "a_imag": 0.7752295527820485,
+      "cross_power": 0.3812021523963575,
+      "co_power": 0.6019249001270329,
+      "phase_mod_pi_deg": 176.7472597799603,
+      "energy_error": 0.00013363915690800532,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\search_round2\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 87.5,
+      "length_nm": 225.0,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": 0.554833031807657,
+      "c_imag": 0.5155387150027072,
+      "a_real": -0.43246391030527065,
+      "a_imag": 0.4672198408538367,
+      "cross_power": 0.573619859851519,
+      "co_power": 0.4053194134040097,
+      "phase_mod_pi_deg": 42.897564150685966,
+      "energy_error": 0.000254606513055311,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\search_round2\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 112.5,
+      "length_nm": 225.0,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": -0.04081233527744865,
+      "c_imag": 0.7896854952613823,
+      "a_real": -0.5996542761699011,
+      "a_imag": -0.021980040855630267,
+      "cross_power": 0.6252688281370135,
+      "co_power": 0.3600683731248632,
+      "phase_mod_pi_deg": 92.9585144612223,
+      "energy_error": 0.002021395337508336,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\search_round2\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 125.0,
+      "length_nm": 250.0,
+      "grid_nm": 12.5,
+      "duration_fs_x": 240.0,
+      "duration_fs_y": 240.0,
+      "c_real": -0.7236652837938746,
+      "c_imag": 0.5153645753526743,
+      "a_real": -0.2588815804267537,
+      "a_imag": -0.3667637226541128,
+      "cross_power": 0.7892920884969115,
+      "co_power": 0.2015353009393567,
+      "phase_mod_pi_deg": 144.5430979198183,
+      "energy_error": 0.002507689175108463,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\search_round2\\results_dx12.5.json",
+      "extension_source": null
+    },
+    {
+      "width_nm": 100.0,
+      "length_nm": 250.0,
+      "grid_nm": 12.5,
+      "duration_fs_x": 800.0,
+      "duration_fs_y": 800.0,
+      "c_real": 0.04164014814907194,
+      "c_imag": 0.8865615778224147,
+      "a_real": -0.44294996811077436,
+      "a_imag": 0.027295438542793926,
+      "cross_power": 0.7877253332088463,
+      "co_power": 0.19694971521457946,
+      "phase_mod_pi_deg": 87.31090004500821,
+      "energy_error": 0.001394433326460498,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\phase_expansion\\results_dx12.5.json",
+      "extension_source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\phase_expansion\\validated_pairs.json"
+    },
+    {
+      "width_nm": 137.5,
+      "length_nm": 250.0,
+      "grid_nm": 12.5,
+      "duration_fs_x": 800.0,
+      "duration_fs_y": 2200.0,
+      "c_real": -0.8741255829627395,
+      "c_imag": 0.06530804758491698,
+      "a_real": -0.0270287245540341,
+      "a_imag": -0.46507153921190986,
+      "cross_power": 0.7683606758693029,
+      "co_power": 0.2170220885359528,
+      "phase_mod_pi_deg": 175.72723133189731,
+      "energy_error": 0.001144648644959112,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\phase_expansion\\results_dx12.5.json",
+      "extension_source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\phase_expansion\\validated_pairs.json"
+    },
+    {
+      "width_nm": 110.0,
+      "length_nm": 260.0,
+      "grid_nm": 10.0,
+      "duration_fs": 1400.0,
+      "c_real": -0.4142496745716806,
+      "c_imag": 0.8269212258488805,
+      "a_real": -0.33654855333498623,
+      "a_imag": -0.1689443981300595,
+      "cross_power": 0.8554015066421584,
+      "co_power": 0.1418071384114001,
+      "phase_mod_pi_deg": 116.60877253050622,
+      "energy_error": 0.001917327861536089,
+      "phase_drift_500_to_1400fs_deg": 0.8268314599990845,
+      "accepted": true,
+      "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\fine_duration_validation.npz"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "width_nm": 150,
+      "length_nm": 250,
+      "energy_error": 0.08298849331146108
+    },
+    {
+      "width_nm": 112.5,
+      "length_nm": 262.5,
+      "energy_error": 0.021048560817810924
+    },
+    {
+      "width_nm": 137.5,
+      "length_nm": 262.5,
+      "energy_error": 0.07335046629447683
+    },
+    {
+      "width_nm": 112.5,
+      "length_nm": 250.0,
+      "energy_error": 0.10930544808905363
+    },
+    {
+      "width_nm": 125.0,
+      "length_nm": 225.0,
+      "energy_error": 0.013439490687138567
+    }
+  ],
+  "usage": [
+    {
+      "width_nm": 100,
+      "length_nm": 200,
+      "count": 0
+    },
+    {
+      "width_nm": 75,
+      "length_nm": 250,
+      "count": 4652
+    },
+    {
+      "width_nm": 62.5,
+      "length_nm": 262.5,
+      "count": 3120
+    },
+    {
+      "width_nm": 87.5,
+      "length_nm": 262.5,
+      "count": 6016
+    },
+    {
+      "width_nm": 62.5,
+      "length_nm": 225.0,
+      "count": 0
+    },
+    {
+      "width_nm": 87.5,
+      "length_nm": 225.0,
+      "count": 2098
+    },
+    {
+      "width_nm": 112.5,
+      "length_nm": 225.0,
+      "count": 582
+    },
+    {
+      "width_nm": 125.0,
+      "length_nm": 250.0,
+      "count": 6558
+    },
+    {
+      "width_nm": 100.0,
+      "length_nm": 250.0,
+      "count": 4990
+    },
+    {
+      "width_nm": 137.5,
+      "length_nm": 250.0,
+      "count": 6515
+    },
+    {
+      "width_nm": 110.0,
+      "length_nm": 260.0,
+      "count": 6542
+    }
+  ],
+  "coverage": [
+    {
+      "min_cross_power": 0.3,
+      "count": 11,
+      "largest_gap_deg": 31.184133412079007
+    },
+    {
+      "min_cross_power": 0.5,
+      "count": 9,
+      "largest_gap_deg": 31.184133412079007
+    },
+    {
+      "min_cross_power": 0.7,
+      "count": 5,
+      "largest_gap_deg": 73.03059754512307
+    }
+  ],
+  "channels": [
+    {
+      "channel": "LCP",
+      "phase_rms_deg": 7.508777473245243,
+      "cross_transmitted_fraction": 0.7530888392817869,
+      "co_transmitted_fraction": 0.23205968463631393,
+      "main_lobe_efficiency_fixed_ideal_regions": 0.6015475957404415,
+      "main_lobe_efficiency_own_5pct_regions": 0.6017278794514972,
+      "mapped_lobe_separation_um": 7.932059978253476,
+      "ideal_lobe_separation_um": 7.941729643246188
+    },
+    {
+      "channel": "RCP",
+      "phase_rms_deg": 7.508777473245243,
+      "cross_transmitted_fraction": 0.753088839281787,
+      "co_transmitted_fraction": 0.23205968463631393,
+      "main_lobe_efficiency_fixed_ideal_regions": 0.59880703139909,
+      "main_lobe_efficiency_own_5pct_regions": 0.5989016435500427,
+      "mapped_lobe_separation_um": 15.35650466993275,
+      "ideal_lobe_separation_um": 15.338177849264708
+    }
+  ],
+  "verification": "Analytic rotation checked against brute-force search; exact-target identity and FFT Parseval passed.",
+  "limitations": [
+    "Assumed lossless n(SiNx)=2 and n(silica)=1.46.",
+    "Periodic-cell responses; neighbor coupling and rotated-cell scattering not simulated.",
+    "Energy closure is not a finite-duration phase convergence test.",
+    "Single aperture only; CMOS sampling, sensor array and decoder not implemented."
+  ]
+}

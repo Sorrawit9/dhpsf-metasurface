@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "audit_sites": 10,
+  "both_input_repair_cases": 12,
+  "changed_pillars": 2,
+  "forward_wavefront_cases": 30,
+  "unfiltered_intensity_cases": 30,
+  "cpu_affinity_count": 8,
+  "scope": "Prototype through stage3: sparse local Maxwell corrections plus Jones/Fresnel forward tests."
+}

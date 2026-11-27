@@ -1,0 +1,55 @@
+{
+  "jones_real": [
+    [
+      -0.7084482189083318,
+      0.0
+    ],
+    [
+      -1.2408699058713425e-23,
+      0.675254751071218
+    ]
+  ],
+  "jones_imag": [
+    [
+      0.689910004792467,
+      0.0
+    ],
+    [
+      -3.6145798394705565e-24,
+      -0.6256912256154168
+    ]
+  ],
+  "transmission_x": 0.9778745638796886,
+  "transmission_y": 0.8474585407510874,
+  "reflection_x": 0.02195230659250712,
+  "reflection_y": 0.15176584562952547,
+  "energy_x": 0.9998270001796365,
+  "energy_y": 0.9992243342859004,
+  "max_axis_energy_error": 0.000775613619387161,
+  "amplitude_x": 0.9888754692008137,
+  "amplitude_y": 0.9205750858329672,
+  "phase_x_deg": 135.75953299493602,
+  "phase_y_deg": -42.81819681421706,
+  "cross_plus_to_minus": null,
+  "cross_minus_to_plus": null,
+  "co_plus": null,
+  "co_minus": null,
+  "cross_power_mean": null,
+  "phase_mod_pi_deg": 136.44522973031786,
+  "off_diagonal_power_max": 1.6704099974562243e-46,
+  "raw_power_overshoot": false,
+  "duration_fs": 800,
+  "total_T": [
+    0.9778745638796886,
+    0.8474585407510874
+  ],
+  "total_R": [
+    0.02195230659250712,
+    0.15176584562952547
+  ],
+  "zeroth_order_T": [
+    0.9778746935871294,
+    0.847458488656375
+  ],
+  "conversion_note": "Oblique screen reports s/p transmission and phase only; circular conversion not inferred from tangential Ex/Ey."
+}

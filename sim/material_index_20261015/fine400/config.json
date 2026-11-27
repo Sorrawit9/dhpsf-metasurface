@@ -1,0 +1,28 @@
+{
+  "grid_nm": 6.25,
+  "duration_fs": 400,
+  "normalization_duration_fs": 80,
+  "wavelength_nm": 532,
+  "pitch_nm": 350,
+  "height_nm": 1000,
+  "silica_n": 1.46,
+  "source": "circular, silica to air",
+  "material": "Isotropic lossless SiNx; n varied only inside existing post voxels",
+  "cases": [
+    [
+      2.0,
+      100.0,
+      250.0
+    ],
+    [
+      2.1,
+      100.0,
+      250.0
+    ],
+    [
+      2.2,
+      100.0,
+      225.0
+    ]
+  ]
+}

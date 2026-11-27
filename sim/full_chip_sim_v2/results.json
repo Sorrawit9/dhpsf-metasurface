@@ -1,0 +1,103 @@
+{
+  "probes": [
+    {
+      "tilt_x_deg": 0.0,
+      "input": "LCP",
+      "scalar_output_norm_fraction": 0.9852054210597349,
+      "camera_window_fraction_of_incident": 0.980608628727163,
+      "camera_window_retention": 0.9953341788074743,
+      "imposed_phase_fresnel_shift_um": 0.0,
+      "limits": "Synthetic optical-path tilt; post Jones responses remain normal-incidence values. Not angular-response or dynamic-range validation."
+    },
+    {
+      "tilt_x_deg": 0.0,
+      "input": "RCP",
+      "scalar_output_norm_fraction": 0.9852020895061756,
+      "camera_window_fraction_of_incident": 0.9804599660415264,
+      "camera_window_retention": 0.9951866489980488,
+      "imposed_phase_fresnel_shift_um": 0.0,
+      "limits": "Synthetic optical-path tilt; post Jones responses remain normal-incidence values. Not angular-response or dynamic-range validation."
+    },
+    {
+      "tilt_x_deg": 0.0,
+      "input": "LP",
+      "scalar_output_norm_fraction": 0.9852639700968039,
+      "camera_window_fraction_of_incident": 0.9805931368121713,
+      "camera_window_retention": 0.9952593077323494,
+      "coherent_input": true,
+      "limits": "Orthogonal spin outputs combined coherently within each spin; no photon/read noise or CMOS spectral response."
+    },
+    {
+      "tilt_x_deg": 1.0,
+      "input": "LCP",
+      "scalar_output_norm_fraction": 0.9852042904883003,
+      "camera_window_fraction_of_incident": 0.9806030320644208,
+      "camera_window_retention": 0.9953296402905444,
+      "imposed_phase_fresnel_shift_um": 8.202631025523251,
+      "limits": "Synthetic optical-path tilt; post Jones responses remain normal-incidence values. Not angular-response or dynamic-range validation."
+    },
+    {
+      "tilt_x_deg": 1.0,
+      "input": "RCP",
+      "scalar_output_norm_fraction": 0.9852015579049664,
+      "camera_window_fraction_of_incident": 0.980457352677347,
+      "camera_window_retention": 0.9951845333682704,
+      "imposed_phase_fresnel_shift_um": 8.202631025523251,
+      "limits": "Synthetic optical-path tilt; post Jones responses remain normal-incidence values. Not angular-response or dynamic-range validation."
+    },
+    {
+      "tilt_x_deg": 1.0,
+      "input": "LP",
+      "scalar_output_norm_fraction": 0.9852623454887529,
+      "camera_window_fraction_of_incident": 0.9805868917291264,
+      "camera_window_retention": 0.9952546103268494,
+      "coherent_input": true,
+      "limits": "Orthogonal spin outputs combined coherently within each spin; no photon/read noise or CMOS spectral response."
+    },
+    {
+      "tilt_x_deg": 9.4,
+      "input": "LCP",
+      "scalar_output_norm_fraction": 0.9851922380713388,
+      "camera_window_fraction_of_incident": 0.9801638048518142,
+      "camera_window_retention": 0.9948959877826804,
+      "imposed_phase_fresnel_shift_um": 76.76320225356247,
+      "limits": "Synthetic optical-path tilt; post Jones responses remain normal-incidence values. Not angular-response or dynamic-range validation."
+    },
+    {
+      "tilt_x_deg": 9.4,
+      "input": "RCP",
+      "scalar_output_norm_fraction": 0.9851926637869302,
+      "camera_window_fraction_of_incident": 0.979960438676022,
+      "camera_window_retention": 0.9946891351273403,
+      "imposed_phase_fresnel_shift_um": 76.76320225356247,
+      "limits": "Synthetic optical-path tilt; post Jones responses remain normal-incidence values. Not angular-response or dynamic-range validation."
+    },
+    {
+      "tilt_x_deg": 9.4,
+      "input": "LP",
+      "scalar_output_norm_fraction": 0.9852519850694008,
+      "camera_window_fraction_of_incident": 0.9801210375867754,
+      "camera_window_retention": 0.9947922485208045,
+      "coherent_input": true,
+      "limits": "Orthogonal spin outputs combined coherently within each spin; no photon/read noise or CMOS spectral response."
+    }
+  ],
+  "metasurface_scope": "Entire reconstructed 1.44 mm chip; common Jones map at every pitch cell.",
+  "camera": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "pixel_pitch_um": 1.67,
+    "window_width_um": 1710.08,
+    "description": "Central sensor window covering the chip and displaced spots; not an electronic CMOS-device simulation."
+  },
+  "elapsed_seconds": 67.5268275999997,
+  "full_chip_Maxwell_simulated": false,
+  "limitations": [
+    "Layout reconstructed from the publication, not original GDS; exact border and orientation conventions are assumptions.",
+    "Normal-incidence isolated-cell coefficients, scalar free-space propagation and pitch-cell effective fields.",
+    "No all-chip electromagnetic neighbor coupling, cover-glass/adhesive optical stack, detector noise, decoder or dynamic-range validation.",
+    "Camera-window collected fraction is not main-lobe focusing efficiency."
+  ]
+}

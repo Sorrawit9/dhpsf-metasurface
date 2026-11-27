@@ -1,0 +1,59 @@
+{
+  "status": "PASS_FULL_CHIP_OPTICAL_MODEL",
+  "mapped_sites": 16924996,
+  "cpu_cores": 4,
+  "camera_area_integration_controls": "Constant illumination and isolated fine-cell energy conservation passed.",
+  "registration": [
+    {
+      "input": "LCP",
+      "tilt_x_deg": 1.0,
+      "x_um": 8.35,
+      "y_um": 0.0,
+      "expected_fresnel_x_um": 8.202631025523251,
+      "method": "Image correlation constrained near imposed shift; pixel-grid diagnostic, not an independent decoder."
+    },
+    {
+      "input": "RCP",
+      "tilt_x_deg": 1.0,
+      "x_um": 8.35,
+      "y_um": 0.0,
+      "expected_fresnel_x_um": 8.202631025523251,
+      "method": "Image correlation constrained near imposed shift; pixel-grid diagnostic, not an independent decoder."
+    },
+    {
+      "input": "LP",
+      "tilt_x_deg": 1.0,
+      "x_um": 8.35,
+      "y_um": 0.0,
+      "expected_fresnel_x_um": 8.202631025523251,
+      "method": "Image correlation constrained near imposed shift; pixel-grid diagnostic, not an independent decoder."
+    },
+    {
+      "input": "LCP",
+      "tilt_x_deg": 9.4,
+      "x_um": 78.49,
+      "y_um": 0.0,
+      "expected_fresnel_x_um": 76.76320225356247,
+      "method": "Image correlation constrained near imposed shift; pixel-grid diagnostic, not an independent decoder."
+    },
+    {
+      "input": "RCP",
+      "tilt_x_deg": 9.4,
+      "x_um": 78.49,
+      "y_um": 0.0,
+      "expected_fresnel_x_um": 76.76320225356247,
+      "method": "Image correlation constrained near imposed shift; pixel-grid diagnostic, not an independent decoder."
+    },
+    {
+      "input": "LP",
+      "tilt_x_deg": 9.4,
+      "x_um": 78.49,
+      "y_um": 0.0,
+      "expected_fresnel_x_um": 76.76320225356247,
+      "method": "Image correlation constrained near imposed shift; pixel-grid diagnostic, not an independent decoder."
+    }
+  ],
+  "full_chip_Maxwell_simulated": false,
+  "original_GDS_reproduced": false,
+  "scope": "Reconstructed all-array effective-pupil simulation with coherent interference and finite camera pixels. Not a full electromagnetic chip or CMOS-electronics solve."
+}

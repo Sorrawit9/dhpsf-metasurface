@@ -1,0 +1,46 @@
+{
+  "source": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\library_n22_yee_fulljones_20261016",
+  "source_entries_sha256": "b657368831ff2d6b82e66ae3da391e3322418d9e984f8c2e3480fdaa76910ae3",
+  "cases_nm": [
+    [
+      75,
+      250
+    ],
+    [
+      100,
+      200
+    ],
+    [
+      125,
+      200
+    ]
+  ],
+  "n": 2.2,
+  "grid_nm": 12.5,
+  "durations_fs": [
+    1600,
+    3200,
+    6400
+  ],
+  "cpu_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "method": "Restore original 1600fs states with identical 6400fs source configuration; preserve PML and DFT accumulators.",
+  "criteria": {
+    "max_power_change": 0.005,
+    "max_phase_change_deg": 2,
+    "max_axis_energy_error": 0.005
+  },
+  "limitations": [
+    "Single-grid time extension only; no mesh convergence claim.",
+    "Residual field reported separately.",
+    "No production library replacement."
+  ]
+}

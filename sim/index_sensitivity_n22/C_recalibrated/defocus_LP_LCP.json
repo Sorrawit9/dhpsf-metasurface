@@ -1,0 +1,17 @@
+{
+  "phase_rmse_rad": 0.07096698755059028,
+  "opd_rmse_nm": 6.0088053321892785,
+  "failed_fits": 0,
+  "high_residual_fits": 0,
+  "apertures": 324,
+  "max_image_fit_rmse": 0.012711594117651832,
+  "opd_peak_to_valley_error_nm": 28.54167623570416,
+  "gradient_rmse_rad_per_um": 0.0004610067230743076,
+  "gain": 1.0037642275383034,
+  "shape_rmse_nm": 4.4093554883681625,
+  "case": "defocus",
+  "input": "LP",
+  "channel": "LCP",
+  "bound_fits": 0,
+  "nonconverged_fits": 0
+}

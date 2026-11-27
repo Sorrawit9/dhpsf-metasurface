@@ -1,0 +1,10 @@
+{
+  "total_cases": 10,
+  "energy_pass_count": 10,
+  "usable_count": 10,
+  "unresolved": [],
+  "median_abs_phase_difference_deg": 20.2435709296945,
+  "max_abs_phase_difference_deg": 29.206263879945638,
+  "median_abs_power_difference_pp": 5.643061674704625,
+  "max_abs_power_difference_pp": 37.76192974043079
+}

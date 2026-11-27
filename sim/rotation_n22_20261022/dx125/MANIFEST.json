@@ -1,0 +1,115 @@
+{
+  "n": 2.2,
+  "grid_nm": 12.5,
+  "cases_nm": [
+    [
+      100,
+      225,
+      0
+    ],
+    [
+      100,
+      225,
+      90
+    ],
+    [
+      100,
+      225,
+      45
+    ]
+  ],
+  "durations_fs": [
+    400,
+    800,
+    1600,
+    3200,
+    6400
+  ],
+  "rationale": [
+    "One representative high-conversion geometry at 0, 90 and 45 degrees; compare directly simulated Jones matrices with R(theta) J(0) R(theta)^T."
+  ],
+  "acceptance": {
+    "max_power_change": 0.005,
+    "max_phase_change_deg": 2,
+    "max_axis_energy_error": 0.005,
+    "no_power_overshoot": true
+  },
+  "stopping": "First passing consecutive checkpoint pair at or beyond 1600fs; maximum 6400fs.",
+  "mesh_gate": {
+    "status": "COMPLETE_NEWPOST_MESH_COMPARISON",
+    "checks": [
+      {
+        "shape_nm": [
+          75,
+          212.5
+        ],
+        "coarse_grid_nm": 12.5,
+        "fine_grid_nm": 6.25,
+        "max_mesh_power_change": 0.0033617723850871695,
+        "max_mesh_phase_change_deg": 1.2111041788612056,
+        "off_diagonal_relative_amplitude": 2.2636007495892907e-16,
+        "coarse_converted_power": 0.7764185984432503,
+        "fine_converted_power": 0.7797803708283375,
+        "fine_time_gate": true,
+        "mesh_gate_passed": true
+      },
+      {
+        "shape_nm": [
+          125,
+          237.5
+        ],
+        "coarse_grid_nm": 12.5,
+        "fine_grid_nm": 6.25,
+        "max_mesh_power_change": 0.006018447315800812,
+        "max_mesh_phase_change_deg": 2.450177735911467,
+        "off_diagonal_relative_amplitude": 7.167595030082495e-17,
+        "coarse_converted_power": 0.9124181123306802,
+        "fine_converted_power": 0.9107678674925855,
+        "fine_time_gate": true,
+        "mesh_gate_passed": true
+      },
+      {
+        "shape_nm": [
+          112.5,
+          250
+        ],
+        "coarse_grid_nm": 12.5,
+        "fine_grid_nm": 6.25,
+        "max_mesh_power_change": 0.004839378493595059,
+        "max_mesh_phase_change_deg": 2.3118112263612147,
+        "off_diagonal_relative_amplitude": 9.55911027734284e-17,
+        "coarse_converted_power": 0.9048083726745527,
+        "fine_converted_power": 0.9001238655915539,
+        "fine_time_gate": true,
+        "mesh_gate_passed": true
+      }
+    ],
+    "criteria": {
+      "max_power_change": 0.02,
+      "max_phase_change_deg": 5,
+      "off_diagonal_relative_amplitude_max": 0.0001
+    },
+    "limitations": [
+      "Two-grid agreement at declared tolerance, not asymptotic convergence proof.",
+      "No rotated-post or neighbor validation.",
+      "No production chip replacement."
+    ]
+  },
+  "limitations": [
+    "One geometry only.",
+    "Binary staircase rotated geometry, then Yee-component average on voxel faces; not conformal subpixel treatment of oblique interfaces.",
+    "Square lattice remains fixed: discrepancies can include lattice interactions, not only raster errors.",
+    "Assumed constant lossless n=2.2.",
+    "No full-chip Maxwell."
+  ],
+  "cpu_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ]
+}

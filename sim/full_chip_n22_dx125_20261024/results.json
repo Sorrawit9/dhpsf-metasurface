@@ -1,0 +1,88 @@
+{
+  "probes": [
+    {
+      "tilt_x_deg": 0.0,
+      "input": "LCP",
+      "input_pupil_norm_fraction": 0.9558491770676321,
+      "scalar_output_norm_fraction": 0.9556692408286486,
+      "camera_window_fraction_of_incident": 0.9513674929635701,
+      "camera_window_retention": 0.9954987063710993
+    },
+    {
+      "tilt_x_deg": 0.0,
+      "input": "RCP",
+      "input_pupil_norm_fraction": 0.9558491769947013,
+      "scalar_output_norm_fraction": 0.9556689818575861,
+      "camera_window_fraction_of_incident": 0.9512192354667431,
+      "camera_window_retention": 0.9953438413558283
+    },
+    {
+      "tilt_x_deg": 0.0,
+      "input": "LP",
+      "input_pupil_norm_fraction": 0.9561026948020288,
+      "scalar_output_norm_fraction": 0.9559262595356063,
+      "camera_window_fraction_of_incident": 0.9515444131231707,
+      "camera_window_retention": 0.9954161250737434
+    },
+    {
+      "tilt_x_deg": 1.0,
+      "input": "LCP",
+      "input_pupil_norm_fraction": 0.9558491703783425,
+      "scalar_output_norm_fraction": 0.955668620029614,
+      "camera_window_fraction_of_incident": 0.9513619746867129,
+      "camera_window_retention": 0.9954935787859525
+    },
+    {
+      "tilt_x_deg": 1.0,
+      "input": "RCP",
+      "input_pupil_norm_fraction": 0.9558491703689853,
+      "scalar_output_norm_fraction": 0.9556682786094735,
+      "camera_window_fraction_of_incident": 0.9512132737715868,
+      "camera_window_retention": 0.9953383355526159
+    },
+    {
+      "tilt_x_deg": 1.0,
+      "input": "LP",
+      "input_pupil_norm_fraction": 0.9561026966934457,
+      "scalar_output_norm_fraction": 0.9559257659292635,
+      "camera_window_fraction_of_incident": 0.9515385440266096,
+      "camera_window_retention": 0.9954104993724183
+    },
+    {
+      "tilt_x_deg": 9.4,
+      "input": "LCP",
+      "input_pupil_norm_fraction": 0.9558491702216116,
+      "scalar_output_norm_fraction": 0.9556621239958679,
+      "camera_window_fraction_of_incident": 0.9509935288276963,
+      "camera_window_retention": 0.9951148056923602
+    },
+    {
+      "tilt_x_deg": 9.4,
+      "input": "RCP",
+      "input_pupil_norm_fraction": 0.9558491701713571,
+      "scalar_output_norm_fraction": 0.955660729733673,
+      "camera_window_fraction_of_incident": 0.9507850896333654,
+      "camera_window_retention": 0.9948981474820396
+    },
+    {
+      "tilt_x_deg": 9.4,
+      "input": "LP",
+      "input_pupil_norm_fraction": 0.9561026964360355,
+      "scalar_output_norm_fraction": 0.9559119080995374,
+      "camera_window_fraction_of_incident": 0.9511412726178866,
+      "camera_window_retention": 0.9950093356498348
+    }
+  ],
+  "nanopillar_sites": 16924996,
+  "elapsed_seconds": 72.82926600000064,
+  "full_chip_Maxwell_simulated": false,
+  "limitations": [
+    "Reconstructed phase windows and boundaries, not original GDS.",
+    "12.5 nm normal-incidence library; analytic rotation at every site.",
+    "Only one geometry rotation-screened at three angles; rotation mesh audit incomplete.",
+    "Local periodic approximation, no full-chip neighbor coupling.",
+    "Tilt imposed as a phase ramp; no angle-dependent Jones data or dynamic-range validation.",
+    "Scalar ASM, effective pitch cells; no detector noise, optical stack or decoder.",
+    "Camera collection is not focusing efficiency."
+  ]
+}

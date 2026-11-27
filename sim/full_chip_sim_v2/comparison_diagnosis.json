@@ -1,0 +1,15 @@
+{
+  "phase_test_max_error_radians": {
+    "LCP": 1.1919469953541985e-07,
+    "RCP": 1.1908581780480013e-07
+  },
+  "fixed_term": "Add (2*M+1)*orientation when evaluating the vortex product in rotated coordinates.",
+  "effect": "A constant phase for one aperture leaves its isolated intensity unchanged, but per-aperture phases and dual-channel geometry selection matter in the coherent array.",
+  "comparison": "Paper Fig1d/e are target phase profiles; detector dot pairs are a different observable. Paper Fig1a/b illustrate selected array regions; previous output showed the complete chip.",
+  "remaining_gaps": [
+    "No original GDS/phase dataset; orientation origin and border partial windows reconstructed.",
+    "Existing assumed-material isolated-post library, not author Jones data.",
+    "Cover glass and adhesive stack omitted; effective optical propagation and sensor pixels only.",
+    "Not full-chip Maxwell, not experimental agreement or dynamic-range validation."
+  ]
+}

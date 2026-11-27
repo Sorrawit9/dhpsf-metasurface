@@ -1,0 +1,15 @@
+FORWARD camera_original flat_control
+FORWARD camera_original defocus
+FORWARD camera_original astigmatism
+baseline_forward flat_control LCP LCP 0.0000 nm
+baseline_forward flat_control LP LCP 0.0000 nm
+baseline_forward flat_control LP RCP 0.0000 nm
+baseline_forward flat_control RCP RCP 0.0000 nm
+baseline_forward defocus LCP LCP 4.3885 nm
+baseline_forward defocus LP LCP 4.8866 nm
+baseline_forward defocus LP RCP 4.3442 nm
+baseline_forward defocus RCP RCP 4.0515 nm
+baseline_forward astigmatism LCP LCP 6.0410 nm
+baseline_forward astigmatism LP LCP 6.3608 nm
+baseline_forward astigmatism LP RCP 5.2432 nm
+baseline_forward astigmatism RCP RCP 5.1648 nm

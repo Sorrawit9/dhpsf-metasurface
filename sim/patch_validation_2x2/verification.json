@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "cpu_cores": 4,
+  "local_maxwell_cases": 12,
+  "accepted_2x2_sites": [
+    "edge_left",
+    "edge_right",
+    "edge_top"
+  ],
+  "total_changed_pillars": 6,
+  "previous_three_changes_preserved": true,
+  "forward_model_cases": 60,
+  "max_tilt_tracking_error_um": 0.13909120732937386
+}

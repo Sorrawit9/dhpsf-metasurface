@@ -1,0 +1,70 @@
+{
+  "status": "PASS_IMPROVED_OPTICAL_MODEL_ITERATION",
+  "cpu_cores": 4,
+  "accepted_new_shapes": [
+    [
+      75.0,
+      262.5
+    ]
+  ],
+  "baseline_preserved": true,
+  "same_energy_definition": true,
+  "both_channels_improve": true,
+  "registration_flags": 0,
+  "synthetic_shift_checks": [
+    {
+      "x_um": 8.35,
+      "y_um": 0.0,
+      "expected_fresnel_x_um": 8.202631025523251,
+      "method": "Image correlation constrained near imposed shift; pixel-grid diagnostic, not an independent decoder.",
+      "channel": "LCP",
+      "synthetic_tilt_deg": 1.0
+    },
+    {
+      "x_um": 8.35,
+      "y_um": 0.0,
+      "expected_fresnel_x_um": 8.202631025523251,
+      "method": "Image correlation constrained near imposed shift; pixel-grid diagnostic, not an independent decoder.",
+      "channel": "RCP",
+      "synthetic_tilt_deg": 1.0
+    },
+    {
+      "x_um": 8.35,
+      "y_um": 0.0,
+      "expected_fresnel_x_um": 8.202631025523251,
+      "method": "Image correlation constrained near imposed shift; pixel-grid diagnostic, not an independent decoder.",
+      "channel": "LP",
+      "synthetic_tilt_deg": 1.0
+    },
+    {
+      "x_um": 78.49,
+      "y_um": 0.0,
+      "expected_fresnel_x_um": 76.76320225356247,
+      "method": "Image correlation constrained near imposed shift; pixel-grid diagnostic, not an independent decoder.",
+      "channel": "LCP",
+      "synthetic_tilt_deg": 9.4
+    },
+    {
+      "x_um": 78.49,
+      "y_um": 0.0,
+      "expected_fresnel_x_um": 76.76320225356247,
+      "method": "Image correlation constrained near imposed shift; pixel-grid diagnostic, not an independent decoder.",
+      "channel": "RCP",
+      "synthetic_tilt_deg": 9.4
+    },
+    {
+      "x_um": 78.49,
+      "y_um": 0.0,
+      "expected_fresnel_x_um": 76.76320225356247,
+      "method": "Image correlation constrained near imposed shift; pixel-grid diagnostic, not an independent decoder.",
+      "channel": "LP",
+      "synthetic_tilt_deg": 9.4
+    }
+  ],
+  "final_screening_complete": true,
+  "selected_coefficients_and_mapping_match_simulation": true,
+  "material_indices_measured": false,
+  "whole_chip_Maxwell": false,
+  "fabrication_qualified": false,
+  "limits": "Coarse-grid temporal stability and one geometry-preserving fine-grid run per new entry. Fine-grid temporal doubling and all-chip coupling remain unverified."
+}

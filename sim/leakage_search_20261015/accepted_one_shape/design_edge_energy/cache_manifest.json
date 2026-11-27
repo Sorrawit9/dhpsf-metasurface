@@ -1,0 +1,9 @@
+{
+  "fingerprint": "083ae6779b94f60cf4d73169bfe2fe64319fc4b0ec10176cbf94fe9c12eb0c87",
+  "incident_scalar_area_um2": 2073312.0099999998,
+  "pupil_co_scalar_norm": 458006.5478300953,
+  "pupil_cross_scalar_norm": 1584116.0300314883,
+  "co_full_plane_scalar_energy": 457792.21452522965,
+  "ideal_reference_reused_from": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\chip_edge_energy_audit",
+  "reason": "Identical chip/channel phase targets, pitch, FFT, wavelength, focus and camera sampling."
+}

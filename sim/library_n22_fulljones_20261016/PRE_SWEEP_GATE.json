@@ -1,0 +1,25 @@
+{
+  "reference_energy_pass": true,
+  "reference_energy_errors": [
+    2.0179471249548442e-07,
+    1.7701292587268824e-07
+  ],
+  "linear_superposition_pass": true,
+  "square_symmetry": {
+    "relative_cross_amplitude": 0.002600493477180224,
+    "relative_diagonal_difference": 2.223063001189187e-07,
+    "passed": false,
+    "note": "Short 400 fs symmetry diagnostic, not a temporal-convergence certification."
+  },
+  "representative_temporal_and_axis_energy_pass": false,
+  "full_jones_second_mesh_checked": false,
+  "ready_for_library_sweep": false,
+  "status": "RETIRED_MATERIAL_LAYOUT",
+  "completed_library_cases": 5,
+  "missing": [
+    "Explain and bound cross-polarized response in aligned symmetric geometry.",
+    "Pass representative per-input temporal and energy checks.",
+    "Validate full Jones response on a second grid."
+  ],
+  "replacement_gate": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\yee_validation_20261016\\PRE_SWEEP_GATE.json"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETE_SPOTCHECK_RUNS",
+  "cases_nm": [
+    [
+      75,
+      250
+    ],
+    [
+      125,
+      200
+    ]
+  ],
+  "requested_durations_fs": [
+    800,
+    1600,
+    3200,
+    6400
+  ]
+}

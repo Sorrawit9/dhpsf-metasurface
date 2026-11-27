@@ -1,0 +1,24 @@
+{
+  "phase_rmse_rad": 0.2450960449720863,
+  "opd_rmse_nm": 20.752387451657103,
+  "failed_fits": 0,
+  "high_residual_fits": 0,
+  "apertures": 289,
+  "max_image_fit_rmse": 0.00811420825653216,
+  "case": "tilt_xy",
+  "input": "LP",
+  "channel": "RCP",
+  "noise_fraction": 0.0,
+  "seed": 123,
+  "noise": {
+    "sigma_gray": 0.0,
+    "fraction_of_reference_peak": 0.0,
+    "seed": 123,
+    "fraction_clipped_low": 0.0,
+    "fraction_clipped_high": 0.0
+  },
+  "clean_reference_peak_gray": 200.0,
+  "gain": 1.0925353393155266,
+  "readout_file": "tilt_xy_LP_RCP_noise0_seed123_readout.json",
+  "array_file": "tilt_xy_LP_RCP_noise0_seed123.npz"
+}

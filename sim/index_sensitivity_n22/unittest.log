@@ -1,0 +1,21 @@
+BUILD dx=12.5 nm grid=(1, 28, 28, 280) steps=3498
+BUILD dx=12.5 nm grid=(1, 28, 28, 280) steps=3498
+Relative transmitted-flux error: 0.0
+CHUNK_CONTINUATION_MATCHES_ORDINARY_SOLVE
+test_uniform_field_energy_and_regions (test_decay_monitor.DecayTests.test_uniform_field_energy_and_regions) ... ok
+test_window_max_does_not_mistake_zero_crossing_for_decay (test_decay_monitor.DecayTests.test_window_max_does_not_mistake_zero_crossing_for_decay) ... ok
+test_axis_cancellation_does_not_hide_energy_error (test_full_jones.FullJonesTests.test_axis_cancellation_does_not_hide_energy_error) ... ok
+test_full_matrix_keeps_off_diagonal_response (test_full_jones.FullJonesTests.test_full_matrix_keeps_off_diagonal_response) ... ok
+test_recovers_diagonal_jones_and_separate_energy (test_library_trial.LibraryTests.test_recovers_diagonal_jones_and_separate_energy) ... ok
+test_wrapped_phase_and_axis_energy_gate (test_library_trial.LibraryTests.test_wrapped_phase_and_axis_energy_gate) ... ok
+test_circle_basis_rotation_has_opposite_double_angle_phase (test_rotated_material_trial.RotationTests.test_circle_basis_rotation_has_opposite_double_angle_phase) ... ok
+test_half_turn_same_mask (test_rotated_material_trial.RotationTests.test_half_turn_same_mask) ... ok
+test_zero_and_quarter_turn_match_integer_library_placement (test_rotated_material_trial.RotationTests.test_zero_and_quarter_turn_match_integer_library_placement) ... ok
+test_constant_material_is_unchanged (test_yee_material.MaterialTests.test_constant_material_is_unchanged) ... ok
+test_does_not_wrap_z_boundaries (test_yee_material.MaterialTests.test_does_not_wrap_z_boundaries) ... ok
+test_transverse_mirrors_use_component_positions (test_yee_material.MaterialTests.test_transverse_mirrors_use_component_positions) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.405s
+
+OK

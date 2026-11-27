@@ -1,0 +1,13 @@
+{
+  "interference": "Saved 12-shape single-aperture pupil; scalar Fresnel calculation. Randomized phase is a new numerical control, not FDTD.",
+  "camera": "Saved whole-chip LP images, flat and defocus; camera pixel 1.67 um. Known-layout reference calibration.",
+  "selected_LCP_window_um": [
+    440.0,
+    440.0
+  ],
+  "fitted_shift_um": [
+    2.092086247090549,
+    2.094406710204285
+  ],
+  "equal_pupil_energy_verified": true
+}

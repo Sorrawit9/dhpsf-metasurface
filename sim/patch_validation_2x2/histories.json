@@ -1,0 +1,1562 @@
+{
+  "edge_left_before_R": [
+    {
+      "name": "edge_left_before_R",
+      "site": "edge_left",
+      "version": "before",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.8424905486584171,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": 0.7338780028662503,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.8451622964912131,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.7314582080406248,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        }
+      ],
+      "cells_yx": [
+        [
+          129,
+          12
+        ],
+        [
+          129,
+          13
+        ],
+        [
+          130,
+          12
+        ],
+        [
+          130,
+          13
+        ]
+      ],
+      "x_um": -36.05,
+      "y_um": 4.8999999999999995,
+      "target_l_real": -0.13134735871322967,
+      "target_l_imag": 0.9807895510935145,
+      "target_r_real": 0.3449593899679487,
+      "target_r_imag": -0.9292839252660492,
+      "duration_fs": 400,
+      "input_hand": 1,
+      "transmission": 0.9597333144217123,
+      "reflection": 0.040520048149863416,
+      "energy_balance": 1.0002533625715757,
+      "passes_energy": true,
+      "final_max_e": 0.009033900685608387,
+      "runtime_s": 158.72745159999977,
+      "zeroth_order_transmission": 0.7638013672558271,
+      "other_order_transmission": 0.19593194716588513,
+      "predicted_cross_power": 0.6385674921844735,
+      "measured_cross_power": 0.5685814303499024,
+      "power_difference_pp": -6.998606183457112,
+      "phase_difference_deg": -28.87609518158913,
+      "complex_relative_error": 0.48767345743763335,
+      "measured_c_real": -0.16860776328872903,
+      "measured_c_imag": -0.7349509184351526,
+      "field_power_vs_flux_error": -7.271772809458454e-07,
+      "resolved": true,
+      "target_complex_error": 0.3015165384481053,
+      "phase_to_target_deg": -33.286276500701646
+    }
+  ],
+  "edge_left_after_R": [
+    {
+      "name": "edge_left_after_R",
+      "site": "edge_left",
+      "version": "after",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.7283057781364796,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": 0.7338780028662503,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.8451622964912131,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.7314582080406248,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        }
+      ],
+      "cells_yx": [
+        [
+          129,
+          12
+        ],
+        [
+          129,
+          13
+        ],
+        [
+          130,
+          12
+        ],
+        [
+          130,
+          13
+        ]
+      ],
+      "x_um": -36.05,
+      "y_um": 4.8999999999999995,
+      "target_l_real": -0.13134735871322967,
+      "target_l_imag": 0.9807895510935145,
+      "target_r_real": 0.3449593899679487,
+      "target_r_imag": -0.9292839252660492,
+      "duration_fs": 400,
+      "input_hand": 1,
+      "transmission": 0.788222281937831,
+      "reflection": 0.21103978532289025,
+      "energy_balance": 0.9992620672607212,
+      "passes_energy": true,
+      "final_max_e": 0.0064552859403193,
+      "runtime_s": 153.1510699999999,
+      "zeroth_order_transmission": 0.5621190108920062,
+      "other_order_transmission": 0.22610327104582473,
+      "predicted_cross_power": 0.6076762521626087,
+      "measured_cross_power": 0.5135544231776551,
+      "power_difference_pp": -9.412182898495358,
+      "phase_difference_deg": -23.121488810974018,
+      "complex_relative_error": 0.3926822472076275,
+      "measured_c_real": -0.023013876907357043,
+      "measured_c_imag": -0.7162574848805059,
+      "field_power_vs_flux_error": -5.478719233842355e-07,
+      "resolved": true,
+      "target_complex_error": 0.18078458943822048,
+      "phase_to_target_deg": -22.205746422037222
+    }
+  ],
+  "edge_top_before_R": [
+    {
+      "name": "edge_top_before_R",
+      "site": "edge_top",
+      "version": "before",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": -1.512006989174468,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": -1.5046575838062308,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": 0.0586603091388539,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": 0.06599349248633773,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        }
+      ],
+      "cells_yx": [
+        [
+          218,
+          123
+        ],
+        [
+          218,
+          124
+        ],
+        [
+          219,
+          123
+        ],
+        [
+          219,
+          124
+        ]
+      ],
+      "x_um": 2.8,
+      "y_um": 36.05,
+      "target_l_real": -0.91080609702459,
+      "target_l_imag": -0.3800663686060481,
+      "target_r_real": -0.9759720719500223,
+      "target_r_imag": -0.14325031862144755,
+      "duration_fs": 400,
+      "input_hand": 1,
+      "transmission": 0.9626023447993344,
+      "reflection": 0.03666375482268996,
+      "energy_balance": 0.9992660996220243,
+      "passes_energy": true,
+      "final_max_e": 0.003583288984373212,
+      "runtime_s": 141.81756729999688,
+      "zeroth_order_transmission": 0.7579540964202658,
+      "other_order_transmission": 0.2046482483790686,
+      "predicted_cross_power": 0.635686333587448,
+      "measured_cross_power": 0.608263769835251,
+      "power_difference_pp": -2.7422563752196982,
+      "phase_difference_deg": -29.352192504322016,
+      "complex_relative_error": 0.5016276262484229,
+      "measured_c_real": -0.6952617621769127,
+      "measured_c_imag": 0.35337636011751694,
+      "field_power_vs_flux_error": -8.44135100264154e-07,
+      "resolved": true,
+      "target_complex_error": 0.3254363360482099,
+      "phase_to_target_deg": -35.292664583891074
+    }
+  ],
+  "edge_top_after_R": [
+    {
+      "name": "edge_top_after_R",
+      "site": "edge_top",
+      "version": "after",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": -1.512006989174468,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": -1.5046575838062308,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": -1.5121360176560428,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": 0.06599349248633773,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        }
+      ],
+      "cells_yx": [
+        [
+          218,
+          123
+        ],
+        [
+          218,
+          124
+        ],
+        [
+          219,
+          123
+        ],
+        [
+          219,
+          124
+        ]
+      ],
+      "x_um": 2.8,
+      "y_um": 36.05,
+      "target_l_real": -0.91080609702459,
+      "target_l_imag": -0.3800663686060481,
+      "target_r_real": -0.9759720719500223,
+      "target_r_imag": -0.14325031862144755,
+      "duration_fs": 400,
+      "input_hand": 1,
+      "transmission": 0.7697946102786171,
+      "reflection": 0.2295041199616088,
+      "energy_balance": 0.9992987302402259,
+      "passes_energy": true,
+      "final_max_e": 0.0035726067144423723,
+      "runtime_s": 161.80934680000064,
+      "zeroth_order_transmission": 0.597401343873088,
+      "other_order_transmission": 0.1723932664055291,
+      "predicted_cross_power": 0.6043117417239514,
+      "measured_cross_power": 0.5627414067081726,
+      "power_difference_pp": -4.157033501577878,
+      "phase_difference_deg": -21.33647177082713,
+      "complex_relative_error": 0.36538617955109537,
+      "measured_c_real": -0.729144122686875,
+      "measured_c_imag": 0.176324289476408,
+      "field_power_vs_flux_error": -7.018669978542391e-07,
+      "resolved": true,
+      "target_complex_error": 0.16305196667834876,
+      "phase_to_target_deg": -21.94457257929486
+    }
+  ],
+  "edge_right_before_R": [
+    {
+      "name": "edge_right_before_R",
+      "site": "edge_right",
+      "version": "before",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.8117102640345905,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7543411597929506,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7579196518969136,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7529261463038894,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        }
+      ],
+      "cells_yx": [
+        [
+          129,
+          212
+        ],
+        [
+          129,
+          213
+        ],
+        [
+          130,
+          212
+        ],
+        [
+          130,
+          213
+        ]
+      ],
+      "x_um": 33.949999999999996,
+      "y_um": 4.8999999999999995,
+      "target_l_real": -0.03857764534309023,
+      "target_l_imag": 0.9841433732093168,
+      "target_r_real": -0.07674512662288432,
+      "target_r_imag": -0.9801481578285862,
+      "duration_fs": 400,
+      "input_hand": 1,
+      "transmission": 0.9503997043624216,
+      "reflection": 0.0586127789218654,
+      "energy_balance": 1.009012483284287,
+      "passes_energy": false,
+      "final_max_e": 0.047500476241111755,
+      "runtime_s": 130.02318089999972,
+      "zeroth_order_transmission": 0.8677292029567383,
+      "other_order_transmission": 0.08267050140568333,
+      "predicted_cross_power": 0.7043418191753561,
+      "measured_cross_power": 0.4282301590662827,
+      "power_difference_pp": -27.61116601090734,
+      "phase_difference_deg": -24.999119161643694,
+      "complex_relative_error": 0.44115393888360055,
+      "measured_c_real": -0.3093911701217585,
+      "measured_c_imag": -0.5766344274468632,
+      "field_power_vs_flux_error": -1.076307315273084e-06,
+      "resolved": false,
+      "target_complex_error": 0.21694751216225389,
+      "phase_to_target_deg": -23.738528434095173
+    },
+    {
+      "name": "edge_right_before_R",
+      "site": "edge_right",
+      "version": "before",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.8117102640345905,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7543411597929506,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7579196518969136,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7529261463038894,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        }
+      ],
+      "cells_yx": [
+        [
+          129,
+          212
+        ],
+        [
+          129,
+          213
+        ],
+        [
+          130,
+          212
+        ],
+        [
+          130,
+          213
+        ]
+      ],
+      "x_um": 33.949999999999996,
+      "y_um": 4.8999999999999995,
+      "target_l_real": -0.03857764534309023,
+      "target_l_imag": 0.9841433732093168,
+      "target_r_real": -0.07674512662288432,
+      "target_r_imag": -0.9801481578285862,
+      "duration_fs": 800,
+      "input_hand": 1,
+      "transmission": 0.9459380080987658,
+      "reflection": 0.05228975317728829,
+      "energy_balance": 0.9982277612760542,
+      "passes_energy": true,
+      "final_max_e": 0.011385468766093254,
+      "runtime_s": 301.55581690000326,
+      "zeroth_order_transmission": 0.8702590476699735,
+      "other_order_transmission": 0.0756789604287923,
+      "predicted_cross_power": 0.7043418191753561,
+      "measured_cross_power": 0.4255839652243185,
+      "power_difference_pp": -27.875785395103758,
+      "phase_difference_deg": -25.321867687921472,
+      "complex_relative_error": 0.44604561051679475,
+      "measured_c_real": -0.31166700088685206,
+      "measured_c_imag": -0.5731035209999267,
+      "field_power_vs_flux_error": -9.411652108770596e-07,
+      "resolved": true,
+      "target_complex_error": 0.22087362337867084,
+      "phase_to_target_deg": -24.06127696037294
+    }
+  ],
+  "edge_right_after_R": [
+    {
+      "name": "edge_right_after_R",
+      "site": "edge_right",
+      "version": "after",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.8117102640345905,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7543411597929506,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.8128766748979831,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7529261463038894,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        }
+      ],
+      "cells_yx": [
+        [
+          129,
+          212
+        ],
+        [
+          129,
+          213
+        ],
+        [
+          130,
+          212
+        ],
+        [
+          130,
+          213
+        ]
+      ],
+      "x_um": 33.949999999999996,
+      "y_um": 4.8999999999999995,
+      "target_l_real": -0.03857764534309023,
+      "target_l_imag": 0.9841433732093168,
+      "target_r_real": -0.07674512662288432,
+      "target_r_imag": -0.9801481578285862,
+      "duration_fs": 400,
+      "input_hand": 1,
+      "transmission": 0.9637216348341185,
+      "reflection": 0.03507335116569299,
+      "energy_balance": 0.9987949859998115,
+      "passes_energy": true,
+      "final_max_e": 0.01309994701296091,
+      "runtime_s": 122.3508413999989,
+      "zeroth_order_transmission": 0.7645794324338532,
+      "other_order_transmission": 0.19914220240026537,
+      "predicted_cross_power": 0.6521300652937182,
+      "measured_cross_power": 0.5904560755784635,
+      "power_difference_pp": -6.167398971525473,
+      "phase_difference_deg": -29.459526740539115,
+      "complex_relative_error": 0.498407628046084,
+      "measured_c_real": -0.3592634090610656,
+      "measured_c_imag": -0.6792539131195969,
+      "field_power_vs_flux_error": -1.1694834517461672e-06,
+      "resolved": true,
+      "target_complex_error": 0.17035392641081307,
+      "phase_to_target_deg": -23.397662471016556
+    }
+  ],
+  "edge_left_before_L": [
+    {
+      "name": "edge_left_before_L",
+      "site": "edge_left",
+      "version": "before",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.8424905486584171,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": 0.7338780028662503,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.8451622964912131,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.7314582080406248,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        }
+      ],
+      "cells_yx": [
+        [
+          129,
+          12
+        ],
+        [
+          129,
+          13
+        ],
+        [
+          130,
+          12
+        ],
+        [
+          130,
+          13
+        ]
+      ],
+      "x_um": -36.05,
+      "y_um": 4.8999999999999995,
+      "target_l_real": -0.13134735871322967,
+      "target_l_imag": 0.9807895510935145,
+      "target_r_real": 0.3449593899679487,
+      "target_r_imag": -0.9292839252660492,
+      "duration_fs": 400,
+      "input_hand": -1,
+      "transmission": 0.949806480687833,
+      "reflection": 0.0508905759992097,
+      "energy_balance": 1.0006970566870428,
+      "passes_energy": true,
+      "final_max_e": 0.04096386954188347,
+      "runtime_s": 155.52737669999988,
+      "zeroth_order_transmission": 0.736925947652131,
+      "other_order_transmission": 0.21288053303570198,
+      "predicted_cross_power": 0.6342556539852705,
+      "measured_cross_power": 0.5455323534605163,
+      "power_difference_pp": -8.87233005247542,
+      "phase_difference_deg": -25.102190308991148,
+      "complex_relative_error": 0.4247974305069788,
+      "measured_c_real": 0.27586207388136674,
+      "measured_c_imag": 0.6851514209679403,
+      "field_power_vs_flux_error": -6.980093962827283e-07,
+      "resolved": false,
+      "target_complex_error": 0.253221425978159,
+      "phase_to_target_deg": -29.558831544150074
+    },
+    {
+      "name": "edge_left_before_L",
+      "site": "edge_left",
+      "version": "before",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.8424905486584171,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": 0.7338780028662503,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.8451622964912131,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.7314582080406248,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        }
+      ],
+      "cells_yx": [
+        [
+          129,
+          12
+        ],
+        [
+          129,
+          13
+        ],
+        [
+          130,
+          12
+        ],
+        [
+          130,
+          13
+        ]
+      ],
+      "x_um": -36.05,
+      "y_um": 4.8999999999999995,
+      "target_l_real": -0.13134735871322967,
+      "target_l_imag": 0.9807895510935145,
+      "target_r_real": 0.3449593899679487,
+      "target_r_imag": -0.9292839252660492,
+      "duration_fs": 800,
+      "input_hand": -1,
+      "transmission": 0.9481342300339888,
+      "reflection": 0.05127452468135927,
+      "energy_balance": 0.9994087547153481,
+      "passes_energy": true,
+      "final_max_e": 0.007297620177268982,
+      "runtime_s": 300.76312889999826,
+      "zeroth_order_transmission": 0.7377651884111365,
+      "other_order_transmission": 0.2103690416228523,
+      "predicted_cross_power": 0.6342556539852705,
+      "measured_cross_power": 0.5467764160021429,
+      "power_difference_pp": -8.747923798312762,
+      "phase_difference_deg": -25.050854902748878,
+      "complex_relative_error": 0.4240224574514003,
+      "measured_c_real": 0.27556175369778335,
+      "measured_c_imag": 0.6861793758931735,
+      "field_power_vs_flux_error": -7.550407514766988e-07,
+      "resolved": true,
+      "target_complex_error": 0.252370181094694,
+      "phase_to_target_deg": -29.5074961379078
+    }
+  ],
+  "edge_left_after_L": [
+    {
+      "name": "edge_left_after_L",
+      "site": "edge_left",
+      "version": "after",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.7283057781364796,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": 0.7338780028662503,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.8451622964912131,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.7314582080406248,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        }
+      ],
+      "cells_yx": [
+        [
+          129,
+          12
+        ],
+        [
+          129,
+          13
+        ],
+        [
+          130,
+          12
+        ],
+        [
+          130,
+          13
+        ]
+      ],
+      "x_um": -36.05,
+      "y_um": 4.8999999999999995,
+      "target_l_real": -0.13134735871322967,
+      "target_l_imag": 0.9807895510935145,
+      "target_r_real": 0.3449593899679487,
+      "target_r_imag": -0.9292839252660492,
+      "duration_fs": 400,
+      "input_hand": -1,
+      "transmission": 0.7863101343532918,
+      "reflection": 0.21290977561411964,
+      "energy_balance": 0.9992199099674114,
+      "passes_energy": true,
+      "final_max_e": 0.004445288795977831,
+      "runtime_s": 135.6621363000013,
+      "zeroth_order_transmission": 0.5640782070880951,
+      "other_order_transmission": 0.2222319272651967,
+      "predicted_cross_power": 0.6040931174209336,
+      "measured_cross_power": 0.5151684874107894,
+      "power_difference_pp": -8.892463001014427,
+      "phase_difference_deg": -22.756760703154058,
+      "complex_relative_error": 0.3868220088424291,
+      "measured_c_real": 0.17649696604541493,
+      "measured_c_imag": 0.6957135246547627,
+      "field_power_vs_flux_error": -6.590605048373277e-07,
+      "resolved": true,
+      "target_complex_error": 0.17603646913621382,
+      "phase_to_target_deg": -21.862831884171314
+    }
+  ],
+  "edge_top_before_L": [
+    {
+      "name": "edge_top_before_L",
+      "site": "edge_top",
+      "version": "before",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": -1.512006989174468,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": -1.5046575838062308,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": 0.0586603091388539,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": 0.06599349248633773,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        }
+      ],
+      "cells_yx": [
+        [
+          218,
+          123
+        ],
+        [
+          218,
+          124
+        ],
+        [
+          219,
+          123
+        ],
+        [
+          219,
+          124
+        ]
+      ],
+      "x_um": 2.8,
+      "y_um": 36.05,
+      "target_l_real": -0.91080609702459,
+      "target_l_imag": -0.3800663686060481,
+      "target_r_real": -0.9759720719500223,
+      "target_r_imag": -0.14325031862144755,
+      "duration_fs": 400,
+      "input_hand": -1,
+      "transmission": 0.96592397031571,
+      "reflection": 0.033513117130276944,
+      "energy_balance": 0.9994370874459869,
+      "passes_energy": true,
+      "final_max_e": 0.003162847366183996,
+      "runtime_s": 110.22479649999877,
+      "zeroth_order_transmission": 0.7954887637127159,
+      "other_order_transmission": 0.17043520660299405,
+      "predicted_cross_power": 0.6371140253466073,
+      "measured_cross_power": 0.6470731760014898,
+      "power_difference_pp": 0.9959150654882509,
+      "phase_difference_deg": -23.052588003300645,
+      "complex_relative_error": 0.4012634398707872,
+      "measured_c_real": -0.7994955284447978,
+      "measured_c_imag": 0.0887697921494881,
+      "field_power_vs_flux_error": -9.001358131088821e-07,
+      "resolved": true,
+      "target_complex_error": 0.23219738830954764,
+      "phase_to_target_deg": -28.985808768971044
+    }
+  ],
+  "edge_top_after_L": [
+    {
+      "name": "edge_top_after_L",
+      "site": "edge_top",
+      "version": "after",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": -1.512006989174468,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": -1.5046575838062308,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": -1.5121360176560428,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": 0.06599349248633773,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        }
+      ],
+      "cells_yx": [
+        [
+          218,
+          123
+        ],
+        [
+          218,
+          124
+        ],
+        [
+          219,
+          123
+        ],
+        [
+          219,
+          124
+        ]
+      ],
+      "x_um": 2.8,
+      "y_um": 36.05,
+      "target_l_real": -0.91080609702459,
+      "target_l_imag": -0.3800663686060481,
+      "target_r_real": -0.9759720719500223,
+      "target_r_imag": -0.14325031862144755,
+      "duration_fs": 400,
+      "input_hand": -1,
+      "transmission": 0.7886978015018875,
+      "reflection": 0.21061346143083753,
+      "energy_balance": 0.999311262932725,
+      "passes_energy": true,
+      "final_max_e": 0.004967764485627413,
+      "runtime_s": 154.57288100000005,
+      "zeroth_order_transmission": 0.6461495638508372,
+      "other_order_transmission": 0.1425482376510503,
+      "predicted_cross_power": 0.6074396151083676,
+      "measured_cross_power": 0.6129695412446532,
+      "power_difference_pp": 0.5529926136285557,
+      "phase_difference_deg": -19.617120704289555,
+      "complex_relative_error": 0.34151644692210376,
+      "measured_c_real": -0.7822117667595933,
+      "measured_c_imag": -0.03338103035391543,
+      "field_power_vs_flux_error": -7.288288388362929e-07,
+      "resolved": true,
+      "target_complex_error": 0.1367272255352987,
+      "phase_to_target_deg": -20.206454850712202
+    }
+  ],
+  "edge_right_before_L": [
+    {
+      "name": "edge_right_before_L",
+      "site": "edge_right",
+      "version": "before",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.8117102640345905,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7543411597929506,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7579196518969136,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7529261463038894,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        }
+      ],
+      "cells_yx": [
+        [
+          129,
+          212
+        ],
+        [
+          129,
+          213
+        ],
+        [
+          130,
+          212
+        ],
+        [
+          130,
+          213
+        ]
+      ],
+      "x_um": 33.949999999999996,
+      "y_um": 4.8999999999999995,
+      "target_l_real": -0.03857764534309023,
+      "target_l_imag": 0.9841433732093168,
+      "target_r_real": -0.07674512662288432,
+      "target_r_imag": -0.9801481578285862,
+      "duration_fs": 400,
+      "input_hand": -1,
+      "transmission": 0.9481725781707225,
+      "reflection": 0.06087870790229914,
+      "energy_balance": 1.0090512860730216,
+      "passes_energy": false,
+      "final_max_e": 0.035784829407930374,
+      "runtime_s": 166.04194079999797,
+      "zeroth_order_transmission": 0.8560052389105912,
+      "other_order_transmission": 0.09216733926013132,
+      "predicted_cross_power": 0.7057147439207764,
+      "measured_cross_power": 0.41624634847615394,
+      "power_difference_pp": -28.946839544462243,
+      "phase_difference_deg": -25.400284799963444,
+      "complex_relative_error": 0.4497827819183581,
+      "measured_c_real": 0.24029255640853303,
+      "measured_c_imag": 0.5987535685161349,
+      "field_power_vs_flux_error": -9.285345592413563e-07,
+      "resolved": false,
+      "target_complex_error": 0.22629389098643996,
+      "phase_to_target_deg": -24.11144240031939
+    },
+    {
+      "name": "edge_right_before_L",
+      "site": "edge_right",
+      "version": "before",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.8117102640345905,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7543411597929506,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7579196518969136,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7529261463038894,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        }
+      ],
+      "cells_yx": [
+        [
+          129,
+          212
+        ],
+        [
+          129,
+          213
+        ],
+        [
+          130,
+          212
+        ],
+        [
+          130,
+          213
+        ]
+      ],
+      "x_um": 33.949999999999996,
+      "y_um": 4.8999999999999995,
+      "target_l_real": -0.03857764534309023,
+      "target_l_imag": 0.9841433732093168,
+      "target_r_real": -0.07674512662288432,
+      "target_r_imag": -0.9801481578285862,
+      "duration_fs": 800,
+      "input_hand": -1,
+      "transmission": 0.9434026250744022,
+      "reflection": 0.05479174129542611,
+      "energy_balance": 0.9981943663698283,
+      "passes_energy": true,
+      "final_max_e": 0.002457544207572937,
+      "runtime_s": 253.36616310000318,
+      "zeroth_order_transmission": 0.8582519185963653,
+      "other_order_transmission": 0.08515070647803691,
+      "predicted_cross_power": 0.7057147439207764,
+      "measured_cross_power": 0.41367810576389324,
+      "power_difference_pp": -29.203663815688312,
+      "phase_difference_deg": -25.74622464380188,
+      "complex_relative_error": 0.45491027712023935,
+      "measured_c_real": 0.24314969568943368,
+      "measured_c_imag": 0.5954463294454245,
+      "field_power_vs_flux_error": -9.695796586717265e-07,
+      "resolved": true,
+      "target_complex_error": 0.2304556865160452,
+      "phase_to_target_deg": -24.457382244157827
+    }
+  ],
+  "edge_right_after_L": [
+    {
+      "name": "edge_right_after_L",
+      "site": "edge_right",
+      "version": "after",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.8117102640345905,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7543411597929506,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.8128766748979831,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7529261463038894,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        }
+      ],
+      "cells_yx": [
+        [
+          129,
+          212
+        ],
+        [
+          129,
+          213
+        ],
+        [
+          130,
+          212
+        ],
+        [
+          130,
+          213
+        ]
+      ],
+      "x_um": 33.949999999999996,
+      "y_um": 4.8999999999999995,
+      "target_l_real": -0.03857764534309023,
+      "target_l_imag": 0.9841433732093168,
+      "target_r_real": -0.07674512662288432,
+      "target_r_imag": -0.9801481578285862,
+      "duration_fs": 400,
+      "input_hand": -1,
+      "transmission": 0.9489411835877678,
+      "reflection": 0.04986728754962317,
+      "energy_balance": 0.998808471137391,
+      "passes_energy": true,
+      "final_max_e": 0.034808382391929626,
+      "runtime_s": 158.35050609999962,
+      "zeroth_order_transmission": 0.738908891851004,
+      "other_order_transmission": 0.21003229173676385,
+      "predicted_cross_power": 0.6543452696447917,
+      "measured_cross_power": 0.569944416155721,
+      "power_difference_pp": -8.440085348907067,
+      "phase_difference_deg": -27.74855631035025,
+      "complex_relative_error": 0.4680889909284217,
+      "measured_c_real": 0.25079565556459765,
+      "measured_c_imag": 0.7120715942274658,
+      "field_power_vs_flux_error": -1.0878309740780523e-06,
+      "resolved": false,
+      "target_complex_error": 0.15775996019656044,
+      "phase_to_target_deg": -21.64735306963113
+    },
+    {
+      "name": "edge_right_after_L",
+      "site": "edge_right",
+      "version": "after",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.8117102640345905,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7543411597929506,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 0,
+          "cell_y": 1,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": 0.8128766748979831,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 1,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.7529261463038894,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        }
+      ],
+      "cells_yx": [
+        [
+          129,
+          212
+        ],
+        [
+          129,
+          213
+        ],
+        [
+          130,
+          212
+        ],
+        [
+          130,
+          213
+        ]
+      ],
+      "x_um": 33.949999999999996,
+      "y_um": 4.8999999999999995,
+      "target_l_real": -0.03857764534309023,
+      "target_l_imag": 0.9841433732093168,
+      "target_r_real": -0.07674512662288432,
+      "target_r_imag": -0.9801481578285862,
+      "duration_fs": 800,
+      "input_hand": -1,
+      "transmission": 0.9506247064413315,
+      "reflection": 0.049018817323071215,
+      "energy_balance": 0.9996435237644027,
+      "passes_energy": true,
+      "final_max_e": 0.009685171768069267,
+      "runtime_s": 279.22819270000036,
+      "zeroth_order_transmission": 0.7376055083558154,
+      "other_order_transmission": 0.21301919808551606,
+      "predicted_cross_power": 0.6543452696447917,
+      "measured_cross_power": 0.5683207808950785,
+      "power_difference_pp": -8.602448874971314,
+      "phase_difference_deg": -27.77369874636153,
+      "complex_relative_error": 0.4683605309209109,
+      "measured_c_real": 0.25075017290547197,
+      "measured_c_imag": 0.7109466447511757,
+      "field_power_vs_flux_error": -8.149384077560384e-07,
+      "resolved": true,
+      "target_complex_error": 0.1583470388527043,
+      "phase_to_target_deg": -21.672495505642406
+    }
+  ]
+}

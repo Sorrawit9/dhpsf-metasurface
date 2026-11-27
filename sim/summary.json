@@ -1,0 +1,60 @@
+{
+  "bare_fresnel_expected_transmission": 0.9650340405843083,
+  "bare_fdtd_grid10_transmission": 0.964675297358591,
+  "duration_check": "100x200 and 200x100 compared at 80/240 fs; minor changes. Larger resonant cases not accepted at 240 fs.",
+  "mesh_check": "25, 12.5, and 10 nm tested for 100x200; preliminary mesh sensitivity, not asymptotic convergence proof.",
+  "sample_groups": [
+    {
+      "width_x_nm": 100,
+      "width_y_nm": 200,
+      "grid_nm": 10,
+      "transmission_x": 0.987553480713743,
+      "transmission_y": 0.9826643321079721,
+      "phase_x_relative_bare_deg": 94.82185385818617,
+      "phase_y_relative_bare_deg": 175.83350982096266,
+      "retardance_deg": 81.0116559627765,
+      "circular_cross_power": 0.41559083022382426,
+      "circular_co_power": 0.5694935711348026,
+      "max_energy_error": 0.0003830734350207532
+    },
+    {
+      "width_x_nm": 75,
+      "width_y_nm": 250,
+      "grid_nm": 12.5,
+      "transmission_x": 0.973982898004314,
+      "transmission_y": 0.9782651942213925,
+      "phase_x_relative_bare_deg": 70.1279966254861,
+      "phase_y_relative_bare_deg": 179.01355337326623,
+      "retardance_deg": 108.88555674778014,
+      "circular_cross_power": 0.6460120748710609,
+      "circular_co_power": 0.33007426624959524,
+      "max_energy_error": 0.0001264828017093489
+    }
+  ],
+  "rejected_short_runs": [
+    {
+      "kind": "pillar",
+      "width_x_nm": 250,
+      "width_y_nm": 150,
+      "grid_nm": 12.5,
+      "transmission": 0.9508696006815421,
+      "reflection": 0.13211889262991897,
+      "energy_balance": 1.082988493311461,
+      "phase_relative_bare_deg": -26.967991157678167,
+      "amplitude_relative_bare": 0.9929132921364099,
+      "runtime_s": 11.019074800002272
+    },
+    {
+      "kind": "pillar",
+      "width_x_nm": 200,
+      "width_y_nm": 200,
+      "grid_nm": 12.5,
+      "transmission": 1.043607596657543,
+      "reflection": 0.018896674663873732,
+      "energy_balance": 1.0625042713214168,
+      "phase_relative_bare_deg": -38.823143703752656,
+      "amplitude_relative_bare": 1.0402046217161844,
+      "runtime_s": 11.585596899996744
+    }
+  ]
+}

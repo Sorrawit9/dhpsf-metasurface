@@ -1,0 +1,190 @@
+[
+  {
+    "x_um": -14.7,
+    "y_um": -0.175,
+    "original_pair_axis": "y",
+    "selection": "high local contrast within 3 \u00b5m",
+    "contrast": 0.19586457940711482,
+    "name": "baseline",
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 137.5,
+        "length_nm": 250.0,
+        "theta_rad": -2.9269010637950625,
+        "c_real": -0.8741255829627395,
+        "c_imag": 0.06530804758491698,
+        "a_real": -0.0270287245540341,
+        "a_imag": -0.46507153921190986
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": -1.5707963267948957,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      }
+    ],
+    "original_site": "middle_change",
+    "cells_yx": [
+      [
+        114,
+        73
+      ],
+      [
+        115,
+        73
+      ]
+    ],
+    "target_r_real": -0.9094193574011655,
+    "target_r_imag": 0.0021321717300762655,
+    "predicted_model_target_error": 0.038176839212623936,
+    "predicted_model_phase_to_target_deg": 1.4268861349067643
+  },
+  {
+    "x_um": -14.7,
+    "y_um": -0.175,
+    "original_pair_axis": "y",
+    "selection": "high local contrast within 3 \u00b5m",
+    "contrast": 0.19586457940711482,
+    "name": "replace_62",
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 62.5,
+        "length_nm": 262.5,
+        "theta_rad": -1.356104737000166,
+        "c_real": 0.7362902558676243,
+        "c_imag": 0.20522128734998382,
+        "a_real": -0.17680336943364056,
+        "a_imag": 0.6041568335697045
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": -1.5707963267948957,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      }
+    ],
+    "original_site": "middle_change",
+    "cells_yx": [
+      [
+        114,
+        73
+      ],
+      [
+        115,
+        73
+      ]
+    ],
+    "target_r_real": -0.9094193574011655,
+    "target_r_imag": 0.0021321717300762655,
+    "predicted_model_target_error": 0.06923330137717858,
+    "predicted_model_phase_to_target_deg": 13.45853231512021
+  },
+  {
+    "x_um": -14.7,
+    "y_um": -0.175,
+    "original_pair_axis": "y",
+    "selection": "high local contrast within 3 \u00b5m",
+    "contrast": 0.19586457940711482,
+    "name": "replace_75",
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": -1.356104737000166,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": -1.5707963267948957,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      }
+    ],
+    "original_site": "middle_change",
+    "cells_yx": [
+      [
+        114,
+        73
+      ],
+      [
+        115,
+        73
+      ]
+    ],
+    "target_r_real": -0.9094193574011655,
+    "target_r_imag": 0.0021321717300762655,
+    "predicted_model_target_error": 0.12279360223601425,
+    "predicted_model_phase_to_target_deg": 22.359248345462913
+  },
+  {
+    "x_um": -14.7,
+    "y_um": -0.175,
+    "original_pair_axis": "y",
+    "selection": "high local contrast within 3 \u00b5m",
+    "contrast": 0.19586457940711482,
+    "name": "replace_125",
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 125.0,
+        "length_nm": 250.0,
+        "theta_rad": -2.9269010637950625,
+        "c_real": -0.7236652837938746,
+        "c_imag": 0.5153645753526743,
+        "a_real": -0.2588815804267537,
+        "a_imag": -0.3667637226541128
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": -1.5707963267948957,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      }
+    ],
+    "original_site": "middle_change",
+    "cells_yx": [
+      [
+        114,
+        73
+      ],
+      [
+        115,
+        73
+      ]
+    ],
+    "target_r_real": -0.9094193574011655,
+    "target_r_imag": 0.0021321717300762655,
+    "predicted_model_target_error": 0.15120609334352736,
+    "predicted_model_phase_to_target_deg": -15.735131392669707
+  }
+]

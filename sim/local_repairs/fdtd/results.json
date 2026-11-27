@@ -1,0 +1,933 @@
+{
+  "cases": [
+    {
+      "name": "middle_change_baseline",
+      "x_um": -14.7,
+      "y_um": -0.175,
+      "original_pair_axis": "y",
+      "selection": "high local contrast within 3 \u00b5m",
+      "contrast": 0.19586457940711482,
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -2.9269010637950625,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": -1.5707963267948957,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        }
+      ],
+      "duration_fs": 800,
+      "transmission": 0.9553598132281049,
+      "reflection": 0.04323204301359099,
+      "energy_balance": 0.9985918562416959,
+      "passes_energy": true,
+      "final_max_e": 0.06801947951316833,
+      "runtime_s": 114.3211046999968,
+      "zeroth_order_transmission": 0.7949607364837799,
+      "other_order_transmission": 0.16039907674432508,
+      "predicted_cross_power": 0.5113217959630667,
+      "measured_cross_power": 0.6360569656552483,
+      "power_difference_pp": 12.473516969218156,
+      "phase_difference_deg": -28.975291708681123,
+      "complex_relative_error": 0.5408442522837859,
+      "measured_c_real": -0.7062412305047068,
+      "measured_c_imag": 0.37051354899712624,
+      "field_power_vs_flux_error": -3.912481228995901e-07,
+      "site": "middle_change",
+      "proposal": "baseline",
+      "cells_yx": [
+        [
+          114,
+          73
+        ],
+        [
+          115,
+          73
+        ]
+      ],
+      "target_l_real": -0.9101961616391854,
+      "target_l_imag": -0.41417715807423805,
+      "target_r_real": -0.9094193574011655,
+      "target_r_imag": 0.0021321717300762655,
+      "input_hand": 1,
+      "resolved": true,
+      "target_complex_error": 0.17698619036632215,
+      "phase_to_target_deg": -27.54840557377436
+    },
+    {
+      "name": "middle_lower_baseline",
+      "x_um": 22.05,
+      "y_um": -13.125,
+      "original_pair_axis": "y",
+      "selection": "high local contrast within 3 \u00b5m",
+      "contrast": 0.0572301599645903,
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 125.0,
+          "length_nm": 250.0,
+          "theta_rad": -0.5495926468132151,
+          "c_real": -0.7236652837938746,
+          "c_imag": 0.5153645753526743,
+          "a_real": -0.2588815804267537,
+          "a_imag": -0.3667637226541128
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.551897347523008,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        }
+      ],
+      "duration_fs": 1600,
+      "input_hand": 1,
+      "transmission": 0.8761714593729438,
+      "reflection": 0.12361725763972092,
+      "energy_balance": 0.9997887170126647,
+      "passes_energy": true,
+      "final_max_e": 0.02392815425992012,
+      "runtime_s": 234.7987960999999,
+      "zeroth_order_transmission": 0.8065216544103653,
+      "other_order_transmission": 0.06964980496257855,
+      "predicted_cross_power": 0.721596222218517,
+      "measured_cross_power": 0.34397692481420916,
+      "power_difference_pp": -37.76192974043079,
+      "phase_difference_deg": -14.975521260013458,
+      "complex_relative_error": 0.377802251397355,
+      "measured_c_real": -0.517064254245458,
+      "measured_c_imag": -0.2768058557830697,
+      "field_power_vs_flux_error": 1.8082947661479665e-07,
+      "site": "middle_lower",
+      "proposal": "baseline",
+      "cells_yx": [
+        [
+          77,
+          178
+        ],
+        [
+          78,
+          178
+        ]
+      ],
+      "target_l_real": -0.17840536725147893,
+      "target_l_imag": 0.9823395377180022,
+      "target_r_real": -0.6868843900125892,
+      "target_r_imag": -0.7242023840918028,
+      "resolved": true,
+      "target_complex_error": 0.22900253205467389,
+      "phase_to_target_deg": -18.352924046992058
+    },
+    {
+      "x_um": -14.7,
+      "y_um": -0.175,
+      "original_pair_axis": "y",
+      "selection": "high local contrast within 3 \u00b5m",
+      "contrast": 0.19586457940711482,
+      "name": "middle_change_replace_62_R",
+      "site": "middle_change",
+      "proposal": "replace_62",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": -1.356104737000166,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": -1.5707963267948957,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        }
+      ],
+      "cells_yx": [
+        [
+          114,
+          73
+        ],
+        [
+          115,
+          73
+        ]
+      ],
+      "target_l_real": -0.9101961616391854,
+      "target_l_imag": -0.41417715807423805,
+      "target_r_real": -0.9094193574011655,
+      "target_r_imag": 0.0021321717300762655,
+      "duration_fs": 400,
+      "input_hand": 1,
+      "transmission": 0.9781324940319637,
+      "reflection": 0.021572191261743482,
+      "energy_balance": 0.9997046852937072,
+      "passes_energy": true,
+      "final_max_e": 0.0028230443131178617,
+      "runtime_s": 59.46279950000098,
+      "zeroth_order_transmission": 0.8801104426588169,
+      "other_order_transmission": 0.09802205137314679,
+      "predicted_cross_power": 0.5301828054637897,
+      "measured_cross_power": 0.49770686646769563,
+      "power_difference_pp": -3.2475938996094076,
+      "phase_difference_deg": 4.391048376970853,
+      "complex_relative_error": 0.08158312785422808,
+      "measured_c_real": -0.6720297792115104,
+      "measured_c_imag": -0.2146691461776103,
+      "field_power_vs_flux_error": -1.5547485248124104e-06,
+      "resolved": true,
+      "target_complex_error": 0.10335662327957215,
+      "phase_to_target_deg": 17.849580692091063
+    },
+    {
+      "x_um": -14.7,
+      "y_um": -0.175,
+      "original_pair_axis": "y",
+      "selection": "high local contrast within 3 \u00b5m",
+      "contrast": 0.19586457940711482,
+      "name": "middle_change_replace_75_R",
+      "site": "middle_change",
+      "proposal": "replace_75",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": -1.356104737000166,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": -1.5707963267948957,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        }
+      ],
+      "cells_yx": [
+        [
+          114,
+          73
+        ],
+        [
+          115,
+          73
+        ]
+      ],
+      "target_l_real": -0.9101961616391854,
+      "target_l_imag": -0.41417715807423805,
+      "target_r_real": -0.9094193574011655,
+      "target_r_imag": 0.0021321717300762655,
+      "duration_fs": 400,
+      "input_hand": 1,
+      "transmission": 0.9781653476868308,
+      "reflection": 0.021725934329622304,
+      "energy_balance": 0.9998912820164532,
+      "passes_energy": true,
+      "final_max_e": 0.0030092333909124136,
+      "runtime_s": 58.600900100002036,
+      "zeroth_order_transmission": 0.9459206749636118,
+      "other_order_transmission": 0.03224467272321907,
+      "predicted_cross_power": 0.6166904625144081,
+      "measured_cross_power": 0.5731049915315214,
+      "power_difference_pp": -4.358547098288668,
+      "phase_difference_deg": 1.0530085522263366,
+      "complex_relative_error": 0.040256354834910815,
+      "measured_c_real": -0.6954131954490981,
+      "measured_c_imag": -0.29917466324339026,
+      "field_power_vs_flux_error": -9.750260762109164e-07,
+      "resolved": true,
+      "target_complex_error": 0.13658444615518234,
+      "phase_to_target_deg": 23.41225689768925
+    },
+    {
+      "x_um": 22.05,
+      "y_um": -13.125,
+      "original_pair_axis": "y",
+      "selection": "high local contrast within 3 \u00b5m",
+      "contrast": 0.0572301599645903,
+      "name": "middle_lower_uniform_125_R",
+      "site": "middle_lower",
+      "proposal": "uniform_125",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 125.0,
+          "length_nm": 250.0,
+          "theta_rad": -0.5495926468132151,
+          "c_real": -0.7236652837938746,
+          "c_imag": 0.5153645753526743,
+          "a_real": -0.2588815804267537,
+          "a_imag": -0.3667637226541128
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 125.0,
+          "length_nm": 250.0,
+          "theta_rad": -0.551897347523008,
+          "c_real": -0.7236652837938746,
+          "c_imag": 0.5153645753526743,
+          "a_real": -0.2588815804267537,
+          "a_imag": -0.3667637226541128
+        }
+      ],
+      "cells_yx": [
+        [
+          77,
+          178
+        ],
+        [
+          78,
+          178
+        ]
+      ],
+      "target_l_real": -0.17840536725147893,
+      "target_l_imag": 0.9823395377180022,
+      "target_r_real": -0.6868843900125892,
+      "target_r_imag": -0.7242023840918028,
+      "duration_fs": 3200,
+      "input_hand": 1,
+      "transmission": 0.7388266985566143,
+      "reflection": 0.26096530382153715,
+      "energy_balance": 0.9997920023781515,
+      "passes_energy": true,
+      "final_max_e": 0.001011066371574998,
+      "runtime_s": 370.5830406000023,
+      "zeroth_order_transmission": 0.7388267552008468,
+      "other_order_transmission": -5.664423252671469e-08,
+      "predicted_cross_power": 0.7892878960646735,
+      "measured_cross_power": 0.6706095892176313,
+      "power_difference_pp": -11.867830684704227,
+      "phase_difference_deg": 24.923724573982785,
+      "complex_relative_error": 0.42167429744998974,
+      "measured_c_real": -0.4976395273512626,
+      "measured_c_imag": -0.6503572018785085,
+      "field_power_vs_flux_error": 1.3358111513595006e-06,
+      "resolved": true,
+      "target_complex_error": 0.04126672897981898,
+      "phase_to_target_deg": 6.062643304913346
+    },
+    {
+      "x_um": 22.05,
+      "y_um": -13.125,
+      "original_pair_axis": "y",
+      "selection": "high local contrast within 3 \u00b5m",
+      "contrast": 0.0572301599645903,
+      "name": "middle_lower_uniform_137_R",
+      "site": "middle_lower",
+      "proposal": "uniform_137",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.5495926468132151,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.551897347523008,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        }
+      ],
+      "cells_yx": [
+        [
+          77,
+          178
+        ],
+        [
+          78,
+          178
+        ]
+      ],
+      "target_l_real": -0.17840536725147893,
+      "target_l_imag": 0.9823395377180022,
+      "target_r_real": -0.6868843900125892,
+      "target_r_imag": -0.7242023840918028,
+      "duration_fs": 1600,
+      "input_hand": 1,
+      "transmission": 0.9211361609530007,
+      "reflection": 0.07899060175887139,
+      "energy_balance": 1.000126762711872,
+      "passes_energy": true,
+      "final_max_e": 0.028497060760855675,
+      "runtime_s": 188.56966999999713,
+      "zeroth_order_transmission": 0.9211362175972332,
+      "other_order_transmission": -5.664423252671469e-08,
+      "predicted_cross_power": 0.7683565946171087,
+      "measured_cross_power": 0.44959689983542833,
+      "power_difference_pp": -31.875969478168038,
+      "phase_difference_deg": -10.670165580214288,
+      "complex_relative_error": 0.2858384749285945,
+      "measured_c_real": -0.4472041697113665,
+      "measured_c_imag": -0.4996051745410526,
+      "field_power_vs_flux_error": -7.413385767485181e-07,
+      "resolved": true,
+      "target_complex_error": 0.10789051454162622,
+      "phase_to_target_deg": 1.6528865627952674
+    },
+    {
+      "x_um": -14.7,
+      "y_um": -0.175,
+      "original_pair_axis": "y",
+      "selection": "high local contrast within 3 \u00b5m",
+      "contrast": 0.19586457940711482,
+      "name": "middle_change_baseline_L",
+      "site": "middle_change",
+      "proposal": "baseline",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -2.9269010637950625,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": -1.5707963267948957,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        }
+      ],
+      "cells_yx": [
+        [
+          114,
+          73
+        ],
+        [
+          115,
+          73
+        ]
+      ],
+      "target_l_real": -0.9101961616391854,
+      "target_l_imag": -0.41417715807423805,
+      "target_r_real": -0.9094193574011655,
+      "target_r_imag": 0.0021321717300762655,
+      "duration_fs": 800,
+      "input_hand": -1,
+      "transmission": 0.9685173692702389,
+      "reflection": 0.029674515374713974,
+      "energy_balance": 0.9981918846449529,
+      "passes_energy": true,
+      "final_max_e": 0.061148010194301605,
+      "runtime_s": 89.24839050000082,
+      "zeroth_order_transmission": 0.8036129042782926,
+      "other_order_transmission": 0.16490446499194633,
+      "predicted_cross_power": 0.6951024027637533,
+      "measured_cross_power": 0.6438747330891011,
+      "power_difference_pp": -5.122766967465219,
+      "phase_difference_deg": -24.115140001934513,
+      "complex_relative_error": 0.41158575701468586,
+      "measured_c_real": -0.8013160640708826,
+      "measured_c_imag": -0.04203925012473968,
+      "field_power_vs_flux_error": -7.005835185314169e-07,
+      "resolved": true,
+      "target_complex_error": 0.15034149817951245,
+      "phase_to_target_deg": -21.464370511792055
+    },
+    {
+      "x_um": -14.7,
+      "y_um": -0.175,
+      "original_pair_axis": "y",
+      "selection": "high local contrast within 3 \u00b5m",
+      "contrast": 0.19586457940711482,
+      "name": "middle_change_replace_62_L",
+      "site": "middle_change",
+      "proposal": "replace_62",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 62.5,
+          "length_nm": 262.5,
+          "theta_rad": -1.356104737000166,
+          "c_real": 0.7362902558676243,
+          "c_imag": 0.20522128734998382,
+          "a_real": -0.17680336943364056,
+          "a_imag": 0.6041568335697045
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": -1.5707963267948957,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        }
+      ],
+      "cells_yx": [
+        [
+          114,
+          73
+        ],
+        [
+          115,
+          73
+        ]
+      ],
+      "target_l_real": -0.9101961616391854,
+      "target_l_imag": -0.41417715807423805,
+      "target_r_real": -0.9094193574011655,
+      "target_r_imag": 0.0021321717300762655,
+      "duration_fs": 400,
+      "input_hand": -1,
+      "transmission": 0.9787651016321919,
+      "reflection": 0.021190427344951742,
+      "energy_balance": 0.9999555289771436,
+      "passes_energy": true,
+      "final_max_e": 0.0023292573168873787,
+      "runtime_s": 47.28681789999973,
+      "zeroth_order_transmission": 0.9626396251693379,
+      "other_order_transmission": 0.016125476462854005,
+      "predicted_cross_power": 0.6132451274303624,
+      "measured_cross_power": 0.5795527518838488,
+      "power_difference_pp": -3.369237554651361,
+      "phase_difference_deg": -4.3315085837976195,
+      "complex_relative_error": 0.07955790559508928,
+      "measured_c_real": -0.638838600874792,
+      "measured_c_imag": -0.41405071418388717,
+      "field_power_vs_flux_error": -7.180378324145309e-07,
+      "resolved": true,
+      "target_complex_error": 0.07363494177205882,
+      "phase_to_target_deg": 8.480986922287206
+    },
+    {
+      "x_um": -14.7,
+      "y_um": -0.175,
+      "original_pair_axis": "y",
+      "selection": "high local contrast within 3 \u00b5m",
+      "contrast": 0.19586457940711482,
+      "name": "middle_change_replace_75_L",
+      "site": "middle_change",
+      "proposal": "replace_75",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": -1.356104737000166,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 75,
+          "length_nm": 250,
+          "theta_rad": -1.5707963267948957,
+          "c_real": 0.6621850379601404,
+          "c_imag": 0.45554697932572014,
+          "a_real": -0.32672262685878967,
+          "a_imag": 0.472574429426823
+        }
+      ],
+      "cells_yx": [
+        [
+          114,
+          73
+        ],
+        [
+          115,
+          73
+        ]
+      ],
+      "target_l_real": -0.9101961616391854,
+      "target_l_imag": -0.41417715807423805,
+      "target_r_real": -0.9094193574011655,
+      "target_r_imag": 0.0021321717300762655,
+      "duration_fs": 400,
+      "input_hand": -1,
+      "transmission": 0.9783409497151135,
+      "reflection": 0.021607649195776697,
+      "energy_balance": 0.9999485989108903,
+      "passes_energy": true,
+      "final_max_e": 0.0026817163452506065,
+      "runtime_s": 45.820498499997484,
+      "zeroth_order_transmission": 0.9645888660574921,
+      "other_order_transmission": 0.013752083657621483,
+      "predicted_cross_power": 0.6166904625144081,
+      "measured_cross_power": 0.5915411769536031,
+      "power_difference_pp": -2.514928556080498,
+      "phase_difference_deg": -5.1637912292147075,
+      "complex_relative_error": 0.09151113587144394,
+      "measured_c_real": -0.5745827839522004,
+      "measured_c_imag": -0.5112688151445796,
+      "field_power_vs_flux_error": 3.269981787568099e-07,
+      "resolved": true,
+      "target_complex_error": 0.1220631291551316,
+      "phase_to_target_deg": 17.195457116248214
+    },
+    {
+      "x_um": 22.05,
+      "y_um": -13.125,
+      "original_pair_axis": "y",
+      "selection": "high local contrast within 3 \u00b5m",
+      "contrast": 0.0572301599645903,
+      "name": "middle_lower_baseline_L",
+      "site": "middle_lower",
+      "proposal": "baseline",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 125.0,
+          "length_nm": 250.0,
+          "theta_rad": -0.5495926468132151,
+          "c_real": -0.7236652837938746,
+          "c_imag": 0.5153645753526743,
+          "a_real": -0.2588815804267537,
+          "a_imag": -0.3667637226541128
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.551897347523008,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        }
+      ],
+      "cells_yx": [
+        [
+          77,
+          178
+        ],
+        [
+          78,
+          178
+        ]
+      ],
+      "target_l_real": -0.17840536725147893,
+      "target_l_imag": 0.9823395377180022,
+      "target_r_real": -0.6868843900125892,
+      "target_r_imag": -0.7242023840918028,
+      "duration_fs": 1600,
+      "input_hand": -1,
+      "transmission": 0.9125359435896077,
+      "reflection": 0.08740937349680401,
+      "energy_balance": 0.9999453170864117,
+      "passes_energy": true,
+      "final_max_e": 0.016489896923303604,
+      "runtime_s": 176.4807757999988,
+      "zeroth_order_transmission": 0.8393620342797223,
+      "other_order_transmission": 0.07317390930988532,
+      "predicted_cross_power": 0.7234548746800329,
+      "measured_cross_power": 0.36632384079439756,
+      "power_difference_pp": -35.71310338856353,
+      "phase_difference_deg": -1.8379069683392875,
+      "complex_relative_error": 0.2896813224636914,
+      "measured_c_real": -0.05359313333996148,
+      "measured_c_imag": 0.6028694857539255,
+      "field_power_vs_flux_error": -1.3480563131329504e-06,
+      "resolved": true,
+      "target_complex_error": 0.15957561407160242,
+      "phase_to_target_deg": -5.213397035645562
+    },
+    {
+      "x_um": 22.05,
+      "y_um": -13.125,
+      "original_pair_axis": "y",
+      "selection": "high local contrast within 3 \u00b5m",
+      "contrast": 0.0572301599645903,
+      "name": "middle_lower_uniform_125_L",
+      "site": "middle_lower",
+      "proposal": "uniform_125",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 125.0,
+          "length_nm": 250.0,
+          "theta_rad": -0.5495926468132151,
+          "c_real": -0.7236652837938746,
+          "c_imag": 0.5153645753526743,
+          "a_real": -0.2588815804267537,
+          "a_imag": -0.3667637226541128
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 125.0,
+          "length_nm": 250.0,
+          "theta_rad": -0.551897347523008,
+          "c_real": -0.7236652837938746,
+          "c_imag": 0.5153645753526743,
+          "a_real": -0.2588815804267537,
+          "a_imag": -0.3667637226541128
+        }
+      ],
+      "cells_yx": [
+        [
+          77,
+          178
+        ],
+        [
+          78,
+          178
+        ]
+      ],
+      "target_l_real": -0.17840536725147893,
+      "target_l_imag": 0.9823395377180022,
+      "target_r_real": -0.6868843900125892,
+      "target_r_imag": -0.7242023840918028,
+      "duration_fs": 1600,
+      "input_hand": -1,
+      "transmission": 0.821592402695993,
+      "reflection": 0.1784841378058703,
+      "energy_balance": 1.0000765405018632,
+      "passes_energy": true,
+      "final_max_e": 0.01825501024723053,
+      "runtime_s": 188.18192949999866,
+      "zeroth_order_transmission": 0.8215923460517732,
+      "other_order_transmission": 5.6644219759149905e-08,
+      "predicted_cross_power": 0.7892878960646733,
+      "measured_cross_power": 0.7578184501256723,
+      "power_difference_pp": -3.146944593900103,
+      "phase_difference_deg": 19.564659984361217,
+      "complex_relative_error": 0.33697448383198386,
+      "measured_c_real": -0.16606021771833224,
+      "measured_c_imag": 0.8545422483511348,
+      "field_power_vs_flux_error": -3.1569057140634627e-06,
+      "resolved": true,
+      "target_complex_error": 0.016484549886514595,
+      "phase_to_target_deg": 0.7035787152917921
+    },
+    {
+      "x_um": 22.05,
+      "y_um": -13.125,
+      "original_pair_axis": "y",
+      "selection": "high local contrast within 3 \u00b5m",
+      "contrast": 0.0572301599645903,
+      "name": "middle_lower_uniform_137_L",
+      "site": "middle_lower",
+      "proposal": "uniform_137",
+      "pillars": [
+        {
+          "cell_x": 0,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.5495926468132151,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        },
+        {
+          "cell_x": 1,
+          "cell_y": 0,
+          "width_nm": 137.5,
+          "length_nm": 250.0,
+          "theta_rad": -0.551897347523008,
+          "c_real": -0.8741255829627395,
+          "c_imag": 0.06530804758491698,
+          "a_real": -0.0270287245540341,
+          "a_imag": -0.46507153921190986
+        }
+      ],
+      "cells_yx": [
+        [
+          77,
+          178
+        ],
+        [
+          78,
+          178
+        ]
+      ],
+      "target_l_real": -0.17840536725147893,
+      "target_l_imag": 0.9823395377180022,
+      "target_r_real": -0.6868843900125892,
+      "target_r_imag": -0.7242023840918028,
+      "duration_fs": 800,
+      "input_hand": -1,
+      "transmission": 0.9473304485565127,
+      "reflection": 0.053367500276990235,
+      "energy_balance": 1.000697948833503,
+      "passes_energy": true,
+      "final_max_e": 0.01264978852123022,
+      "runtime_s": 89.47857529999965,
+      "zeroth_order_transmission": 0.9473305052007324,
+      "other_order_transmission": -5.66442196481276e-08,
+      "predicted_cross_power": 0.7683565946171089,
+      "measured_cross_power": 0.46602191772832163,
+      "power_difference_pp": -30.23346768887873,
+      "phase_difference_deg": -0.9066540667989101,
+      "complex_relative_error": 0.22164784183443675,
+      "measured_c_real": -0.2525196063933113,
+      "measured_c_imag": 0.6342363645481776,
+      "field_power_vs_flux_error": 1.6066314701967954e-06,
+      "resolved": true,
+      "target_complex_error": 0.12666873961447364,
+      "phase_to_target_deg": 11.416398076210658
+    }
+  ],
+  "sites": [
+    {
+      "site": "middle_change",
+      "comparisons": [
+        {
+          "proposal": "baseline",
+          "joint_target_error": 0.1636638442729173,
+          "valid": true,
+          "target_error_by_hand": {
+            "1": 0.17698619036632215,
+            "-1": 0.15034149817951245
+          },
+          "phase_to_target_by_hand": {
+            "1": -27.54840557377436,
+            "-1": -21.464370511792055
+          },
+          "nonworsening_both_inputs": true
+        },
+        {
+          "proposal": "replace_62",
+          "joint_target_error": 0.08849578252581548,
+          "valid": true,
+          "target_error_by_hand": {
+            "1": 0.10335662327957215,
+            "-1": 0.07363494177205882
+          },
+          "phase_to_target_by_hand": {
+            "1": 17.849580692091063,
+            "-1": 8.480986922287206
+          },
+          "nonworsening_both_inputs": true
+        },
+        {
+          "proposal": "replace_75",
+          "joint_target_error": 0.12932378765515695,
+          "valid": true,
+          "target_error_by_hand": {
+            "1": 0.13658444615518234,
+            "-1": 0.1220631291551316
+          },
+          "phase_to_target_by_hand": {
+            "1": 23.41225689768925,
+            "-1": 17.195457116248214
+          },
+          "nonworsening_both_inputs": true
+        }
+      ],
+      "selected_proposal": "replace_62",
+      "improves_both_input_average": true
+    },
+    {
+      "site": "middle_lower",
+      "comparisons": [
+        {
+          "proposal": "baseline",
+          "joint_target_error": 0.19428907306313814,
+          "valid": true,
+          "target_error_by_hand": {
+            "1": 0.22900253205467389,
+            "-1": 0.15957561407160242
+          },
+          "phase_to_target_by_hand": {
+            "1": -18.352924046992058,
+            "-1": -5.213397035645562
+          },
+          "nonworsening_both_inputs": true
+        },
+        {
+          "proposal": "uniform_125",
+          "joint_target_error": 0.02887563943316679,
+          "valid": true,
+          "target_error_by_hand": {
+            "1": 0.04126672897981898,
+            "-1": 0.016484549886514595
+          },
+          "phase_to_target_by_hand": {
+            "1": 6.062643304913346,
+            "-1": 0.7035787152917921
+          },
+          "nonworsening_both_inputs": true
+        },
+        {
+          "proposal": "uniform_137",
+          "joint_target_error": 0.11727962707804993,
+          "valid": true,
+          "target_error_by_hand": {
+            "1": 0.10789051454162622,
+            "-1": 0.12666873961447364
+          },
+          "phase_to_target_by_hand": {
+            "1": 1.6528865627952674,
+            "-1": 11.416398076210658
+          },
+          "nonworsening_both_inputs": true
+        }
+      ],
+      "selected_proposal": "uniform_125",
+      "improves_both_input_average": true
+    }
+  ],
+  "method": "Actual normal-order complex-field error to both target circular channels. Sparse local changes only."
+}

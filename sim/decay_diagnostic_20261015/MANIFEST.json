@@ -1,0 +1,16 @@
+{
+  "grid_nm": 12.5,
+  "total_duration_fs": 6400,
+  "n": 2.2,
+  "shape_nm": [
+    100,
+    225
+  ],
+  "cores": 8,
+  "sample_stride": 10,
+  "energy": "Positive sum of .5*(epsilon*E^2+H^2), normalized solver units; excludes PML; time-staggered Yee fields.",
+  "question": "Does residual field energy decay, or is small final field only an oscillation trough?",
+  "diagnostic_window_ps": 0.1,
+  "diagnostic_squared_field_ratio_threshold": 1e-05,
+  "threshold_note": "Diagnostic threshold relative to recorded peak, not the legacy absolute field gate or identical to Meep probe criterion."
+}

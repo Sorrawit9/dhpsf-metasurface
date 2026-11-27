@@ -1,0 +1,8 @@
+{
+  "relative_mean_field_error": 5.314762018752983e-05,
+  "threshold": 0.001,
+  "passed": true,
+  "duration_fs": 800,
+  "material_layout": "Electric-component Yee aligned",
+  "note": "Linear x/y runs predict an independent circular-input run; unchanged homogeneous silica incident reference."
+}

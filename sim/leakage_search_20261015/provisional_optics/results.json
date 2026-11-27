@@ -1,0 +1,32 @@
+{
+  "status": "PROVISIONAL_COARSE_JONES_ONLY",
+  "metrics": [
+    {
+      "channel": "LCP",
+      "useful_cross_fraction": 0.5812924568594063,
+      "co_leakage_fraction": 0.21614014266297552
+    },
+    {
+      "channel": "RCP",
+      "useful_cross_fraction": 0.500426743814399,
+      "co_leakage_fraction": 0.21614014266297552
+    }
+  ],
+  "new_shapes": [
+    [
+      75.0,
+      262.5
+    ],
+    [
+      87.5,
+      250.0
+    ],
+    [
+      100.0,
+      262.5
+    ]
+  ],
+  "cpu_cores": 4,
+  "final_design_accepted": false,
+  "note": "Whole-chip optical diagnostic using coarse-grid additions. Fine-grid checks still control final acceptance."
+}

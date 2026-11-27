@@ -1,0 +1,21 @@
+Failed to find real location of C:\Users\User\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\python.exe
+BUILD dx=10.0 nm grid=(1, 35, 35, 350) steps=4373
+BUILD dx=10.0 nm grid=(1, 35, 35, 350) steps=76522
+{
+  "width_x_nm": 110.0,
+  "width_y_nm": 260.0,
+  "grid_nm": 10.0,
+  "short_duration_fs": 500.0,
+  "long_duration_fs": 1400.0,
+  "short_cross_power": 0.8598262999163401,
+  "long_cross_power": 0.8554014394608613,
+  "change_percentage_points": -0.4424860455478741,
+  "transmission": 0.9972085962389827,
+  "reflection": 0.004708731622553345,
+  "energy_balance": 1.001917327861536,
+  "final_max_e": 0.09753838181495667,
+  "runtime_s": 271.6268978999997,
+  "passes_energy": true,
+  "passes_duration": true,
+  "reference_note": "80 fs homogeneous incident pulse; pulse-mode DFT; same source and grid."
+}

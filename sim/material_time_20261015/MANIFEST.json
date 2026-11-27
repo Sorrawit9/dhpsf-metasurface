@@ -1,0 +1,32 @@
+{
+  "criteria": {
+    "power_change_max": 0.005,
+    "phase_change_max_deg": 2.0,
+    "energy_error_max": 0.005,
+    "legacy_absolute_tail_max": 0.02
+  },
+  "durations_fs": [
+    1600,
+    3200,
+    6400
+  ],
+  "time_origin": "Total FDTDX simulation time, not time after source ends",
+  "grid_nm": 12.5,
+  "n": 2.2,
+  "shape_nm": [
+    100,
+    225
+  ],
+  "cores": 8,
+  "allowed_cpu_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "reference": "Validated 80 fs bare and homogeneous runs from material_index_20261015/long800"
+}

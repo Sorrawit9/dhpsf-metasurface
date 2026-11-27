@@ -1,0 +1,31 @@
+{
+  "grid_nm": 8.333333333333334,
+  "n": 2.2,
+  "method": "Tangential dual-cell epsilon averaging onto each electric Yee component.",
+  "restrictions": "Axis-aligned cell-edge-aligned interfaces only; xy periodic, z clamped.",
+  "source": "Normal incidence silica to air",
+  "wavelength_nm": 532,
+  "height_nm": 1000,
+  "pitch_nm": 350,
+  "square_cross_amplitude_max": 0.0001,
+  "diagonal_difference_max": 0.001,
+  "energy_error_max": 0.005,
+  "max_power_change": 0.005,
+  "max_diagonal_phase_change_deg": 2.0,
+  "cpu_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "requested_durations_fs": [
+    400,
+    800,
+    1600
+  ],
+  "maximum_setup_duration_fs": 6400
+}

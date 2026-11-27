@@ -1,0 +1,202 @@
+[
+  {
+    "angle_deg": 90.96069967969534,
+    "separation_um": 7.990115117920671,
+    "points_um": [
+      [
+        -0.0844734541477881,
+        3.992565404114526
+      ],
+      [
+        0.04949350506242701,
+        -3.996426550535599
+      ]
+    ],
+    "converged": true,
+    "normalized_rmse": 0.01958142288350467,
+    "nfev": 8,
+    "note": "Shared elliptical Gaussian pair fit with 3x3 Gauss-Legendre pixel-area quadrature; non-Gaussian shape remains in residual.",
+    "channel": "LCP",
+    "source": "camera",
+    "centre_um": [
+      40,
+      40
+    ],
+    "error_deg": 0.9606996796953382
+  },
+  {
+    "angle_deg": 90.99870053718611,
+    "separation_um": 7.995944229497272,
+    "points_um": [
+      [
+        -0.08676534460872214,
+        3.9951910264902457
+      ],
+      [
+        0.05260180426611704,
+        -3.999538544861447
+      ]
+    ],
+    "converged": true,
+    "normalized_rmse": 0.02354876911504836,
+    "nfev": 9,
+    "note": "Shared elliptical Gaussian pair fit with 3x3 Gauss-Legendre pixel-area quadrature; non-Gaussian shape remains in residual.",
+    "channel": "LCP",
+    "source": "fine_total",
+    "centre_um": [
+      40,
+      40
+    ],
+    "error_deg": 0.9987005371861102
+  },
+  {
+    "angle_deg": 90.91314580068786,
+    "separation_um": 7.993032136834668,
+    "points_um": [
+      [
+        -0.07533026646082226,
+        3.99404689336807
+      ],
+      [
+        0.05205249738089707,
+        -3.99797014690079
+      ]
+    ],
+    "converged": true,
+    "normalized_rmse": 0.023631525947203507,
+    "nfev": 9,
+    "note": "Shared elliptical Gaussian pair fit with 3x3 Gauss-Legendre pixel-area quadrature; non-Gaussian shape remains in residual.",
+    "channel": "LCP",
+    "source": "fine_cross",
+    "centre_um": [
+      40,
+      40
+    ],
+    "error_deg": 0.9131458006878574
+  },
+  {
+    "angle_deg": 90.86601831896984,
+    "separation_um": 7.996639319398307,
+    "points_um": [
+      [
+        -0.06624454228174316,
+        3.9971484110196926
+      ],
+      [
+        0.05461902766223881,
+        -3.998577472351211
+      ]
+    ],
+    "converged": true,
+    "normalized_rmse": 0.022787387103985386,
+    "nfev": 9,
+    "note": "Shared elliptical Gaussian pair fit with 3x3 Gauss-Legendre pixel-area quadrature; non-Gaussian shape remains in residual.",
+    "channel": "LCP",
+    "source": "fine_ideal",
+    "centre_um": [
+      40,
+      40
+    ],
+    "error_deg": 0.8660183189698358
+  },
+  {
+    "angle_deg": 90.3535097487917,
+    "separation_um": 15.487913170164557,
+    "points_um": [
+      [
+        -0.048337899502038977,
+        7.735548189683824
+      ],
+      [
+        0.04722050991356741,
+        -7.752070186197818
+      ]
+    ],
+    "converged": true,
+    "normalized_rmse": 0.013964401116072549,
+    "nfev": 8,
+    "note": "Shared elliptical Gaussian pair fit with 3x3 Gauss-Legendre pixel-area quadrature; non-Gaussian shape remains in residual.",
+    "channel": "RCP",
+    "source": "camera",
+    "centre_um": [
+      80,
+      80
+    ],
+    "error_deg": 0.3535097487916943
+  },
+  {
+    "angle_deg": 90.37845224113839,
+    "separation_um": 15.478348762216454,
+    "points_um": [
+      [
+        -0.05113526497935962,
+        7.740456381049189
+      ],
+      [
+        0.05110216389914311,
+        -7.737554728681414
+      ]
+    ],
+    "converged": true,
+    "normalized_rmse": 0.017283194311765164,
+    "nfev": 8,
+    "note": "Shared elliptical Gaussian pair fit with 3x3 Gauss-Legendre pixel-area quadrature; non-Gaussian shape remains in residual.",
+    "channel": "RCP",
+    "source": "fine_total",
+    "centre_um": [
+      80,
+      80
+    ],
+    "error_deg": 0.3784522411383904
+  },
+  {
+    "angle_deg": 90.38612495798793,
+    "separation_um": 15.479915582899908,
+    "points_um": [
+      [
+        -0.0531831300449033,
+        7.740592931837638
+      ],
+      [
+        0.051137581909003374,
+        -7.738971133172877
+      ]
+    ],
+    "converged": true,
+    "normalized_rmse": 0.017258189138014617,
+    "nfev": 8,
+    "note": "Shared elliptical Gaussian pair fit with 3x3 Gauss-Legendre pixel-area quadrature; non-Gaussian shape remains in residual.",
+    "channel": "RCP",
+    "source": "fine_cross",
+    "centre_um": [
+      80,
+      80
+    ],
+    "error_deg": 0.38612495798793134
+  },
+  {
+    "angle_deg": 90.44314517079145,
+    "separation_um": 15.484038850308977,
+    "points_um": [
+      [
+        0.06059888179677659,
+        -7.740977850790715
+      ],
+      [
+        -0.05915878078151675,
+        7.742597873832183
+      ]
+    ],
+    "converged": true,
+    "normalized_rmse": 0.01656860222919897,
+    "nfev": 8,
+    "note": "Shared elliptical Gaussian pair fit with 3x3 Gauss-Legendre pixel-area quadrature; non-Gaussian shape remains in residual.",
+    "channel": "RCP",
+    "source": "fine_ideal",
+    "centre_um": [
+      80,
+      80
+    ],
+    "error_deg": 0.4431451707914533
+  }
+]

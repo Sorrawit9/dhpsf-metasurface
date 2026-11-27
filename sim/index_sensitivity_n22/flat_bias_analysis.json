@@ -1,0 +1,82 @@
+[
+  {
+    "input": "LCP",
+    "channel": "LCP",
+    "case": "defocus",
+    "flat_bias_rms_nm": 6.309824627287125,
+    "mismatch_field_rms_nm": 5.776310183436216,
+    "correlation": 0.9997689772853338,
+    "mismatch_minus_flat_rms_nm": 0.549070181804584,
+    "flat_bias_corrected_rmse_nm": 4.50182625898464
+  },
+  {
+    "input": "LCP",
+    "channel": "LCP",
+    "case": "astigmatism",
+    "flat_bias_rms_nm": 6.309824627287125,
+    "mismatch_field_rms_nm": 6.149119350138261,
+    "correlation": 0.9995919998536364,
+    "mismatch_minus_flat_rms_nm": 0.2397642322489625,
+    "flat_bias_corrected_rmse_nm": 6.1072707180821
+  },
+  {
+    "input": "LP",
+    "channel": "LCP",
+    "case": "defocus",
+    "flat_bias_rms_nm": 25.35609656390161,
+    "mismatch_field_rms_nm": 24.374509398316828,
+    "correlation": 0.9988962701962815,
+    "mismatch_minus_flat_rms_nm": 1.5257185285078212,
+    "flat_bias_corrected_rmse_nm": 5.121799411251111
+  },
+  {
+    "input": "LP",
+    "channel": "LCP",
+    "case": "astigmatism",
+    "flat_bias_rms_nm": 25.35609656390161,
+    "mismatch_field_rms_nm": 24.677378534601704,
+    "correlation": 0.9999146164118434,
+    "mismatch_minus_flat_rms_nm": 0.7533332205672728,
+    "flat_bias_corrected_rmse_nm": 6.614764689774999
+  },
+  {
+    "input": "LP",
+    "channel": "RCP",
+    "case": "defocus",
+    "flat_bias_rms_nm": 18.147988612782445,
+    "mismatch_field_rms_nm": 18.620592378704917,
+    "correlation": 0.9983315103282717,
+    "mismatch_minus_flat_rms_nm": 1.1623284377099214,
+    "flat_bias_corrected_rmse_nm": 4.3384806420335345
+  },
+  {
+    "input": "LP",
+    "channel": "RCP",
+    "case": "astigmatism",
+    "flat_bias_rms_nm": 18.147988612782445,
+    "mismatch_field_rms_nm": 18.81897277633081,
+    "correlation": 0.9997944796386288,
+    "mismatch_minus_flat_rms_nm": 0.7685057245253982,
+    "flat_bias_corrected_rmse_nm": 5.44972585269651
+  },
+  {
+    "input": "RCP",
+    "channel": "RCP",
+    "case": "defocus",
+    "flat_bias_rms_nm": 3.140095878479062,
+    "mismatch_field_rms_nm": 2.805266082411935,
+    "correlation": 0.9908302542890239,
+    "mismatch_minus_flat_rms_nm": 0.5231252108519304,
+    "flat_bias_corrected_rmse_nm": 4.107205742713396
+  },
+  {
+    "input": "RCP",
+    "channel": "RCP",
+    "case": "astigmatism",
+    "flat_bias_rms_nm": 3.140095878479062,
+    "mismatch_field_rms_nm": 2.8727196328317093,
+    "correlation": 0.9939935448352066,
+    "mismatch_minus_flat_rms_nm": 0.4240918494845051,
+    "flat_bias_corrected_rmse_nm": 5.214526252472745
+  }
+]

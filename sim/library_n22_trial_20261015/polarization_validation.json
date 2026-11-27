@@ -1,0 +1,37 @@
+{
+  "passed": false,
+  "checks": [
+    {
+      "axis": "x",
+      "simulated_shape_nm": [
+        100,
+        225
+      ],
+      "power": 0.9991921414200003,
+      "phase_deg": 130.63069899896652,
+      "errors": {
+        "power": 0.0006358881466751454,
+        "phase_deg": 0.2364729247477726
+      },
+      "cross_mean_ratio": 0.004107423592358828,
+      "passed": false
+    },
+    {
+      "axis": "y",
+      "simulated_shape_nm": [
+        225,
+        100
+      ],
+      "power": 1.0046039215863982,
+      "phase_deg": -50.929638112284216,
+      "errors": {
+        "power": 0.0006497129308438154,
+        "phase_deg": 0.23214319875094702
+      },
+      "cross_mean_ratio": 0.004128064960241318,
+      "passed": false
+    }
+  ],
+  "method": "y uses x-source on transposed rectangle in square isotropic periodic cell; compares same 800 fs duration.",
+  "scope": "One geometry; other unrotated rectangles rely on the same mirror-symmetry assumption."
+}

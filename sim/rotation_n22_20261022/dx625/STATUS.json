@@ -1,0 +1,11 @@
+{
+  "status": "RUNNING",
+  "case": "100x225_rot90",
+  "angle_deg": 90,
+  "grid_nm": 6.25,
+  "axis": "x",
+  "time_fs": 1800.0058802090543,
+  "completed_cases": 1,
+  "total_cases": 3,
+  "elapsed_s": 14954.944213800001
+}

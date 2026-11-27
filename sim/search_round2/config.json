@@ -1,0 +1,21 @@
+{
+  "wavelength_nm": 532,
+  "pitch_nm": 350,
+  "height_nm": 1000,
+  "silica_n": 1.46,
+  "sin_n": 2.0,
+  "indices_are_assumed": true,
+  "lossless": true,
+  "substrate_incidence": true,
+  "source_polarization": "x",
+  "pulse_spectral_sigma_hz": 40000000000000.0,
+  "duration_fs": 240.0,
+  "period_xy": true,
+  "pml_physical_thickness_nm": 300,
+  "fdtdx_source": "C:\\Users\\User\\Downloads\\fdtdx-metalens\\src\\fdtdx\\__init__.py",
+  "jax_version": "0.10.1",
+  "devices": [
+    "cpu:0"
+  ],
+  "note": "Exploratory sample geometries; no optimization or fabrication qualification."
+}

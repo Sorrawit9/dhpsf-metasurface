@@ -1,0 +1,64 @@
+{
+  "status": "PROVISIONAL_WITH_CONVERGENCE_FLAGS",
+  "cases": [
+    {
+      "n": 2.0,
+      "width_nm": 100.0,
+      "length_nm": 250.0,
+      "fine_converted_incident_percent": 77.94789730531669,
+      "fine_converted_transmitted_percent": 79.13022634606284,
+      "fine_retardance_deg": -125.63567352294922,
+      "fine_energy_closure_error_percent": 0.045994533369331236,
+      "fine_end_field": 0.09243866801261902,
+      "strictly_qualified": false,
+      "coarse_400_to_800_power_change_pp": 0.18789361090086887,
+      "coarse_400_to_800_phase_change_deg": 0.13259480278236424,
+      "coarse_to_fine_power_change_pp": 0.6899043131594285,
+      "coarse_to_fine_phase_change_deg": 1.1117531248035846,
+      "unresolved_gates": [
+        "coarse temporal/settling gate",
+        "coarse-to-fine gate"
+      ]
+    },
+    {
+      "n": 2.1,
+      "width_nm": 100.0,
+      "length_nm": 250.0,
+      "fine_converted_incident_percent": 97.62744059892654,
+      "fine_converted_transmitted_percent": 97.42091617892417,
+      "fine_retardance_deg": -161.51834106445312,
+      "fine_energy_closure_error_percent": 0.46763467651118606,
+      "fine_end_field": 0.09799949824810028,
+      "strictly_qualified": false,
+      "coarse_400_to_800_power_change_pp": 0.6980178412906768,
+      "coarse_400_to_800_phase_change_deg": 0.39751866104768396,
+      "coarse_to_fine_power_change_pp": 0.8115252105488691,
+      "coarse_to_fine_phase_change_deg": 1.411728907397844,
+      "unresolved_gates": [
+        "coarse temporal/settling gate",
+        "coarse-to-fine gate"
+      ]
+    },
+    {
+      "n": 2.2,
+      "width_nm": 100.0,
+      "length_nm": 225.0,
+      "fine_converted_incident_percent": 100.69374028028204,
+      "fine_converted_transmitted_percent": 99.79550039891987,
+      "fine_retardance_deg": -174.84828186035156,
+      "fine_energy_closure_error_percent": 1.0166084873118875,
+      "fine_end_field": 0.09283514320850372,
+      "strictly_qualified": false,
+      "coarse_400_to_800_power_change_pp": 1.4826227066526032,
+      "coarse_400_to_800_phase_change_deg": 0.009506560673855802,
+      "coarse_to_fine_power_change_pp": 2.1895626696557424,
+      "coarse_to_fine_phase_change_deg": 2.839551223785918,
+      "unresolved_gates": [
+        "coarse temporal/settling gate",
+        "coarse-to-fine gate"
+      ]
+    }
+  ],
+  "conclusion": "Compare the controlled n change and retardance; do not identify the paper film index or replace the chip library from a single high-conversion post.",
+  "raw_incident_power_overshoot_note": "A raw percentage above 100 is numerical error, not physical gain. Values are not clipped to hide it."
+}

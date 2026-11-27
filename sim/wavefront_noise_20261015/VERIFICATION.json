@@ -1,0 +1,15 @@
+{
+  "status": "PASS_RECALCULATED_NOISE_AND_LP_RESULTS",
+  "runs_verified": 30,
+  "relative_LP_flat_difference_from_incoherent_average": 0.06646790355443954,
+  "failed_fits_total": 0,
+  "high_residual_fits_total": 3672,
+  "source_sha256": {
+    "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\leakage_search_20261015\\design\\effective_chip_pupil.npz": "6e36d0506cc065e6063517bf202dc7ce1f12ddfcf71d59cf21a0b86b5bb15c19",
+    "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\leakage_search_20261015\\design\\camera_tilt_0.npz": "06ef10c85184ea2ecba13eaae27d73215fbf95ca4b8162e28c4e379cc526a01c",
+    "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\wavefront_recovery_20261015\\camera_defocus.npz": "e317ed551198e5d29f57616b466fdd6f4f6459ac574dea281dbf97f42139a7d0",
+    "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\wavefront_noise_20261015\\LP_camera_defocus.npz": "db3d3d4bf374aab5cbfc8fe32275114304f4a4016851374fc3323acf66362125",
+    "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\wavefront_noise_20261015\\LP_camera_tilt_xy.npz": "ea61853408aa0cc010fdfb05463b1c599f29f71d9d95ec7109696d729f04d723"
+  },
+  "scope": "Metric and readout consistency; noise model demonstration, not camera calibration or blind spot classification validation."
+}

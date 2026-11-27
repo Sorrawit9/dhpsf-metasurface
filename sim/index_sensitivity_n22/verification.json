@@ -1,0 +1,10 @@
+{
+  "decoded_cases": 36,
+  "max_recomputed_rms_difference_nm": {
+    "A": 0.0,
+    "B": 0.0,
+    "C": 0.0
+  },
+  "layout_sha256": "6880878323f1ec94fcb96ba80caecb6b6355cc703201c161e474bd61eb7aed8f",
+  "library_shapes": 11
+}

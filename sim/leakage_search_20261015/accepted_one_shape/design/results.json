@@ -1,0 +1,71 @@
+{
+  "probes": [
+    {
+      "tilt_x_deg": 0.0,
+      "input": "LCP",
+      "scalar_output_norm_fraction": 0.9847854558229195,
+      "camera_window_fraction_of_incident": 0.9802234978091134,
+      "limits": "Synthetic phase ramp; normal-incidence Jones coefficients fixed."
+    },
+    {
+      "tilt_x_deg": 0.0,
+      "input": "RCP",
+      "scalar_output_norm_fraction": 0.9847814892618202,
+      "camera_window_fraction_of_incident": 0.980073237568099,
+      "limits": "Synthetic phase ramp; normal-incidence Jones coefficients fixed."
+    },
+    {
+      "tilt_x_deg": 0.0,
+      "input": "LP",
+      "scalar_output_norm_fraction": 0.98484408603421,
+      "camera_window_fraction_of_incident": 0.9802091822928481,
+      "coherent_input": true
+    },
+    {
+      "tilt_x_deg": 1.0,
+      "input": "LCP",
+      "scalar_output_norm_fraction": 0.9847841685905402,
+      "camera_window_fraction_of_incident": 0.980218553310841,
+      "limits": "Synthetic phase ramp; normal-incidence Jones coefficients fixed."
+    },
+    {
+      "tilt_x_deg": 1.0,
+      "input": "RCP",
+      "scalar_output_norm_fraction": 0.9847809512111219,
+      "camera_window_fraction_of_incident": 0.9800707978577795,
+      "limits": "Synthetic phase ramp; normal-incidence Jones coefficients fixed."
+    },
+    {
+      "tilt_x_deg": 1.0,
+      "input": "LP",
+      "scalar_output_norm_fraction": 0.9848423993873292,
+      "camera_window_fraction_of_incident": 0.980202474030083,
+      "coherent_input": true
+    },
+    {
+      "tilt_x_deg": 9.4,
+      "input": "LCP",
+      "scalar_output_norm_fraction": 0.9847713202582626,
+      "camera_window_fraction_of_incident": 0.9797767023748467,
+      "limits": "Synthetic phase ramp; normal-incidence Jones coefficients fixed."
+    },
+    {
+      "tilt_x_deg": 9.4,
+      "input": "RCP",
+      "scalar_output_norm_fraction": 0.9847722568829957,
+      "camera_window_fraction_of_incident": 0.9795774491576535,
+      "limits": "Synthetic phase ramp; normal-incidence Jones coefficients fixed."
+    },
+    {
+      "tilt_x_deg": 9.4,
+      "input": "LP",
+      "scalar_output_norm_fraction": 0.9848314590844367,
+      "camera_window_fraction_of_incident": 0.9797379590226597,
+      "coherent_input": true
+    }
+  ],
+  "full_chip_Maxwell_simulated": false,
+  "library_additions": 1,
+  "elapsed_seconds": 74.06539949999933,
+  "scope": "Same reconstructed chip phase targets and optical propagation; new accepted Jones entries. Material model remains assumed."
+}

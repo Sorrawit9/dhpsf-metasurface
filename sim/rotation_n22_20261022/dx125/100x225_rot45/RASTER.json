@@ -1,0 +1,7 @@
+{
+  "angle_deg": 45,
+  "requested_area_nm2": 22500,
+  "raster_area_nm2": 21562.5,
+  "relative_area_error": -0.04166666666666663,
+  "material_method": "Binary staircase voxels followed by electric-component dual-cell average. Not oblique-interface conformal subpixel averaging."
+}

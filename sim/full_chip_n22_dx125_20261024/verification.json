@@ -1,0 +1,97 @@
+{
+  "random_mapping_cases": 19,
+  "analytic_vs_brute_force": true,
+  "full_matrix_rotation": true,
+  "energy_checks": [
+    {
+      "tilt_deg": 0.0,
+      "out": 0,
+      "inp": 0,
+      "input_norm": 1017077.468841231,
+      "output_norm": 1015176.1631558111
+    },
+    {
+      "tilt_deg": 0.0,
+      "out": 0,
+      "inp": 1,
+      "input_norm": 15160666.028397381,
+      "output_norm": 15159517.531172477
+    },
+    {
+      "tilt_deg": 0.0,
+      "out": 1,
+      "inp": 0,
+      "input_norm": 15160666.029631734,
+      "output_norm": 15159521.916208569
+    },
+    {
+      "tilt_deg": 0.0,
+      "out": 1,
+      "inp": 1,
+      "input_norm": 1017077.468841231,
+      "output_norm": 1015176.1631558111
+    },
+    {
+      "tilt_deg": 1.0,
+      "out": 0,
+      "inp": 0,
+      "input_norm": 1017077.3490866399,
+      "output_norm": 1015173.1326751929
+    },
+    {
+      "tilt_deg": 1.0,
+      "out": 0,
+      "inp": 1,
+      "input_norm": 15160666.036011755,
+      "output_norm": 15159508.660565415
+    },
+    {
+      "tilt_deg": 1.0,
+      "out": 1,
+      "inp": 0,
+      "input_norm": 15160666.036170125,
+      "output_norm": 15159514.438104797
+    },
+    {
+      "tilt_deg": 1.0,
+      "out": 1,
+      "inp": 1,
+      "input_norm": 1017077.3490866399,
+      "output_norm": 1015173.1326751929
+    },
+    {
+      "tilt_deg": 9.4,
+      "out": 0,
+      "inp": 0,
+      "input_norm": 1017077.3497579433,
+      "output_norm": 1015195.7952508007
+    },
+    {
+      "tilt_deg": 9.4,
+      "out": 0,
+      "inp": 1,
+      "input_norm": 15160666.031995595,
+      "output_norm": 15159358.232998326
+    },
+    {
+      "tilt_deg": 9.4,
+      "out": 1,
+      "inp": 0,
+      "input_norm": 15160666.032846153,
+      "output_norm": 15159381.831377035
+    },
+    {
+      "tilt_deg": 9.4,
+      "out": 1,
+      "inp": 1,
+      "input_norm": 1017077.3497579433,
+      "output_norm": 1015195.7952508007
+    }
+  ],
+  "protected_files_unchanged": {
+    "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\phase_library.json": true,
+    "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\mapped_dhpsf\\pillar_layout.csv": true,
+    "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\full_chip_sim_v2\\results.json": true
+  },
+  "finite_nonnegative_cameras": true
+}

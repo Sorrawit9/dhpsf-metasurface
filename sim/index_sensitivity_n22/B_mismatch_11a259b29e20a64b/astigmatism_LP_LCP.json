@@ -1,0 +1,17 @@
+{
+  "phase_rmse_rad": 0.307899538232391,
+  "opd_rmse_nm": 26.06998621423123,
+  "failed_fits": 0,
+  "high_residual_fits": 0,
+  "apertures": 324,
+  "max_image_fit_rmse": 0.012158155781282294,
+  "opd_peak_to_valley_error_nm": 114.71187545836692,
+  "gradient_rmse_rad_per_um": 0.0012090422163529638,
+  "gain": 1.0216837642412007,
+  "shape_rmse_nm": 25.335397582953,
+  "case": "astigmatism",
+  "input": "LP",
+  "channel": "LCP",
+  "bound_fits": 0,
+  "nonconverged_fits": 0
+}

@@ -1,0 +1,45 @@
+{
+  "shape": [
+    4114,
+    4114
+  ],
+  "nanopillar_sites": 16924996,
+  "width_um": 1439.8999999999999,
+  "height_nm": 1000,
+  "pitch_nm": 350,
+  "n_post": 2.2,
+  "grid_of_source_FDTD_nm": 12.5,
+  "shape_counts": [
+    2456723,
+    0,
+    894498,
+    1939239,
+    2418707,
+    1979930,
+    1932675,
+    1154298,
+    900318,
+    254848,
+    1428806,
+    1564954
+  ],
+  "phase_rms_deg": [
+    6.237694391083063,
+    6.2376943888284515
+  ],
+  "windows_um": 80,
+  "LCP_complete_windows": 324,
+  "RCP_complete_windows": 289,
+  "RCP_partial_boundary_windows": 72,
+  "orientation_pattern_deg": [
+    [
+      45.0,
+      135.0
+    ],
+    [
+      0.0,
+      90.0
+    ]
+  ],
+  "layout": "Reconstructed square windows; not original GDS. One common physical layout for both circular channels."
+}

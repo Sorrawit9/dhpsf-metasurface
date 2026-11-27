@@ -1,0 +1,50 @@
+{
+  "jones_real": [
+    [
+      -0.6464462428993185,
+      3.766851564716787e-16
+    ],
+    [
+      -4.146116526633031e-17,
+      0.5525876973846896
+    ]
+  ],
+  "jones_imag": [
+    [
+      0.7624280885058168,
+      3.3168984123679245e-16
+    ],
+    [
+      4.7085570868286725e-17,
+      -0.8300386497108994
+    ]
+  ],
+  "transmission_x": 0.9991893351012784,
+  "transmission_y": 0.9943173233148065,
+  "reflection_x": 0.0008271217316434315,
+  "reflection_y": 0.002276085661259295,
+  "energy_x": 1.0000164568329217,
+  "energy_y": 0.9965934089760657,
+  "max_axis_energy_error": 0.003406591023934258,
+  "amplitude_x": 0.9995945853701281,
+  "amplitude_y": 0.997154613545365,
+  "phase_x_deg": 130.29388870669104,
+  "phase_y_deg": -56.34681245907961,
+  "cross_plus_to_minus": 0.9934081755698957,
+  "cross_minus_to_plus": 0.9934081755698946,
+  "co_plus": 0.0033451536381469697,
+  "co_minus": 0.0033451536381469723,
+  "cross_power_mean": 0.9934081755698951,
+  "phase_mod_pi_deg": 126.97760004769917,
+  "off_diagonal_power_max": 2.5190985788578166e-31,
+  "raw_power_overshoot": false,
+  "width_nm": 100,
+  "length_nm": 225,
+  "grid_nm": 8.333333333333334,
+  "duration_fs": 800,
+  "relative_cross_amplitude": 5.033384165075276e-16,
+  "relative_diagonal_difference": 1.9942057567695266,
+  "symmetry_pass": true,
+  "final_max_e_x": 0.00017165238386951387,
+  "final_max_e_y": 0.14743457734584808
+}

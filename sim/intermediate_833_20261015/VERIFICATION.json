@@ -1,0 +1,49 @@
+{
+  "status": "PASS_RAW_PHASOR_REEXTRACTION",
+  "checks": [
+    {
+      "file": "time1600.json",
+      "absolute_errors": {
+        "transmission": 0.0,
+        "reflection": 0.0,
+        "energy_balance": 0.0,
+        "cross_power": 5.094460553412006e-08,
+        "co_power": 5.094460582468624e-08,
+        "converted_phase_deg": 1.9810135967190945e-06,
+        "retardance_deg": 0.0
+      }
+    },
+    {
+      "file": "time400.json",
+      "absolute_errors": {
+        "transmission": 0.0,
+        "reflection": 0.0,
+        "energy_balance": 0.0,
+        "cross_power": 1.0155326579663893e-08,
+        "co_power": 1.0155326340272053e-08,
+        "converted_phase_deg": 2.0833202398762296e-06,
+        "retardance_deg": 0.0
+      }
+    },
+    {
+      "file": "time800.json",
+      "absolute_errors": {
+        "transmission": 0.0,
+        "reflection": 0.0,
+        "energy_balance": 0.0,
+        "cross_power": 3.574291329577761e-08,
+        "co_power": 3.574291375352777e-08,
+        "converted_phase_deg": 3.2060682997325785e-06,
+        "retardance_deg": 0.0
+      }
+    }
+  ],
+  "geometry_cells": {
+    "width": 12,
+    "length": 27,
+    "height": 120,
+    "pitch": 42
+  },
+  "saved_material_map_verified": true,
+  "post_voxels": 38880
+}

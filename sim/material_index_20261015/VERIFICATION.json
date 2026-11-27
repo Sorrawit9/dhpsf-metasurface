@@ -1,0 +1,41 @@
+{
+  "status": "PASS_REEXTRACTED_RAW_FIELD_METRICS",
+  "raw_runs_checked": 12,
+  "cores": 8,
+  "qualified": [],
+  "original_chip_preserved": true,
+  "material_index_measured": false,
+  "raw_transmission_above_unity": [
+    {
+      "stage": "long800",
+      "n": 2.2,
+      "shape_nm": [
+        100.0,
+        225.0
+      ],
+      "transmission": 1.0019050571018662,
+      "cross_power": 1.0017175674438477
+    },
+    {
+      "stage": "fine400",
+      "n": 2.1,
+      "shape_nm": [
+        100.0,
+        250.0
+      ],
+      "transmission": 1.002119918679712,
+      "cross_power": 0.9762744307518005
+    },
+    {
+      "stage": "fine400",
+      "n": 2.2,
+      "shape_nm": [
+        100.0,
+        225.0
+      ],
+      "transmission": 1.0090008054248094,
+      "cross_power": 1.0069373846054077
+    }
+  ],
+  "scope": "Controlled unit-cell index comparison with finite time/grid screens, not full-library or whole-chip qualification."
+}

@@ -1,0 +1,86 @@
+{
+  "status": "PASS_NUMERICAL_RECOVERY_CHECKS",
+  "checks": [
+    {
+      "case": "flat_control",
+      "channel": "LCP",
+      "phase_rmse_rad": 0.0,
+      "ideal_gradient_sampling_only_rmse_rad": 0.0,
+      "max_image_fit_rmse": 5.1675188436384045e-17
+    },
+    {
+      "case": "flat_control",
+      "channel": "RCP",
+      "phase_rmse_rad": 0.0,
+      "ideal_gradient_sampling_only_rmse_rad": 0.0,
+      "max_image_fit_rmse": 4.3838345062056295e-17
+    },
+    {
+      "case": "tilt_xy",
+      "channel": "LCP",
+      "phase_rmse_rad": 0.2597277653964725,
+      "ideal_gradient_sampling_only_rmse_rad": 9.761299531408683e-10,
+      "max_image_fit_rmse": 0.00964767649509605
+    },
+    {
+      "case": "tilt_xy",
+      "channel": "RCP",
+      "phase_rmse_rad": 0.24482092807269912,
+      "ideal_gradient_sampling_only_rmse_rad": 5.156980201894144e-10,
+      "max_image_fit_rmse": 0.007761234452634533
+    },
+    {
+      "case": "defocus",
+      "channel": "LCP",
+      "phase_rmse_rad": 0.052877434719960696,
+      "ideal_gradient_sampling_only_rmse_rad": 7.074389329548753e-10,
+      "max_image_fit_rmse": 0.011041347693566215
+    },
+    {
+      "case": "defocus",
+      "channel": "RCP",
+      "phase_rmse_rad": 0.04645362343880892,
+      "ideal_gradient_sampling_only_rmse_rad": 2.8437667393475854e-10,
+      "max_image_fit_rmse": 0.008370652853315697
+    },
+    {
+      "case": "astigmatism",
+      "channel": "LCP",
+      "phase_rmse_rad": 0.07184159658523757,
+      "ideal_gradient_sampling_only_rmse_rad": 1.5400401302851103e-13,
+      "max_image_fit_rmse": 0.009522944936792855
+    },
+    {
+      "case": "astigmatism",
+      "channel": "RCP",
+      "phase_rmse_rad": 0.0635870232139335,
+      "ideal_gradient_sampling_only_rmse_rad": 6.562978294059957e-14,
+      "max_image_fit_rmse": 0.007697759131735961
+    },
+    {
+      "case": "sinusoidal",
+      "channel": "LCP",
+      "phase_rmse_rad": 0.020698016754345898,
+      "ideal_gradient_sampling_only_rmse_rad": 0.015261891587637171,
+      "max_image_fit_rmse": 0.00786201324147285
+    },
+    {
+      "case": "sinusoidal",
+      "channel": "RCP",
+      "phase_rmse_rad": 0.018211021809307528,
+      "ideal_gradient_sampling_only_rmse_rad": 0.014363744949999672,
+      "max_image_fit_rmse": 0.005640965847982139
+    }
+  ],
+  "source_sha256": {
+    "effective_chip_pupil.npz": "6e36d0506cc065e6063517bf202dc7ce1f12ddfcf71d59cf21a0b86b5bb15c19",
+    "camera_tilt_0.npz": "06ef10c85184ea2ecba13eaae27d73215fbf95ca4b8162e28c4e379cc526a01c"
+  },
+  "inputs": {
+    "tilt_xy": "Synthetic phase slope equivalent to x=+0.5 deg, y=-0.25 deg in air",
+    "defocus": "Quadratic phase k*(x*x+y*y)/(2*R), R=100 mm",
+    "astigmatism": "Phase 8*(x*x-y*y)/(720 um)^2 rad",
+    "sinusoidal": "Phase 3*cos(2*pi*x/1440 um)*cos(2*pi*y/1440 um) rad"
+  },
+  "scope": "Independent recalculation of readout conversion, phase integration and error metrics; no measured-chip accuracy claim."
+}

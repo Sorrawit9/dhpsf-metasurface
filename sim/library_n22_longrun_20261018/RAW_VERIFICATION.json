@@ -1,0 +1,109 @@
+{
+  "status": "PASS_RECOMPUTED_RAW_METRICS_AND_LABELS",
+  "checks": [
+    {
+      "shape_nm": [
+        100,
+        225
+      ],
+      "metric_error": 0.0,
+      "accepted": true
+    },
+    {
+      "shape_nm": [
+        75,
+        200
+      ],
+      "metric_error": 0.0,
+      "accepted": true
+    },
+    {
+      "shape_nm": [
+        75,
+        225
+      ],
+      "metric_error": 0.0,
+      "accepted": true
+    },
+    {
+      "shape_nm": [
+        75,
+        250
+      ],
+      "metric_error": 0.0,
+      "accepted": true
+    },
+    {
+      "shape_nm": [
+        100,
+        200
+      ],
+      "metric_error": 0.0,
+      "accepted": true
+    },
+    {
+      "shape_nm": [
+        100,
+        250
+      ],
+      "metric_error": 0.0,
+      "accepted": true
+    },
+    {
+      "shape_nm": [
+        125,
+        200
+      ],
+      "metric_error": 0.0,
+      "accepted": true
+    },
+    {
+      "shape_nm": [
+        125,
+        225
+      ],
+      "metric_error": 0.0,
+      "accepted": true
+    },
+    {
+      "shape_nm": [
+        125,
+        250
+      ],
+      "metric_error": 0.0,
+      "accepted": true
+    },
+    {
+      "shape_nm": [
+        75,
+        212.5
+      ],
+      "metric_error": 0.0,
+      "accepted": true
+    },
+    {
+      "shape_nm": [
+        125,
+        237.5
+      ],
+      "metric_error": 0.0,
+      "accepted": true
+    },
+    {
+      "shape_nm": [
+        100,
+        212.5
+      ],
+      "metric_error": 0.0,
+      "accepted": false
+    },
+    {
+      "shape_nm": [
+        112.5,
+        250
+      ],
+      "metric_error": 0.0,
+      "accepted": true
+    }
+  ]
+}

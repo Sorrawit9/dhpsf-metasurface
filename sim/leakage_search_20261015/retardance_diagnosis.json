@@ -1,0 +1,97 @@
+{
+  "scope": "Pupil-domain algebraic decomposition of the original assumed-material Jones model, not measured film properties.",
+  "amplitude_imbalance_component": 1.8649899961633188e-05,
+  "retardance_component": 0.2303632724562218,
+  "total_co_pupil_fraction": 0.23038192235618343,
+  "retardance_fraction_of_co": 0.9999190479019755,
+  "cells": [
+    {
+      "width_nm": 100,
+      "length_nm": 200,
+      "usage_fraction": 0.0,
+      "retardance_deg": -81.41219314610346,
+      "co_amplitude_imbalance": 2.0697381298903036e-06,
+      "co_retardance": 0.5659952212207945
+    },
+    {
+      "width_nm": 75,
+      "length_nm": 250,
+      "usage_fraction": 0.11030023286268428,
+      "retardance_deg": -108.88555674778014,
+      "co_amplitude_imbalance": 1.1751032080522973e-06,
+      "co_retardance": 0.3300730911463872
+    },
+    {
+      "width_nm": 62.5,
+      "length_nm": 262.5,
+      "usage_fraction": 0.07437839276298795,
+      "retardance_deg": -101.05359363511789,
+      "co_amplitude_imbalance": 3.911431565096244e-05,
+      "co_retardance": 0.396225796676409
+    },
+    {
+      "width_nm": 87.5,
+      "length_nm": 262.5,
+      "usage_fraction": 0.1401059119895804,
+      "retardance_deg": -129.92081793424066,
+      "co_amplitude_imbalance": 2.1732781242533167e-05,
+      "co_retardance": 0.1751057118528217
+    },
+    {
+      "width_nm": 62.5,
+      "length_nm": 225.0,
+      "usage_fraction": 0.0,
+      "retardance_deg": -77.02403512945001,
+      "co_amplitude_imbalance": 6.870846210315168e-05,
+      "co_retardance": 0.6018561916649297
+    },
+    {
+      "width_nm": 87.5,
+      "length_nm": 225.0,
+      "usage_fraction": 0.048283438294461044,
+      "retardance_deg": -99.89956024056931,
+      "co_amplitude_imbalance": 8.73379560515782e-07,
+      "co_retardance": 0.4053185400244491
+    },
+    {
+      "width_nm": 112.5,
+      "length_nm": 225.0,
+      "usage_fraction": 0.013009042956346932,
+      "retardance_deg": -105.61517933015433,
+      "co_amplitude_imbalance": 5.1393266770613406e-05,
+      "co_retardance": 0.3600169798580926
+    },
+    {
+      "width_nm": 125.0,
+      "length_nm": 250.0,
+      "usage_fraction": 0.16913055695847728,
+      "retardance_deg": -126.38451604194978,
+      "co_amplitude_imbalance": 2.826259337074563e-06,
+      "co_retardance": 0.20153247468001956
+    },
+    {
+      "width_nm": 100.0,
+      "length_nm": 250.0,
+      "usage_fraction": 0.12197456353904013,
+      "retardance_deg": -126.87069393334394,
+      "co_amplitude_imbalance": 3.363178237479332e-05,
+      "co_retardance": 0.19691608343220468
+    },
+    {
+      "width_nm": 137.5,
+      "length_nm": 250.0,
+      "usage_fraction": 0.1572007461626579,
+      "retardance_deg": -124.02604093262856,
+      "co_amplitude_imbalance": 4.6191434765171576e-05,
+      "co_retardance": 0.21697589710118767
+    },
+    {
+      "width_nm": 110.0,
+      "length_nm": 260.0,
+      "usage_fraction": 0.16561711447376412,
+      "retardance_deg": -135.69173336557307,
+      "co_amplitude_imbalance": 8.351159472265591e-08,
+      "co_retardance": 0.1418070548998054
+    }
+  ]
+}

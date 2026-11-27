@@ -1,0 +1,279 @@
+{
+  "saved_array_checks": [
+    {
+      "case": "flat_control_LCP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 0.0
+    },
+    {
+      "case": "flat_control_RCP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 0.0
+    },
+    {
+      "case": "flat_control_LP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 0.0
+    },
+    {
+      "case": "flat_control_LP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 0.0
+    },
+    {
+      "case": "tilt_xy_LCP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 21.703968455505173
+    },
+    {
+      "case": "tilt_xy_RCP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 20.816230600975615
+    },
+    {
+      "case": "tilt_xy_LP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 21.454984726289723
+    },
+    {
+      "case": "tilt_xy_LP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 20.81361794462124
+    },
+    {
+      "case": "defocus_LCP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 4.388498860991317
+    },
+    {
+      "case": "defocus_RCP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 4.051453186265689
+    },
+    {
+      "case": "defocus_LP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 4.8865868126424115
+    },
+    {
+      "case": "defocus_LP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 4.344247578166123
+    },
+    {
+      "case": "astigmatism_LCP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 6.04102457368804
+    },
+    {
+      "case": "astigmatism_RCP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 5.164792580486243
+    },
+    {
+      "case": "astigmatism_LP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 6.360758600589186
+    },
+    {
+      "case": "astigmatism_LP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 5.243210068064834
+    },
+    {
+      "case": "sinusoidal_LCP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 1.740517946146965
+    },
+    {
+      "case": "sinusoidal_RCP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 1.3631764909702502
+    },
+    {
+      "case": "sinusoidal_LP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 1.867911262265372
+    },
+    {
+      "case": "sinusoidal_LP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 1.4276330105747181
+    },
+    {
+      "case": "defocus_LCP_LCP_100_17",
+      "recomputed_opd_rmse_nm": 9.50850732097922
+    },
+    {
+      "case": "defocus_RCP_RCP_100_17",
+      "recomputed_opd_rmse_nm": 12.738609601109445
+    },
+    {
+      "case": "defocus_LP_LCP_100_17",
+      "recomputed_opd_rmse_nm": 8.328738299612025
+    },
+    {
+      "case": "defocus_LP_RCP_100_17",
+      "recomputed_opd_rmse_nm": 9.033727435741305
+    },
+    {
+      "case": "defocus_LCP_LCP_100_29",
+      "recomputed_opd_rmse_nm": 9.86944500439093
+    },
+    {
+      "case": "defocus_RCP_RCP_100_29",
+      "recomputed_opd_rmse_nm": 9.12158067603876
+    },
+    {
+      "case": "defocus_LP_LCP_100_29",
+      "recomputed_opd_rmse_nm": 8.36266252818128
+    },
+    {
+      "case": "defocus_LP_RCP_100_29",
+      "recomputed_opd_rmse_nm": 10.292713585503254
+    },
+    {
+      "case": "defocus_LCP_LCP_100_43",
+      "recomputed_opd_rmse_nm": 10.966285842852063
+    },
+    {
+      "case": "defocus_RCP_RCP_100_43",
+      "recomputed_opd_rmse_nm": 13.060334511950844
+    },
+    {
+      "case": "defocus_LP_LCP_100_43",
+      "recomputed_opd_rmse_nm": 8.658752996965921
+    },
+    {
+      "case": "defocus_LP_RCP_100_43",
+      "recomputed_opd_rmse_nm": 9.596610058633141
+    },
+    {
+      "case": "defocus_LCP_LCP_1000_17",
+      "recomputed_opd_rmse_nm": 6.14456868201224
+    },
+    {
+      "case": "defocus_RCP_RCP_1000_17",
+      "recomputed_opd_rmse_nm": 5.979042392855935
+    },
+    {
+      "case": "defocus_LP_LCP_1000_17",
+      "recomputed_opd_rmse_nm": 6.09139815543206
+    },
+    {
+      "case": "defocus_LP_RCP_1000_17",
+      "recomputed_opd_rmse_nm": 4.468661009541791
+    },
+    {
+      "case": "defocus_LCP_LCP_1000_29",
+      "recomputed_opd_rmse_nm": 6.042184563591978
+    },
+    {
+      "case": "defocus_RCP_RCP_1000_29",
+      "recomputed_opd_rmse_nm": 4.999078338482709
+    },
+    {
+      "case": "defocus_LP_LCP_1000_29",
+      "recomputed_opd_rmse_nm": 4.426963146731068
+    },
+    {
+      "case": "defocus_LP_RCP_1000_29",
+      "recomputed_opd_rmse_nm": 6.080125757565927
+    },
+    {
+      "case": "defocus_LCP_LCP_1000_43",
+      "recomputed_opd_rmse_nm": 5.570342743037148
+    },
+    {
+      "case": "defocus_RCP_RCP_1000_43",
+      "recomputed_opd_rmse_nm": 5.704156521866504
+    },
+    {
+      "case": "defocus_LP_LCP_1000_43",
+      "recomputed_opd_rmse_nm": 5.923081557391693
+    },
+    {
+      "case": "defocus_LP_RCP_1000_43",
+      "recomputed_opd_rmse_nm": 5.430702422605068
+    },
+    {
+      "case": "defocus_LCP_LCP_10000_17",
+      "recomputed_opd_rmse_nm": 4.532189671817418
+    },
+    {
+      "case": "defocus_RCP_RCP_10000_17",
+      "recomputed_opd_rmse_nm": 4.269872867804953
+    },
+    {
+      "case": "defocus_LP_LCP_10000_17",
+      "recomputed_opd_rmse_nm": 4.941951255050346
+    },
+    {
+      "case": "defocus_LP_RCP_10000_17",
+      "recomputed_opd_rmse_nm": 4.2063280618744505
+    },
+    {
+      "case": "defocus_LCP_LCP_10000_29",
+      "recomputed_opd_rmse_nm": 4.785557431581843
+    },
+    {
+      "case": "defocus_RCP_RCP_10000_29",
+      "recomputed_opd_rmse_nm": 3.9812767654157626
+    },
+    {
+      "case": "defocus_LP_LCP_10000_29",
+      "recomputed_opd_rmse_nm": 4.855269487606249
+    },
+    {
+      "case": "defocus_LP_RCP_10000_29",
+      "recomputed_opd_rmse_nm": 4.4834015780443
+    },
+    {
+      "case": "defocus_LCP_LCP_10000_43",
+      "recomputed_opd_rmse_nm": 4.382515401557583
+    },
+    {
+      "case": "defocus_RCP_RCP_10000_43",
+      "recomputed_opd_rmse_nm": 4.257084753269262
+    },
+    {
+      "case": "defocus_LP_LCP_10000_43",
+      "recomputed_opd_rmse_nm": 4.71739121965953
+    },
+    {
+      "case": "defocus_LP_RCP_10000_43",
+      "recomputed_opd_rmse_nm": 4.392140298105273
+    },
+    {
+      "case": "rotation_sigma1_LCP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 0.06858298613157998
+    },
+    {
+      "case": "rotation_sigma1_RCP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 0.06357967990635639
+    },
+    {
+      "case": "rotation_sigma1_LP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 0.07962975180574332
+    },
+    {
+      "case": "rotation_sigma1_LP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 0.06592303222585888
+    },
+    {
+      "case": "rotation_sigma2_LCP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 0.12942673087547948
+    },
+    {
+      "case": "rotation_sigma2_RCP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 0.17226648022028732
+    },
+    {
+      "case": "rotation_sigma2_LP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 0.17276713878604563
+    },
+    {
+      "case": "rotation_sigma2_LP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 0.17295791612123193
+    },
+    {
+      "case": "rotation_sigma5_LCP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 0.30681971156661275
+    },
+    {
+      "case": "rotation_sigma5_RCP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 0.3805364763518378
+    },
+    {
+      "case": "rotation_sigma5_LP_LCP_0_0",
+      "recomputed_opd_rmse_nm": 0.45561083533027985
+    },
+    {
+      "case": "rotation_sigma5_LP_RCP_0_0",
+      "recomputed_opd_rmse_nm": 0.4640848674212776
+    }
+  ],
+  "shot_plus_read_variance_check": true,
+  "all_runs": 68,
+  "failed_fits": 0
+}

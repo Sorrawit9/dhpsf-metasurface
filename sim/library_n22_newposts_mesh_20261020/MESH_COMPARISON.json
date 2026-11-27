@@ -1,0 +1,60 @@
+{
+  "status": "COMPLETE_NEWPOST_MESH_COMPARISON",
+  "checks": [
+    {
+      "shape_nm": [
+        75,
+        212.5
+      ],
+      "coarse_grid_nm": 12.5,
+      "fine_grid_nm": 6.25,
+      "max_mesh_power_change": 0.0033617723850871695,
+      "max_mesh_phase_change_deg": 1.2111041788612056,
+      "off_diagonal_relative_amplitude": 2.2636007495892907e-16,
+      "coarse_converted_power": 0.7764185984432503,
+      "fine_converted_power": 0.7797803708283375,
+      "fine_time_gate": true,
+      "mesh_gate_passed": true
+    },
+    {
+      "shape_nm": [
+        125,
+        237.5
+      ],
+      "coarse_grid_nm": 12.5,
+      "fine_grid_nm": 6.25,
+      "max_mesh_power_change": 0.006018447315800812,
+      "max_mesh_phase_change_deg": 2.450177735911467,
+      "off_diagonal_relative_amplitude": 7.167595030082495e-17,
+      "coarse_converted_power": 0.9124181123306802,
+      "fine_converted_power": 0.9107678674925855,
+      "fine_time_gate": true,
+      "mesh_gate_passed": true
+    },
+    {
+      "shape_nm": [
+        112.5,
+        250
+      ],
+      "coarse_grid_nm": 12.5,
+      "fine_grid_nm": 6.25,
+      "max_mesh_power_change": 0.004839378493595059,
+      "max_mesh_phase_change_deg": 2.3118112263612147,
+      "off_diagonal_relative_amplitude": 9.55911027734284e-17,
+      "coarse_converted_power": 0.9048083726745527,
+      "fine_converted_power": 0.9001238655915539,
+      "fine_time_gate": true,
+      "mesh_gate_passed": true
+    }
+  ],
+  "criteria": {
+    "max_power_change": 0.02,
+    "max_phase_change_deg": 5,
+    "off_diagonal_relative_amplitude_max": 0.0001
+  },
+  "limitations": [
+    "Two-grid agreement at declared tolerance, not asymptotic convergence proof.",
+    "No rotated-post or neighbor validation.",
+    "No production chip replacement."
+  ]
+}

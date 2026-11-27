@@ -1,0 +1,15 @@
+{
+  "wavelength_nm": 532,
+  "pitch_nm": 350,
+  "height_nm": 1000,
+  "sin_n": 2.0,
+  "silica_n": 1.46,
+  "indices_are_assumed": true,
+  "source_polarization": "circular",
+  "duration_fs": 400.0,
+  "normalization_duration_fs": 80,
+  "grid_nm": 6.25,
+  "geometry_preserved": true,
+  "lossless": true,
+  "normalization_note": "Pulse-mode detector DFT; 80 fs reference pulse is checked for field decay and bare-interface energy closure."
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "name": "center_smooth",
+    "ids_by_variant": {
+      "original": [
+        2,
+        2
+      ],
+      "smooth_003": [
+        2,
+        2
+      ],
+      "smooth_010": [
+        2,
+        2
+      ],
+      "smooth_030": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "name": "center_change",
+    "ids_by_variant": {
+      "original": [
+        9,
+        8
+      ],
+      "smooth_003": [
+        9,
+        8
+      ],
+      "smooth_010": [
+        9,
+        8
+      ],
+      "smooth_030": [
+        9,
+        8
+      ]
+    }
+  },
+  {
+    "name": "middle_smooth",
+    "ids_by_variant": {
+      "original": [
+        1,
+        1
+      ],
+      "smooth_003": [
+        1,
+        1
+      ],
+      "smooth_010": [
+        1,
+        1
+      ],
+      "smooth_030": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "name": "middle_change",
+    "ids_by_variant": {
+      "original": [
+        9,
+        1
+      ],
+      "smooth_003": [
+        9,
+        1
+      ],
+      "smooth_010": [
+        9,
+        1
+      ],
+      "smooth_030": [
+        9,
+        1
+      ]
+    }
+  },
+  {
+    "name": "middle_y",
+    "ids_by_variant": {
+      "original": [
+        6,
+        8
+      ],
+      "smooth_003": [
+        8,
+        8
+      ],
+      "smooth_010": [
+        8,
+        8
+      ],
+      "smooth_030": [
+        8,
+        8
+      ]
+    }
+  },
+  {
+    "name": "middle_lower",
+    "ids_by_variant": {
+      "original": [
+        7,
+        9
+      ],
+      "smooth_003": [
+        7,
+        9
+      ],
+      "smooth_010": [
+        7,
+        9
+      ],
+      "smooth_030": [
+        7,
+        9
+      ]
+    }
+  },
+  {
+    "name": "edge_right",
+    "ids_by_variant": {
+      "original": [
+        2,
+        9
+      ],
+      "smooth_003": [
+        2,
+        9
+      ],
+      "smooth_010": [
+        9,
+        9
+      ],
+      "smooth_030": [
+        9,
+        9
+      ]
+    }
+  },
+  {
+    "name": "edge_left",
+    "ids_by_variant": {
+      "original": [
+        9,
+        1
+      ],
+      "smooth_003": [
+        9,
+        1
+      ],
+      "smooth_010": [
+        9,
+        1
+      ],
+      "smooth_030": [
+        9,
+        1
+      ]
+    }
+  },
+  {
+    "name": "edge_top",
+    "ids_by_variant": {
+      "original": [
+        1,
+        9
+      ],
+      "smooth_003": [
+        1,
+        9
+      ],
+      "smooth_010": [
+        1,
+        9
+      ],
+      "smooth_030": [
+        1,
+        9
+      ]
+    }
+  },
+  {
+    "name": "edge_bottom",
+    "ids_by_variant": {
+      "original": [
+        7,
+        7
+      ],
+      "smooth_003": [
+        7,
+        7
+      ],
+      "smooth_010": [
+        7,
+        7
+      ],
+      "smooth_030": [
+        7,
+        7
+      ]
+    }
+  }
+]

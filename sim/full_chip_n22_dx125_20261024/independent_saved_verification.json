@@ -1,0 +1,52 @@
+{
+  "cross_conversion_incident_fraction": 0.8957559450778263,
+  "co_leakage_incident_fraction": 0.06009321189772593,
+  "selected_shapes": 11,
+  "saved_camera_rechecks": [
+    {
+      "angle_deg": 0,
+      "input": "LCP",
+      "recomputed_camera_fraction": 0.9513674929635701
+    },
+    {
+      "angle_deg": 0,
+      "input": "RCP",
+      "recomputed_camera_fraction": 0.9512192354667431
+    },
+    {
+      "angle_deg": 0,
+      "input": "LP",
+      "recomputed_camera_fraction": 0.9515444131231707
+    },
+    {
+      "angle_deg": 1,
+      "input": "LCP",
+      "recomputed_camera_fraction": 0.9513619746867129
+    },
+    {
+      "angle_deg": 1,
+      "input": "RCP",
+      "recomputed_camera_fraction": 0.9512132737715868
+    },
+    {
+      "angle_deg": 1,
+      "input": "LP",
+      "recomputed_camera_fraction": 0.9515385440266096
+    },
+    {
+      "angle_deg": 9.4,
+      "input": "LCP",
+      "recomputed_camera_fraction": 0.9509935288276963
+    },
+    {
+      "angle_deg": 9.4,
+      "input": "RCP",
+      "recomputed_camera_fraction": 0.9507850896333654
+    },
+    {
+      "angle_deg": 9.4,
+      "input": "LP",
+      "recomputed_camera_fraction": 0.9511412726178866
+    }
+  ]
+}

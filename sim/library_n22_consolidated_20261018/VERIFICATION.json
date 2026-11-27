@@ -1,0 +1,68 @@
+{
+  "status": "PASS_RECOMPUTED_RAW_METRICS",
+  "checks": [
+    {
+      "shape_nm": [
+        100,
+        225
+      ],
+      "max_recomputed_metric_error": 0.0
+    },
+    {
+      "shape_nm": [
+        75,
+        200
+      ],
+      "max_recomputed_metric_error": 0.0
+    },
+    {
+      "shape_nm": [
+        75,
+        225
+      ],
+      "max_recomputed_metric_error": 0.0
+    },
+    {
+      "shape_nm": [
+        75,
+        250
+      ],
+      "max_recomputed_metric_error": 0.0
+    },
+    {
+      "shape_nm": [
+        100,
+        200
+      ],
+      "max_recomputed_metric_error": 0.0
+    },
+    {
+      "shape_nm": [
+        100,
+        250
+      ],
+      "max_recomputed_metric_error": 0.0
+    },
+    {
+      "shape_nm": [
+        125,
+        200
+      ],
+      "max_recomputed_metric_error": 0.0
+    },
+    {
+      "shape_nm": [
+        125,
+        225
+      ],
+      "max_recomputed_metric_error": 0.0
+    },
+    {
+      "shape_nm": [
+        125,
+        250
+      ],
+      "max_recomputed_metric_error": 0.0
+    }
+  ]
+}

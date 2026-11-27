@@ -1,0 +1,89 @@
+{
+  "criteria": {
+    "max_angular_error_deg": 0.2,
+    "min_success_fraction": 0.99,
+    "max_competing_peak_ratio": 0.95,
+    "search_bound_um": 90.0,
+    "local_residual_bound_um": 5.0,
+    "noise": "none"
+  },
+  "probes": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      9.4,
+      0.0
+    ],
+    [
+      -9.4,
+      0.0
+    ],
+    [
+      8.0,
+      0.0
+    ],
+    [
+      -8.0,
+      0.0
+    ],
+    [
+      6.0,
+      0.0
+    ],
+    [
+      -6.0,
+      0.0
+    ],
+    [
+      4.0,
+      0.0
+    ],
+    [
+      -4.0,
+      0.0
+    ],
+    [
+      2.0,
+      0.0
+    ],
+    [
+      -2.0,
+      0.0
+    ],
+    [
+      9.4,
+      90.0
+    ],
+    [
+      -9.4,
+      90.0
+    ],
+    [
+      9.4,
+      45.0
+    ],
+    [
+      -9.4,
+      45.0
+    ],
+    [
+      9.4,
+      135.0
+    ],
+    [
+      -9.4,
+      135.0
+    ]
+  ],
+  "decoder": "No input angles passed to decoder. Whole-frame LP registration with finite borders, then local template shifts at calibrated layout centres.",
+  "scope": "Uniform plane-wave tilt, common wavefront in both spin channels, noiseless coherent LP exposure.",
+  "limitations": [
+    "Normal-incidence Jones responses fixed; this does not validate physical angle-dependent post transmission or whole-chip Maxwell.",
+    "Known finite-array calibration and common global tilt are used; this does not validate blind PSF classification or independent slopes per aperture.",
+    "Finite borders help disambiguate periodic shifts; results need not apply to a cropped interior-only image.",
+    "Only declared discrete angles/azimuths tested. No assertion of all intermediate angles, arbitrary wavefronts, noise robustness or experimental +/-9.4 deg operation.",
+    "No glass/adhesive stack, measured material dispersion or fabrication errors."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "ram_total_GiB": 31.349952697753906,
+  "ram_available_GiB": 9.642448425292969,
+  "maxwell_memory_lower_bounds": [
+    {
+      "grid_nm": 12.5,
+      "cells": 11468800000,
+      "minimum_E_H_inverse_eps_GiB": 299.072265625
+    },
+    {
+      "grid_nm": 25,
+      "cells": 1433600000,
+      "minimum_E_H_inverse_eps_GiB": 37.384033203125
+    },
+    {
+      "grid_nm": 50,
+      "cells": 179200000,
+      "minimum_E_H_inverse_eps_GiB": 4.673004150390625
+    }
+  ],
+  "basis": "80 x 80 x 3.5 micrometre bounding volume, seven float32 E/H/inverse-epsilon values per cell. PML states, other material arrays, working buffers and margin are omitted.",
+  "cell_area_um2": 5031.442499999999,
+  "nominal_circle_area_um2": 5026.548245743669,
+  "layout_sha256": "914c76fe846204ef49c947d5741c131984e7c35516e71561e28cc825afbea551"
+}

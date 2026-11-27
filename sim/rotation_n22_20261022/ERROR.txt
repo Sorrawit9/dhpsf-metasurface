@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\User\Downloads\dhpsf_research\unitcell_sim\continue_rotation_n22.py", line 58, in main
+    run_grid(12.5);run_grid(6.25);state('ANALYZING');result=summarize()
+                   ~~~~~~~~^^^^^^
+  File "C:\Users\User\Downloads\dhpsf_research\unitcell_sim\continue_rotation_n22.py", line 18, in run_grid
+    if (OUT/'STOP_REQUESTED').exists():p.terminate();p.wait();raise RuntimeError('STOP_REQUESTED marker')
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: STOP_REQUESTED marker

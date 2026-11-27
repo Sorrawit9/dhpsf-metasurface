@@ -1,0 +1,322 @@
+[
+  {
+    "name": "center_smooth",
+    "x_um": 4.0249999999999995,
+    "y_um": 3.8499999999999996,
+    "original_pair_axis": "x",
+    "selection": "nearest eligible pair",
+    "contrast": 8.859853939656018e-06,
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 62.5,
+        "length_nm": 262.5,
+        "theta_rad": 0.038280815074681014,
+        "c_real": 0.7362902558676243,
+        "c_imag": 0.20522128734998382,
+        "a_real": -0.17680336943364056,
+        "a_imag": 0.6041568335697045
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 62.5,
+        "length_nm": 262.5,
+        "theta_rad": 0.04217502234236209,
+        "c_real": 0.7362902558676243,
+        "c_imag": 0.20522128734998382,
+        "a_real": -0.17680336943364056,
+        "a_imag": 0.6041568335697045
+      }
+    ]
+  },
+  {
+    "name": "center_change",
+    "x_um": 0.0,
+    "y_um": 0.175,
+    "original_pair_axis": "y",
+    "selection": "high local contrast within 3 \u00b5m",
+    "contrast": 0.3997719457374994,
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 137.5,
+        "length_nm": 250.0,
+        "theta_rad": -3.141592653589793,
+        "c_real": -0.8741255829627395,
+        "c_imag": 0.06530804758491698,
+        "a_real": -0.0270287245540341,
+        "a_imag": -0.46507153921190986
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 100.0,
+        "length_nm": 250.0,
+        "theta_rad": -1.5707963267948972,
+        "c_real": 0.04164014814907194,
+        "c_imag": 0.8865615778224147,
+        "a_real": -0.44294996811077436,
+        "a_imag": 0.027295438542793926
+      }
+    ]
+  },
+  {
+    "name": "middle_smooth",
+    "x_um": -10.149999999999999,
+    "y_um": 9.974999999999998,
+    "original_pair_axis": "y",
+    "selection": "nearest eligible pair",
+    "contrast": 1.7843901968531263e-06,
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": -1.7928470058627326,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": -1.7945089820480469,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      }
+    ]
+  },
+  {
+    "name": "middle_change",
+    "x_um": -14.7,
+    "y_um": -0.175,
+    "original_pair_axis": "y",
+    "selection": "high local contrast within 3 \u00b5m",
+    "contrast": 0.19586457940711482,
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 137.5,
+        "length_nm": 250.0,
+        "theta_rad": -2.9269010637950625,
+        "c_real": -0.8741255829627395,
+        "c_imag": 0.06530804758491698,
+        "a_real": -0.0270287245540341,
+        "a_imag": -0.46507153921190986
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": -1.5707963267948957,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      }
+    ]
+  },
+  {
+    "name": "middle_y",
+    "x_um": 0.175,
+    "y_um": 22.05,
+    "original_pair_axis": "x",
+    "selection": "nearest eligible pair",
+    "contrast": 0.00463222322652731,
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 112.5,
+        "length_nm": 225.0,
+        "theta_rad": 5.305019162498273e-17,
+        "c_real": -0.04081233527744865,
+        "c_imag": 0.7896854952613823,
+        "a_real": -0.5996542761699011,
+        "a_imag": -0.021980040855630267
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 100.0,
+        "length_nm": 250.0,
+        "theta_rad": 0.00786499010307834,
+        "c_real": 0.04164014814907194,
+        "c_imag": 0.8865615778224147,
+        "a_real": -0.44294996811077436,
+        "a_imag": 0.027295438542793926
+      }
+    ]
+  },
+  {
+    "name": "middle_lower",
+    "x_um": 22.05,
+    "y_um": -13.125,
+    "original_pair_axis": "y",
+    "selection": "high local contrast within 3 \u00b5m",
+    "contrast": 0.0572301599645903,
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 125.0,
+        "length_nm": 250.0,
+        "theta_rad": -0.5495926468132151,
+        "c_real": -0.7236652837938746,
+        "c_imag": 0.5153645753526743,
+        "a_real": -0.2588815804267537,
+        "a_imag": -0.3667637226541128
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 137.5,
+        "length_nm": 250.0,
+        "theta_rad": -0.551897347523008,
+        "c_real": -0.8741255829627395,
+        "c_imag": 0.06530804758491698,
+        "a_real": -0.0270287245540341,
+        "a_imag": -0.46507153921190986
+      }
+    ]
+  },
+  {
+    "name": "edge_right",
+    "x_um": 33.949999999999996,
+    "y_um": 5.074999999999999,
+    "original_pair_axis": "y",
+    "selection": "nearest eligible pair",
+    "contrast": 0.023312360923050484,
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 62.5,
+        "length_nm": 262.5,
+        "theta_rad": -0.7590860627603061,
+        "c_real": 0.7362902558676243,
+        "c_imag": 0.20522128734998382,
+        "a_real": -0.17680336943364056,
+        "a_imag": 0.6041568335697045
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 137.5,
+        "length_nm": 250.0,
+        "theta_rad": -2.32871597869181,
+        "c_real": -0.8741255829627395,
+        "c_imag": 0.06530804758491698,
+        "a_real": -0.0270287245540341,
+        "a_imag": -0.46507153921190986
+      }
+    ]
+  },
+  {
+    "name": "edge_left",
+    "x_um": -35.875,
+    "y_um": 4.8999999999999995,
+    "original_pair_axis": "x",
+    "selection": "high local contrast within 3 \u00b5m",
+    "contrast": 0.07660942224136191,
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 137.5,
+        "length_nm": 250.0,
+        "theta_rad": -0.8424905486584171,
+        "c_real": -0.8741255829627395,
+        "c_imag": 0.06530804758491698,
+        "a_real": -0.0270287245540341,
+        "a_imag": -0.46507153921190986
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": 0.7338780028662503,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      }
+    ]
+  },
+  {
+    "name": "edge_top",
+    "x_um": 2.8,
+    "y_um": 36.225,
+    "original_pair_axis": "y",
+    "selection": "high local contrast within 3 \u00b5m",
+    "contrast": 0.07899523777200489,
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": -3.0828033159693646,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 137.5,
+        "length_nm": 250.0,
+        "theta_rad": -1.5121360176560426,
+        "c_real": -0.8741255829627395,
+        "c_imag": 0.06530804758491698,
+        "a_real": -0.0270287245540341,
+        "a_imag": -0.46507153921190986
+      }
+    ]
+  },
+  {
+    "name": "edge_bottom",
+    "x_um": -9.974999999999998,
+    "y_um": -35.0,
+    "original_pair_axis": "x",
+    "selection": "nearest eligible pair",
+    "contrast": 4.3292022962000036e-05,
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 125.0,
+        "length_nm": 250.0,
+        "theta_rad": -1.35617427599518,
+        "c_real": -0.7236652837938746,
+        "c_imag": 0.5153645753526743,
+        "a_real": -0.2588815804267537,
+        "a_imag": -0.3667637226541128
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 125.0,
+        "length_nm": 250.0,
+        "theta_rad": -1.3635803668489752,
+        "c_real": -0.7236652837938746,
+        "c_imag": 0.5153645753526743,
+        "a_real": -0.2588815804267537,
+        "a_imag": -0.3667637226541128
+      }
+    ]
+  }
+]

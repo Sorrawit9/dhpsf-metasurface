@@ -1,0 +1,15 @@
+{
+  "phase_rmse_rad": 0.24581920762949916,
+  "opd_rmse_nm": 20.81361794462124,
+  "failed_fits": 0,
+  "high_residual_fits": 0,
+  "apertures": 289,
+  "max_image_fit_rmse": 0.007755754822629445,
+  "case": "tilt_xy",
+  "input": "LP",
+  "channel": "RCP",
+  "kind": "clean",
+  "peak_reference_electrons": 0.0,
+  "read_noise_electrons": 0,
+  "seed": 0
+}

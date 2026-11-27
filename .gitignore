@@ -1,0 +1,9 @@
+# Large numerical arrays (fields, pupils, camera stacks); only the files below are kept
+*.npz
+!sim/full_chip_n22_dx125_20261024/pillar_layout.npz
+!sim/full_chip_n22_dx125_20261024/camera_tilt_0.npz
+!sim/full_chip_n22_dx125_20261024/camera_tilt_1.npz
+!sim/ideal_dhpsf/LCP_target_phase.npz
+!sim/ideal_dhpsf/RCP_target_phase.npz
+__pycache__/
+*.pyc

@@ -1,0 +1,15 @@
+{
+  "phase_rmse_rad": 0.05836690886189858,
+  "opd_rmse_nm": 4.941951255050346,
+  "failed_fits": 0,
+  "high_residual_fits": 0,
+  "apertures": 324,
+  "max_image_fit_rmse": 0.011064439901663276,
+  "case": "defocus",
+  "input": "LP",
+  "channel": "LCP",
+  "kind": "poisson_read",
+  "peak_reference_electrons": 10000,
+  "read_noise_electrons": 3,
+  "seed": 17
+}

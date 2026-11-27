@@ -1,0 +1,26 @@
+{
+  "nanopillar_sites": 16924996,
+  "actual_model_width_um": 1439.8999999999999,
+  "nominal_chip_width_um": 1440.0,
+  "LCP_complete_subapertures": 324,
+  "RCP_complete_subapertures": 289,
+  "RCP_partial_boundary_windows": 72,
+  "orientation_pattern_degrees": [
+    [
+      45.0,
+      135.0
+    ],
+    [
+      0.0,
+      90.0
+    ]
+  ],
+  "assumptions": [
+    "Reconstructed square phase windows on an 80 um lattice; not repeated isolated circular lens masks.",
+    "RCP centres are displaced by 40 um in each direction relative to LCP; boundary partial R windows included by periodic extrapolation.",
+    "Four orientations in a chosen global coordinate convention. Exact original array phase/GDS is unavailable.",
+    "One common physical Jones map is selected for BOTH targets at every site. No independent physical chips are overlaid.",
+    "Uses existing isolated-cell library, assumed lossless indices; sparse six local repairs are not tiled or generalized.",
+    "The pitch-cell field is homogenized; individual post geometry and all-chip coupling are not solved."
+  ]
+}

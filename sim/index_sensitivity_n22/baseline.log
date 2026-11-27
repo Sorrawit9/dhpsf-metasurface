@@ -1,0 +1,12 @@
+baseline_replay flat_control LCP LCP 0.0000 nm
+baseline_replay flat_control LP LCP 0.0000 nm
+baseline_replay flat_control LP RCP 0.0000 nm
+baseline_replay flat_control RCP RCP 0.0000 nm
+baseline_replay defocus LCP LCP 4.3885 nm
+baseline_replay defocus LP LCP 4.8866 nm
+baseline_replay defocus LP RCP 4.3442 nm
+baseline_replay defocus RCP RCP 4.0515 nm
+baseline_replay astigmatism LCP LCP 6.0410 nm
+baseline_replay astigmatism LP LCP 6.3608 nm
+baseline_replay astigmatism LP RCP 5.2432 nm
+baseline_replay astigmatism RCP RCP 5.1648 nm

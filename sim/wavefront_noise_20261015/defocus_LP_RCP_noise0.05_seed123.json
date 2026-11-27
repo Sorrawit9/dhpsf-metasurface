@@ -1,0 +1,24 @@
+{
+  "phase_rmse_rad": 0.12239991660065219,
+  "opd_rmse_nm": 10.363653536867712,
+  "failed_fits": 0,
+  "high_residual_fits": 289,
+  "apertures": 289,
+  "max_image_fit_rmse": 0.04977219839199468,
+  "case": "defocus",
+  "input": "LP",
+  "channel": "RCP",
+  "noise_fraction": 0.05,
+  "seed": 123,
+  "noise": {
+    "sigma_gray": 10.0,
+    "fraction_of_reference_peak": 0.05,
+    "seed": 123,
+    "fraction_clipped_low": 0.4576244354248047,
+    "fraction_clipped_high": 0.0
+  },
+  "clean_reference_peak_gray": 200.0,
+  "gain": 1.0925353393155266,
+  "readout_file": "defocus_LP_RCP_noise0.05_seed123_readout.json",
+  "array_file": "defocus_LP_RCP_noise0.05_seed123.npz"
+}

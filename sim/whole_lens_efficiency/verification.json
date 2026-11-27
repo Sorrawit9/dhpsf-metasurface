@@ -1,0 +1,30 @@
+{
+  "status": "PASS_OPTICAL_MODEL_AUDIT",
+  "whole_device_maxwell_validated": false,
+  "cpu_cores": 4,
+  "gaussian_controls": {
+    "ASM_width_um": 16.65693280129839,
+    "ASM_expected_width_um": 16.684844096883673,
+    "ASM_relative_error": 0.0016728532447297662,
+    "Fresnel_width_um": 15.898625464595318,
+    "Fresnel_expected_width_um": 15.918040788279004,
+    "Fresnel_relative_error": 0.001219705612136801
+  },
+  "channels": {
+    "LCP": {
+      "last_grid_change_percentage_points": 0.04704150026165754,
+      "padding_change_percentage_points": 0.004789459230236659,
+      "model_cross_main_lobe_percent": 59.843981434504656,
+      "model_unfiltered_main_lobe_percent": 60.30822205697489,
+      "original_fresnel_percent": 60.171356272105946
+    },
+    "RCP": {
+      "last_grid_change_percentage_points": 0.05553901250672233,
+      "padding_change_percentage_points": 0.0043782813633819195,
+      "model_cross_main_lobe_percent": 59.463397367036045,
+      "model_unfiltered_main_lobe_percent": 59.66979073485682,
+      "original_fresnel_percent": 59.88017464387618
+    }
+  },
+  "interpretation": "Checks optical-model numerics only. Numerical variation is not an uncertainty bound on actual device efficiency."
+}

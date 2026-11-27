@@ -1,0 +1,24 @@
+Failed to find real location of C:\Users\User\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\python.exe
+BUILD dx=25.0 nm grid=(1, 14, 14, 140) steps=1749
+RUN dx=25.0 homogeneous 0x0 nm: 0.68 s
+RUN dx=25.0 bare 0x0 nm: 0.35 s
+{"kind": "bare", "width_x_nm": 0, "width_y_nm": 0, "grid_nm": 25.0, "transmission": 0.9627031559130358, "reflection": 0.037305025196517114, "energy_balance": 1.000008181109553, "phase_relative_bare_deg": -0.0, "amplitude_relative_bare": 1.0, "runtime_s": 0}
+RUN dx=25.0 pillar 100x200 nm: 0.34 s
+{"kind": "pillar", "width_x_nm": 100, "width_y_nm": 200, "grid_nm": 25.0, "transmission": 0.9889704917744777, "reflection": 0.010719438755513165, "energy_balance": 0.9996899305299909, "phase_relative_bare_deg": 98.07219275698003, "amplitude_relative_bare": 1.0133695856473923, "runtime_s": 0.3354246999952011}
+RUN dx=25.0 pillar 200x100 nm: 0.34 s
+{"kind": "pillar", "width_x_nm": 200, "width_y_nm": 100, "grid_nm": 25.0, "transmission": 0.9735391203971524, "reflection": 0.024249932037193223, "energy_balance": 0.9977890524343456, "phase_relative_bare_deg": -177.14505053496723, "amplitude_relative_bare": 1.0054358025688197, "runtime_s": 0.33626370001002215}
+RUN dx=25.0 pillar 150x250 nm: 0.34 s
+{"kind": "pillar", "width_x_nm": 150, "width_y_nm": 250, "grid_nm": 25.0, "transmission": 0.9674109672783358, "reflection": 0.03477142406121461, "energy_balance": 1.0021823913395504, "phase_relative_bare_deg": -115.81067559700993, "amplitude_relative_bare": 1.0023734501582156, "runtime_s": 0.3415285999944899}
+RUN dx=25.0 pillar 250x150 nm: 0.34 s
+{"kind": "pillar", "width_x_nm": 250, "width_y_nm": 150, "grid_nm": 25.0, "transmission": 0.7776629717476994, "reflection": 0.1399353902561909, "energy_balance": 0.9175983620038903, "phase_relative_bare_deg": -18.50723594504488, "amplitude_relative_bare": 0.8986813700837534, "runtime_s": 0.34096750000026077}
+RUN dx=25.0 pillar 200x200 nm: 0.35 s
+{"kind": "pillar", "width_x_nm": 200, "width_y_nm": 200, "grid_nm": 25.0, "transmission": 0.7835141301957017, "reflection": 0.019540141312937402, "energy_balance": 0.8030542715086391, "phase_relative_bare_deg": -27.637176702769192, "amplitude_relative_bare": 0.9021194419893899, "runtime_s": 0.348969999991823}
+BUILD dx=12.5 nm grid=(1, 28, 28, 280) steps=3498
+RUN dx=12.5 homogeneous 0x0 nm: 3.99 s
+RUN dx=12.5 bare 0x0 nm: 3.78 s
+{"kind": "bare", "width_x_nm": 0, "width_y_nm": 0, "grid_nm": 12.5, "transmission": 0.9644711024307129, "reflection": 0.03552909936399971, "energy_balance": 1.0000002017947125, "phase_relative_bare_deg": -0.0, "amplitude_relative_bare": 1.0, "runtime_s": 0}
+RUN dx=12.5 pillar 100x200 nm: 3.81 s
+{"kind": "pillar", "width_x_nm": 100, "width_y_nm": 200, "grid_nm": 12.5, "transmission": 0.9875609490837246, "reflection": 0.012169372639355889, "energy_balance": 0.9997303217230805, "phase_relative_bare_deg": 95.17848292172106, "amplitude_relative_bare": 1.011873654645869, "runtime_s": 3.806648999991012}
+RUN dx=12.5 pillar 200x100 nm: 3.77 s
+{"kind": "pillar", "width_x_nm": 200, "width_y_nm": 100, "grid_nm": 12.5, "transmission": 0.98004234715148, "reflection": 0.01799445050379289, "energy_balance": 0.9980367976552729, "phase_relative_bare_deg": 176.66838724667716, "amplitude_relative_bare": 1.008015542834195, "runtime_s": 3.7707750999979908}
+DONE

@@ -1,0 +1,10 @@
+BUILD dx=8.333333333333334 nm grid=(1, 42, 42, 420) steps=5247
+BUILD dx=8.333333333333334 nm grid=(1, 42, 42, 420) steps=5247
+BUILD dx=8.333333333333334 nm grid=(1, 42, 42, 420) steps=419777
+BUILD dx=8.333333333333334 nm grid=(1, 42, 42, 420) steps=419777
+n2.200_id00 x 200 fs
+n2.200_id00 x 400 fs
+n2.200_id00 x 600 fs
+n2.200_id00 x 800 fs
+n2.200_id00 y 200 fs
+n2.200_id00 y 400 fs

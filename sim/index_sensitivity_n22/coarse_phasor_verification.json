@@ -1,0 +1,134 @@
+[
+  {
+    "library_id": 0,
+    "verified_checkpoints_fs": [
+      800,
+      1600
+    ],
+    "cross_power": 0.7221684221896749,
+    "max_power_change": 0.00401816509477293,
+    "max_diagonal_phase_change_deg": 0.2313010457938276,
+    "axis_energy_gate": true,
+    "passed": true
+  },
+  {
+    "library_id": 2,
+    "verified_checkpoints_fs": [
+      800,
+      1600
+    ],
+    "cross_power": 0.9396861637441465,
+    "max_power_change": 0.0006925312100694025,
+    "max_diagonal_phase_change_deg": 0.04102179676283413,
+    "axis_energy_gate": true,
+    "passed": true
+  },
+  {
+    "library_id": 3,
+    "verified_checkpoints_fs": [
+      3200,
+      6400
+    ],
+    "cross_power": 0.9835385009392534,
+    "max_power_change": 0.00462929868101869,
+    "max_diagonal_phase_change_deg": 0.5009393435897778,
+    "axis_energy_gate": true,
+    "passed": true
+  },
+  {
+    "library_id": 4,
+    "verified_checkpoints_fs": [
+      12800,
+      14400
+    ],
+    "cross_power": 0.9521178159840664,
+    "max_power_change": 4.440892098500626e-16,
+    "max_diagonal_phase_change_deg": 0.0,
+    "axis_energy_gate": true,
+    "passed": true
+  },
+  {
+    "library_id": 5,
+    "verified_checkpoints_fs": [
+      800,
+      1600
+    ],
+    "cross_power": 0.8317450068552465,
+    "max_power_change": 0.0005433305551273415,
+    "max_diagonal_phase_change_deg": 0.04419511130990372,
+    "axis_energy_gate": true,
+    "passed": true
+  },
+  {
+    "library_id": 6,
+    "verified_checkpoints_fs": [
+      1600,
+      3200
+    ],
+    "cross_power": 0.26807227458683697,
+    "max_power_change": 0.0007111529698690666,
+    "max_diagonal_phase_change_deg": 0.0016934893493498748,
+    "axis_energy_gate": true,
+    "passed": true
+  },
+  {
+    "library_id": 7,
+    "verified_checkpoints_fs": [
+      800,
+      1600
+    ],
+    "cross_power": 0.9197125048021203,
+    "max_power_change": 0.0006279568947186176,
+    "max_diagonal_phase_change_deg": 0.016151881227870035,
+    "axis_energy_gate": true,
+    "passed": true
+  },
+  {
+    "library_id": 8,
+    "verified_checkpoints_fs": [
+      800,
+      1600
+    ],
+    "cross_power": 0.7052045617280792,
+    "max_power_change": 0.00019729152663772176,
+    "max_diagonal_phase_change_deg": 0.013011917026915398,
+    "axis_energy_gate": true,
+    "passed": true
+  },
+  {
+    "library_id": 9,
+    "verified_checkpoints_fs": [
+      800,
+      1600
+    ],
+    "cross_power": 0.8686921562634362,
+    "max_power_change": 0.0006910584625262617,
+    "max_diagonal_phase_change_deg": 0.012607225902314667,
+    "axis_energy_gate": true,
+    "passed": true
+  },
+  {
+    "library_id": 10,
+    "verified_checkpoints_fs": [
+      800,
+      1600
+    ],
+    "cross_power": 0.9038142197406133,
+    "max_power_change": 0.0005018104032393778,
+    "max_diagonal_phase_change_deg": 0.005816326777903669,
+    "axis_energy_gate": true,
+    "passed": true
+  },
+  {
+    "library_id": 11,
+    "verified_checkpoints_fs": [
+      800,
+      1600
+    ],
+    "cross_power": 0.8176858123238869,
+    "max_power_change": 0.00026260221576002163,
+    "max_diagonal_phase_change_deg": 0.005142537566030114,
+    "axis_energy_gate": true,
+    "passed": true
+  }
+]

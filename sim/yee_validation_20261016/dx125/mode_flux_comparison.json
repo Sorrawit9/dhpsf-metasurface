@@ -1,0 +1,87 @@
+{
+  "linear": [
+    {
+      "axis": "x",
+      "duration_fs": 400,
+      "T_flux": 0.9992477657850799,
+      "R_flux": 0.0007474397086471702,
+      "T_mode": 0.9992494583129883,
+      "R_mode": 0.000756019086111337,
+      "T_difference": 1.6689300537109375e-06,
+      "R_difference": 8.579401765018702e-06,
+      "mode_energy_error": 5.4836273193359375e-06
+    },
+    {
+      "axis": "y",
+      "duration_fs": 400,
+      "T_flux": 1.004386521912954,
+      "R_flux": 0.003048828815571677,
+      "T_mode": 1.0043890476226807,
+      "R_mode": 0.0031399200670421124,
+      "T_difference": 2.5033950805664062e-06,
+      "R_difference": 9.109126403927803e-05,
+      "mode_energy_error": 0.007529020309448242
+    },
+    {
+      "axis": "x",
+      "duration_fs": 800,
+      "T_flux": 0.9992452734428016,
+      "R_flux": 0.0007553560041707932,
+      "T_mode": 0.999247133731842,
+      "R_mode": 0.000755993474740535,
+      "T_difference": 1.8477439880371094e-06,
+      "R_difference": 6.37490302324295e-07,
+      "mode_energy_error": 3.0994415283203125e-06
+    },
+    {
+      "axis": "y",
+      "duration_fs": 800,
+      "T_flux": 0.996012592671223,
+      "R_flux": 0.0027126744101277902,
+      "T_mode": 0.9960142374038696,
+      "R_mode": 0.002697913208976388,
+      "T_difference": 1.6689300537109375e-06,
+      "R_difference": -1.476122997701168e-05,
+      "mode_energy_error": -0.0012878775596618652
+    },
+    {
+      "axis": "x",
+      "duration_fs": 1600,
+      "T_flux": 0.9992452734428016,
+      "R_flux": 0.0007559000423967247,
+      "T_mode": 0.9992469549179077,
+      "R_mode": 0.000755945744458586,
+      "T_difference": 1.6689300537109375e-06,
+      "R_difference": 4.5693013817071915e-08,
+      "mode_energy_error": 2.86102294921875e-06
+    },
+    {
+      "axis": "y",
+      "duration_fs": 1600,
+      "T_flux": 0.9954548745054825,
+      "R_flux": 0.002071057870453501,
+      "T_mode": 0.9954559206962585,
+      "R_mode": 0.0020889537408947945,
+      "T_difference": 1.0728836059570312e-06,
+      "R_difference": 1.7895828932523727e-05,
+      "mode_energy_error": -0.00245511531829834
+    }
+  ],
+  "circular_comparison": [
+    {
+      "axis": "x",
+      "T_mode": 0.99925696849823,
+      "R_mode": 0.0007559839868918061,
+      "T_difference_from_linear": 9.834766387939453e-06,
+      "R_difference_from_linear": -9.487848728895187e-09
+    },
+    {
+      "axis": "y",
+      "T_mode": 0.9961526989936829,
+      "R_mode": 0.0026911713648587465,
+      "T_difference_from_linear": 0.00013846158981323242,
+      "R_difference_from_linear": -6.741844117641449e-06
+    }
+  ],
+  "scope": "Only the zeroth diffraction order propagates for pitch350 nm, wavelength532 nm, silica n1.46; residual finite-time fields may still affect both estimates."
+}

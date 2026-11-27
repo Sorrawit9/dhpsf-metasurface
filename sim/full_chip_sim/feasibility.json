@@ -1,0 +1,42 @@
+{
+  "chip_width_mm": 1.44,
+  "chip_height_mm": 1.44,
+  "layout_scope": "Paper-size array: LCP18x18, RCP17x17. Original GDS not publicly available in current research files. Exact full-chip physical layout is not established.",
+  "cpu_cores_requested": 4,
+  "ram_total_GiB": 31.349952697753906,
+  "ram_available_GiB": 15.780799865722656,
+  "uniform_grid_Maxwell_lower_bounds": [
+    {
+      "grid_nm": 12.5,
+      "grid_cells_xyz": [
+        115200,
+        115200,
+        280
+      ],
+      "cells": 3715891200000,
+      "E_H_inverse_epsilon_minimum_TiB": 94.62833404541016
+    },
+    {
+      "grid_nm": 25,
+      "grid_cells_xyz": [
+        57600,
+        57600,
+        140
+      ],
+      "cells": 464486400000,
+      "E_H_inverse_epsilon_minimum_TiB": 11.82854175567627
+    },
+    {
+      "grid_nm": 50,
+      "grid_cells_xyz": [
+        28800,
+        28800,
+        70
+      ],
+      "cells": 58060800000,
+      "E_H_inverse_epsilon_minimum_TiB": 1.4785677194595337
+    }
+  ],
+  "source": "https://www.nature.com/articles/s41467-026-72887-7",
+  "model_option": "Reconstruct an array-level optical forward model with explicit geometry assumptions; local Jones/ASM only, not all-post Maxwell."
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS_RECALCULATED_METRICS",
+  "all_declared_probes_passed": true,
+  "probes_checked": 17,
+  "aperture_readouts_checked": 10421,
+  "worst_aperture_angular_error_deg": 0.056400157747519275,
+  "minimum_channel_success_fraction": 1.0,
+  "maximum_competing_global_peak_ratio": 0.906164501281372,
+  "source_sha256": {
+    "effective_chip_pupil.npz": "6e36d0506cc065e6063517bf202dc7ce1f12ddfcf71d59cf21a0b86b5bb15c19",
+    "camera_tilt_0.npz": "06ef10c85184ea2ecba13eaae27d73215fbf95ca4b8162e28c4e379cc526a01c"
+  },
+  "scope": "Noiseless common-tilt effective-pupil decoder test at discrete probes; physical angle response and blind independent spot classification not validated."
+}

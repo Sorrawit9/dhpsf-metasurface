@@ -1,0 +1,15 @@
+{
+  "phase_rmse_rad": 0.001528594236453194,
+  "opd_rmse_nm": 0.12942673087547948,
+  "failed_fits": 0,
+  "high_residual_fits": 0,
+  "apertures": 324,
+  "max_image_fit_rmse": 0.00040686957899383,
+  "case": "rotation_sigma2",
+  "input": "LCP",
+  "channel": "LCP",
+  "kind": "rotation_tolerance",
+  "peak_reference_electrons": 0.0,
+  "read_noise_electrons": 0,
+  "seed": 0
+}

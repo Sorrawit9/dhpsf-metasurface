@@ -1,0 +1,290 @@
+[
+  {
+    "x_um": -14.7,
+    "y_um": -0.175,
+    "original_pair_axis": "y",
+    "selection": "high local contrast within 3 \u00b5m",
+    "contrast": 0.19586457940711482,
+    "name": "middle_change_baseline",
+    "site": "middle_change",
+    "proposal": "baseline",
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 137.5,
+        "length_nm": 250.0,
+        "theta_rad": -2.9269010637950625,
+        "c_real": -0.8741255829627395,
+        "c_imag": 0.06530804758491698,
+        "a_real": -0.0270287245540341,
+        "a_imag": -0.46507153921190986
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": -1.5707963267948957,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      }
+    ],
+    "cells_yx": [
+      [
+        114,
+        73
+      ],
+      [
+        115,
+        73
+      ]
+    ],
+    "target_l_real": -0.9101961616391854,
+    "target_l_imag": -0.41417715807423805,
+    "target_r_real": -0.9094193574011655,
+    "target_r_imag": 0.0021321717300762655
+  },
+  {
+    "x_um": -14.7,
+    "y_um": -0.175,
+    "original_pair_axis": "y",
+    "selection": "high local contrast within 3 \u00b5m",
+    "contrast": 0.19586457940711482,
+    "name": "middle_change_replace_62",
+    "site": "middle_change",
+    "proposal": "replace_62",
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 62.5,
+        "length_nm": 262.5,
+        "theta_rad": -1.356104737000166,
+        "c_real": 0.7362902558676243,
+        "c_imag": 0.20522128734998382,
+        "a_real": -0.17680336943364056,
+        "a_imag": 0.6041568335697045
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": -1.5707963267948957,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      }
+    ],
+    "cells_yx": [
+      [
+        114,
+        73
+      ],
+      [
+        115,
+        73
+      ]
+    ],
+    "target_l_real": -0.9101961616391854,
+    "target_l_imag": -0.41417715807423805,
+    "target_r_real": -0.9094193574011655,
+    "target_r_imag": 0.0021321717300762655
+  },
+  {
+    "x_um": -14.7,
+    "y_um": -0.175,
+    "original_pair_axis": "y",
+    "selection": "high local contrast within 3 \u00b5m",
+    "contrast": 0.19586457940711482,
+    "name": "middle_change_replace_75",
+    "site": "middle_change",
+    "proposal": "replace_75",
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": -1.356104737000166,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 75,
+        "length_nm": 250,
+        "theta_rad": -1.5707963267948957,
+        "c_real": 0.6621850379601404,
+        "c_imag": 0.45554697932572014,
+        "a_real": -0.32672262685878967,
+        "a_imag": 0.472574429426823
+      }
+    ],
+    "cells_yx": [
+      [
+        114,
+        73
+      ],
+      [
+        115,
+        73
+      ]
+    ],
+    "target_l_real": -0.9101961616391854,
+    "target_l_imag": -0.41417715807423805,
+    "target_r_real": -0.9094193574011655,
+    "target_r_imag": 0.0021321717300762655
+  },
+  {
+    "x_um": 22.05,
+    "y_um": -13.125,
+    "original_pair_axis": "y",
+    "selection": "high local contrast within 3 \u00b5m",
+    "contrast": 0.0572301599645903,
+    "name": "middle_lower_baseline",
+    "site": "middle_lower",
+    "proposal": "baseline",
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 125.0,
+        "length_nm": 250.0,
+        "theta_rad": -0.5495926468132151,
+        "c_real": -0.7236652837938746,
+        "c_imag": 0.5153645753526743,
+        "a_real": -0.2588815804267537,
+        "a_imag": -0.3667637226541128
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 137.5,
+        "length_nm": 250.0,
+        "theta_rad": -0.551897347523008,
+        "c_real": -0.8741255829627395,
+        "c_imag": 0.06530804758491698,
+        "a_real": -0.0270287245540341,
+        "a_imag": -0.46507153921190986
+      }
+    ],
+    "cells_yx": [
+      [
+        77,
+        178
+      ],
+      [
+        78,
+        178
+      ]
+    ],
+    "target_l_real": -0.17840536725147893,
+    "target_l_imag": 0.9823395377180022,
+    "target_r_real": -0.6868843900125892,
+    "target_r_imag": -0.7242023840918028
+  },
+  {
+    "x_um": 22.05,
+    "y_um": -13.125,
+    "original_pair_axis": "y",
+    "selection": "high local contrast within 3 \u00b5m",
+    "contrast": 0.0572301599645903,
+    "name": "middle_lower_uniform_125",
+    "site": "middle_lower",
+    "proposal": "uniform_125",
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 125.0,
+        "length_nm": 250.0,
+        "theta_rad": -0.5495926468132151,
+        "c_real": -0.7236652837938746,
+        "c_imag": 0.5153645753526743,
+        "a_real": -0.2588815804267537,
+        "a_imag": -0.3667637226541128
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 125.0,
+        "length_nm": 250.0,
+        "theta_rad": -0.551897347523008,
+        "c_real": -0.7236652837938746,
+        "c_imag": 0.5153645753526743,
+        "a_real": -0.2588815804267537,
+        "a_imag": -0.3667637226541128
+      }
+    ],
+    "cells_yx": [
+      [
+        77,
+        178
+      ],
+      [
+        78,
+        178
+      ]
+    ],
+    "target_l_real": -0.17840536725147893,
+    "target_l_imag": 0.9823395377180022,
+    "target_r_real": -0.6868843900125892,
+    "target_r_imag": -0.7242023840918028
+  },
+  {
+    "x_um": 22.05,
+    "y_um": -13.125,
+    "original_pair_axis": "y",
+    "selection": "high local contrast within 3 \u00b5m",
+    "contrast": 0.0572301599645903,
+    "name": "middle_lower_uniform_137",
+    "site": "middle_lower",
+    "proposal": "uniform_137",
+    "pillars": [
+      {
+        "cell_x": 0,
+        "cell_y": 0,
+        "width_nm": 137.5,
+        "length_nm": 250.0,
+        "theta_rad": -0.5495926468132151,
+        "c_real": -0.8741255829627395,
+        "c_imag": 0.06530804758491698,
+        "a_real": -0.0270287245540341,
+        "a_imag": -0.46507153921190986
+      },
+      {
+        "cell_x": 1,
+        "cell_y": 0,
+        "width_nm": 137.5,
+        "length_nm": 250.0,
+        "theta_rad": -0.551897347523008,
+        "c_real": -0.8741255829627395,
+        "c_imag": 0.06530804758491698,
+        "a_real": -0.0270287245540341,
+        "a_imag": -0.46507153921190986
+      }
+    ],
+    "cells_yx": [
+      [
+        77,
+        178
+      ],
+      [
+        78,
+        178
+      ]
+    ],
+    "target_l_real": -0.17840536725147893,
+    "target_l_imag": 0.9823395377180022,
+    "target_r_real": -0.6868843900125892,
+    "target_r_imag": -0.7242023840918028
+  }
+]

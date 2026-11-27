@@ -1,0 +1,6 @@
+{
+  "min_conservative_x_projected_gap_nm": 70.57696618139744,
+  "min_conservative_y_projected_gap_nm": 70.54869122803211,
+  "max_height_to_min_feature_ratio": 13.333333333333334,
+  "note": "Conservative adjacent-cell projected bounding-box gaps. Not full lithography/etch DRC or measured process limits."
+}

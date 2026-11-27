@@ -1,0 +1,72 @@
+{
+  "n": 2.2,
+  "n_is_assumed": true,
+  "grid_nm": 12.5,
+  "height_nm": 1000,
+  "pitch_nm": 350,
+  "wavelength_nm": 532,
+  "silica_n": 1.46,
+  "cpu_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "cases_nm": [
+    [
+      100,
+      225
+    ],
+    [
+      75,
+      200
+    ],
+    [
+      75,
+      225
+    ],
+    [
+      75,
+      250
+    ],
+    [
+      100,
+      200
+    ],
+    [
+      100,
+      250
+    ],
+    [
+      125,
+      200
+    ],
+    [
+      125,
+      225
+    ],
+    [
+      125,
+      250
+    ]
+  ],
+  "durations_fs": [
+    400,
+    800,
+    1600
+  ],
+  "method": "Two independent true x/y source runs at identical geometry; full 2x2 complex Jones matrix.",
+  "phase_reference": "Bare silica/air interface per input axis; amplitudes normalized to incident power.",
+  "criteria": {
+    "max_axis_energy_error": 0.005,
+    "max_temporal_power_change": 0.005,
+    "max_diagonal_phase_change_deg": 2
+  },
+  "acceptance": "Trial use requires time/axis-energy gates and no final raw power overshoot.",
+  "original_n2_library_preserved": true,
+  "reason": "Circular-only diagonal recovery failed independent linear-input check; off-diagonal response retained."
+}

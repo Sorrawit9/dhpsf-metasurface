@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "energy_error_max": 0.005,
+    "tail_max": 0.02,
+    "temporal_power_change_max": 0.005,
+    "temporal_phase_change_max_deg": 2.0,
+    "mesh_power_change_max": 0.02,
+    "mesh_phase_change_max_deg": 5.0
+  },
+  "indices": [
+    2.0,
+    2.1,
+    2.2
+  ],
+  "shapes_nm": [
+    [
+      100,
+      250
+    ],
+    [
+      100,
+      225
+    ]
+  ],
+  "stages": "All six cells at 12.5 nm/400 fs; n=2 baseline 100x250 plus best screened shape per higher n at 12.5 nm/800 fs and 6.25 nm/400 fs.",
+  "original_design_preserved": true,
+  "measured_material_index": false
+}

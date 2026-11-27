@@ -1,0 +1,34 @@
+{
+  "layout_sha256": "6880878323f1ec94fcb96ba80caecb6b6355cc703201c161e474bd61eb7aed8f",
+  "libraries": {
+    "nominal": {
+      "index_sensitivity_n22\\jones_dx12.5\\n2.200_id00\\entry.json": "985b3b1a677e8c1d8f7e6b8a61b28474c39fd58f9a21342245f2bd638690feb2",
+      "full_chip_n22_dx125_20261024\\library.json": "ad690d6b8ec93c25559591ede6fd82d9e402ff0553c8be252e879ed6e1992e0b"
+    },
+    "perturbed": {
+      "index_sensitivity_n22\\jones_dx12.5\\n2.250_id00\\entry.json": "9b395ade1e313bc6d7bde546e394356da9b92af42b5eab9cd761383b9202cad7",
+      "index_sensitivity_n22\\jones_dx12.5\\n2.250_id02\\entry.json": "b14dd8e6a3cf500efcf8131c74cdcccf0c54b4e619179cb621544cb3bfb13deb",
+      "index_sensitivity_n22\\jones_dx12.5\\n2.250_id03\\entry.json": "19e0c93a1cfd9cde625d34f6c00af558a42fc733995c58e7c6ac2cef98eaa60a",
+      "index_sensitivity_n22\\jones_dx12.5\\n2.250_id04\\entry.json": "c3586e69a46c58a1e5304a89588c0f6cfc9c8ab24c7883cb7fdfa09388684978",
+      "index_sensitivity_n22\\jones_dx12.5\\n2.250_id05\\entry.json": "84bf003cb030d668d3e0afda3ed1090f5d97bd1d362d3e20eb10651c7128ace1",
+      "index_sensitivity_n22\\jones_dx12.5\\n2.250_id06\\entry.json": "a354c7be13a1c0bf709970defc5d76ec7cb0d398392fa5b56fbc2c0c366270a0",
+      "index_sensitivity_n22\\jones_dx12.5\\n2.250_id07\\entry.json": "5485752da1e2f630150d9f457f4d224a503b9254d7033f46266f93f918bf9276",
+      "index_sensitivity_n22\\jones_dx12.5\\n2.250_id08\\entry.json": "5457d9b2eddd6932704dcc8962a40a136ac171f2de2f17fdd6b2215ef145ee80",
+      "index_sensitivity_n22\\jones_dx12.5\\n2.250_id09\\entry.json": "12414fcd24d7112532022f1414edf167a2b4e38510b748bd78d07b3c02473203",
+      "index_sensitivity_n22\\jones_dx12.5\\n2.250_id10\\entry.json": "47ea6fc92ca3dec0c52c21d4ab41bde178967536d274a2c9005025a354d4449f",
+      "index_sensitivity_n22\\jones_dx12.5\\n2.250_id11\\entry.json": "7ba9344590aafd1ef133f59507576dcfc9ee8e7bda459081c4990e81e376a2d1"
+    },
+    "intervention": "phase_only",
+    "script_sha256": "cba69ea3981a7e6f52c17736d4b65b9fb53c2fff031d9bdeaf8e3612459e5a97"
+  },
+  "wavelength_nm": 532,
+  "distance_um": 470.0,
+  "grid": 8192,
+  "camera_pixel_um": 1.67,
+  "pipeline_sha256": {
+    "validate_n22_system": "dc083fa8554c26be3bd160c9469b058c2297ef0f8653c9581294f9e28cbbe496",
+    "sim_full_chip": "84b1a5ed9342b52a4f1d98f28a6389ab05c4216b17eae383011fb15130895ee0"
+  },
+  "wavefront_sha256": "553739da89382f0420b73ac5022ff52e0fa111854d365951101eb247e4320179",
+  "asm_sha256": "90d45a252f3f10bccc45f809f706ba838e866445c874d638919f2795f42a4978"
+}

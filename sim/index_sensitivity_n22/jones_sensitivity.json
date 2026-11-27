@@ -1,0 +1,222 @@
+[
+  {
+    "library_id": 0,
+    "width_nm": 100,
+    "length_nm": 225,
+    "sites": 2456723,
+    "duration_fs": 1600,
+    "accepted": true,
+    "max_axis_energy_error": 0.0007660552989512404,
+    "temporal": {
+      "max_power_change": 0.00401816509477293,
+      "max_diagonal_phase_change_deg": 0.2313010457938276,
+      "axis_energy_gate": true,
+      "passed": true
+    },
+    "n": 2.25,
+    "mean_cross_power_change_pp": -27.0505041161709,
+    "mean_co_power_change_pp": 15.288337887625513,
+    "max_cross_phase_change_deg": 34.66179679093416,
+    "complex_matrix_delta": 1.0219687028254558
+  },
+  {
+    "library_id": 2,
+    "width_nm": 75,
+    "length_nm": 225,
+    "sites": 894498,
+    "duration_fs": 1600,
+    "accepted": true,
+    "max_axis_energy_error": 0.0017726658537478013,
+    "temporal": {
+      "max_power_change": 0.0006925312100694025,
+      "max_diagonal_phase_change_deg": 0.04102179676283413,
+      "axis_energy_gate": true,
+      "passed": true
+    },
+    "n": 2.25,
+    "mean_cross_power_change_pp": 7.644425566411295,
+    "mean_co_power_change_pp": -7.365062342430252,
+    "max_cross_phase_change_deg": 11.39874156974115,
+    "complex_matrix_delta": 0.3452846143099432
+  },
+  {
+    "library_id": 3,
+    "width_nm": 75,
+    "length_nm": 250,
+    "sites": 1939239,
+    "duration_fs": 6400,
+    "accepted": true,
+    "max_axis_energy_error": 0.00038654312618313647,
+    "temporal": {
+      "max_power_change": 0.00462929868101869,
+      "max_diagonal_phase_change_deg": 0.5009393435897778,
+      "axis_energy_gate": true,
+      "passed": true
+    },
+    "n": 2.25,
+    "mean_cross_power_change_pp": 1.504257343451676,
+    "mean_co_power_change_pp": -0.7260122170131953,
+    "max_cross_phase_change_deg": 13.050501645961655,
+    "complex_matrix_delta": 0.39876024762420365
+  },
+  {
+    "library_id": 4,
+    "width_nm": 100,
+    "length_nm": 200,
+    "sites": 2418707,
+    "duration_fs": 14400,
+    "accepted": true,
+    "max_axis_energy_error": 1.3376866806691368e-05,
+    "temporal": {
+      "max_power_change": 4.440892098500626e-16,
+      "max_diagonal_phase_change_deg": 0.0,
+      "axis_energy_gate": true,
+      "passed": true
+    },
+    "n": 2.25,
+    "mean_cross_power_change_pp": 11.777067308964162,
+    "mean_co_power_change_pp": -12.029581197957127,
+    "max_cross_phase_change_deg": 19.361423498394927,
+    "complex_matrix_delta": 0.5561751245059576
+  },
+  {
+    "library_id": 5,
+    "width_nm": 100,
+    "length_nm": 250,
+    "sites": 1979930,
+    "duration_fs": 1600,
+    "accepted": true,
+    "max_axis_energy_error": 0.00048173005693086246,
+    "temporal": {
+      "max_power_change": 0.0005433305551273415,
+      "max_diagonal_phase_change_deg": 0.04419511130990372,
+      "axis_energy_gate": true,
+      "passed": true
+    },
+    "n": 2.25,
+    "mean_cross_power_change_pp": -5.995191608741546,
+    "mean_co_power_change_pp": 8.264845666650364,
+    "max_cross_phase_change_deg": 22.980254167996307,
+    "complex_matrix_delta": 0.6187549032871079
+  },
+  {
+    "library_id": 6,
+    "width_nm": 125,
+    "length_nm": 200,
+    "sites": 1932675,
+    "duration_fs": 3200,
+    "accepted": true,
+    "max_axis_energy_error": 0.00014067571243314703,
+    "temporal": {
+      "max_power_change": 0.0007111529698690666,
+      "max_diagonal_phase_change_deg": 0.0016934893493498748,
+      "axis_energy_gate": true,
+      "passed": true
+    },
+    "n": 2.25,
+    "mean_cross_power_change_pp": -53.01739343756805,
+    "mean_co_power_change_pp": 11.052654438712054,
+    "max_cross_phase_change_deg": 18.734085134112526,
+    "complex_matrix_delta": 0.7179828213199132
+  },
+  {
+    "library_id": 7,
+    "width_nm": 125,
+    "length_nm": 225,
+    "sites": 1154298,
+    "duration_fs": 1600,
+    "accepted": true,
+    "max_axis_energy_error": 0.0005304440141253863,
+    "temporal": {
+      "max_power_change": 0.0006279568947186176,
+      "max_diagonal_phase_change_deg": 0.016151881227870035,
+      "axis_energy_gate": true,
+      "passed": true
+    },
+    "n": 2.25,
+    "mean_cross_power_change_pp": 5.2176179013896204,
+    "mean_co_power_change_pp": -4.431751332451792,
+    "max_cross_phase_change_deg": 27.09425759100144,
+    "complex_matrix_delta": 0.6719822216694762
+  },
+  {
+    "library_id": 8,
+    "width_nm": 125,
+    "length_nm": 250,
+    "sites": 900318,
+    "duration_fs": 1600,
+    "accepted": true,
+    "max_axis_energy_error": 0.0001550633230464893,
+    "temporal": {
+      "max_power_change": 0.00019729152663772176,
+      "max_diagonal_phase_change_deg": 0.013011917026915398,
+      "axis_energy_gate": true,
+      "passed": true
+    },
+    "n": 2.25,
+    "mean_cross_power_change_pp": -21.27193724218665,
+    "mean_co_power_change_pp": 13.209360990556029,
+    "max_cross_phase_change_deg": 36.29128397607812,
+    "complex_matrix_delta": 0.9214153111233453
+  },
+  {
+    "library_id": 9,
+    "width_nm": 75,
+    "length_nm": 212.5,
+    "sites": 254848,
+    "duration_fs": 1600,
+    "accepted": true,
+    "max_axis_energy_error": 0.00023579537826901031,
+    "temporal": {
+      "max_power_change": 0.0006910584625262617,
+      "max_diagonal_phase_change_deg": 0.012607225902314667,
+      "axis_energy_gate": true,
+      "passed": true
+    },
+    "n": 2.25,
+    "mean_cross_power_change_pp": 9.227355782018588,
+    "mean_co_power_change_pp": -9.285823851875586,
+    "max_cross_phase_change_deg": 10.389089501727385,
+    "complex_matrix_delta": 0.3119814078708744
+  },
+  {
+    "library_id": 10,
+    "width_nm": 125,
+    "length_nm": 237.5,
+    "sites": 1428806,
+    "duration_fs": 1600,
+    "accepted": true,
+    "max_axis_energy_error": 0.00024002952745538764,
+    "temporal": {
+      "max_power_change": 0.0005018104032393778,
+      "max_diagonal_phase_change_deg": 0.005816326777903669,
+      "axis_energy_gate": true,
+      "passed": true
+    },
+    "n": 2.25,
+    "mean_cross_power_change_pp": -0.8603892590066886,
+    "mean_co_power_change_pp": 1.2475094382741378,
+    "max_cross_phase_change_deg": 29.487075449660004,
+    "complex_matrix_delta": 0.7348418600208532
+  },
+  {
+    "library_id": 11,
+    "width_nm": 112.5,
+    "length_nm": 250,
+    "sites": 1564954,
+    "duration_fs": 1600,
+    "accepted": true,
+    "max_axis_energy_error": 5.2891462244630816e-05,
+    "temporal": {
+      "max_power_change": 0.00026260221576002163,
+      "max_diagonal_phase_change_deg": 0.005142537566030114,
+      "axis_energy_gate": true,
+      "passed": true
+    },
+    "n": 2.25,
+    "mean_cross_power_change_pp": -8.712256035066579,
+    "mean_co_power_change_pp": 8.712652506371885,
+    "max_cross_phase_change_deg": 24.909789112482393,
+    "complex_matrix_delta": 0.6399925638561312
+  }
+]

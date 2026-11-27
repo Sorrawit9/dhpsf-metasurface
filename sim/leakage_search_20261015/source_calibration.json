@@ -1,0 +1,13 @@
+{
+  "control_geometry_nm": [
+    100,
+    250
+  ],
+  "cross_difference_percentage_points": -0.13473170240850818,
+  "converted_phase_difference_deg": -0.4736192751893393,
+  "passes": true,
+  "note": "Independent circular-source extraction versus original paired-linear-source Jones entry; same 12.5 nm grid and assumed material.",
+  "co_power_difference_percentage_points": 0.1912381018967152,
+  "co_phase_difference_deg": -0.08046207567445303,
+  "co_pass": true
+}

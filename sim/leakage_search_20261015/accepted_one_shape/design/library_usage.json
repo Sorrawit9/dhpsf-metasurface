@@ -1,0 +1,62 @@
+[
+  {
+    "width_nm": 100,
+    "length_nm": 200,
+    "count": 0
+  },
+  {
+    "width_nm": 75,
+    "length_nm": 250,
+    "count": 914492
+  },
+  {
+    "width_nm": 62.5,
+    "length_nm": 262.5,
+    "count": 1258854
+  },
+  {
+    "width_nm": 87.5,
+    "length_nm": 262.5,
+    "count": 2261459
+  },
+  {
+    "width_nm": 62.5,
+    "length_nm": 225.0,
+    "count": 0
+  },
+  {
+    "width_nm": 87.5,
+    "length_nm": 225.0,
+    "count": 0
+  },
+  {
+    "width_nm": 112.5,
+    "length_nm": 225.0,
+    "count": 220178
+  },
+  {
+    "width_nm": 125.0,
+    "length_nm": 250.0,
+    "count": 2862534
+  },
+  {
+    "width_nm": 100.0,
+    "length_nm": 250.0,
+    "count": 2064419
+  },
+  {
+    "width_nm": 137.5,
+    "length_nm": 250.0,
+    "count": 2660622
+  },
+  {
+    "width_nm": 110.0,
+    "length_nm": 260.0,
+    "count": 2803069
+  },
+  {
+    "width_nm": 75.0,
+    "length_nm": 262.5,
+    "count": 1879369
+  }
+]

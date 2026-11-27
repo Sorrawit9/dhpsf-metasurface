@@ -1,0 +1,90 @@
+[
+  {
+    "case": "defocus",
+    "input": "LCP",
+    "channel": "LCP",
+    "oracle_rmse_nm": 5.989915845740575e-08,
+    "opd_rmse_nm": 4.388498860991317,
+    "opd_peak_to_valley_error_nm": 18.798123842987806,
+    "gradient_rmse_rad_per_um": 0.00040342979389182746,
+    "gain": 1.0038268145074,
+    "shape_rmse_nm": 1.4271913704583934
+  },
+  {
+    "case": "defocus",
+    "input": "LP",
+    "channel": "LCP",
+    "oracle_rmse_nm": 5.989915845740575e-08,
+    "opd_rmse_nm": 4.8865868126424115,
+    "opd_peak_to_valley_error_nm": 21.935999307997783,
+    "gradient_rmse_rad_per_um": 0.0004192972456065078,
+    "gain": 1.0037776638098548,
+    "shape_rmse_nm": 2.6638758261133124
+  },
+  {
+    "case": "defocus",
+    "input": "LP",
+    "channel": "RCP",
+    "oracle_rmse_nm": 2.4078295185790454e-08,
+    "opd_rmse_nm": 4.344247578166124,
+    "opd_peak_to_valley_error_nm": 19.690758870732147,
+    "gradient_rmse_rad_per_um": 0.0003966051558767391,
+    "gain": 1.004108015632943,
+    "shape_rmse_nm": 1.7641958422253574
+  },
+  {
+    "case": "defocus",
+    "input": "RCP",
+    "channel": "RCP",
+    "oracle_rmse_nm": 2.4078295185790454e-08,
+    "opd_rmse_nm": 4.051453186265689,
+    "opd_peak_to_valley_error_nm": 16.030859125980385,
+    "gradient_rmse_rad_per_um": 0.00037538316971517206,
+    "gain": 1.0040074209359857,
+    "shape_rmse_nm": 1.1901978434244564
+  },
+  {
+    "case": "astigmatism",
+    "input": "LCP",
+    "channel": "LCP",
+    "oracle_rmse_nm": 1.3039585962481328e-11,
+    "opd_rmse_nm": 6.041024573688041,
+    "opd_peak_to_valley_error_nm": 25.671579632695924,
+    "gradient_rmse_rad_per_um": 0.0003749892348627665,
+    "gain": 1.0202939229629961,
+    "shape_rmse_nm": 1.8487261816725742
+  },
+  {
+    "case": "astigmatism",
+    "input": "LP",
+    "channel": "LCP",
+    "oracle_rmse_nm": 1.3039585962481328e-11,
+    "opd_rmse_nm": 6.360758600589186,
+    "opd_peak_to_valley_error_nm": 26.889556889388732,
+    "gradient_rmse_rad_per_um": 0.0004024859955852297,
+    "gain": 1.0214941162022915,
+    "shape_rmse_nm": 1.8316896261610598
+  },
+  {
+    "case": "astigmatism",
+    "input": "LP",
+    "channel": "RCP",
+    "oracle_rmse_nm": 5.5569019243317105e-12,
+    "opd_rmse_nm": 5.243210068064834,
+    "opd_peak_to_valley_error_nm": 21.209022843205897,
+    "gradient_rmse_rad_per_um": 0.0003436686431900303,
+    "gain": 1.0196484245633068,
+    "shape_rmse_nm": 1.693879186683931
+  },
+  {
+    "case": "astigmatism",
+    "input": "RCP",
+    "channel": "RCP",
+    "oracle_rmse_nm": 5.5569019243317105e-12,
+    "opd_rmse_nm": 5.164792580486243,
+    "opd_peak_to_valley_error_nm": 20.540212112944005,
+    "gradient_rmse_rad_per_um": 0.0003336664363174561,
+    "gain": 1.0195784802973835,
+    "shape_rmse_nm": 1.4926633066428303
+  }
+]

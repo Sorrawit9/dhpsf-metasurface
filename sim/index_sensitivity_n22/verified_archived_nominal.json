@@ -1,0 +1,10 @@
+{
+  "library_id": 4,
+  "source": "library_n22_time_extension_20261018\\100x200",
+  "comparison": {
+    "max_power_change": 0.000756500236044011,
+    "max_diagonal_phase_change_deg": 0.07191201739425424,
+    "axis_energy_gate": true,
+    "passed": true
+  }
+}

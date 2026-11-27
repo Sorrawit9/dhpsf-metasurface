@@ -1,0 +1,30 @@
+FORWARD magnitude_only flat_control
+FORWARD magnitude_only defocus
+FORWARD magnitude_only astigmatism
+magnitude_only flat_control LCP LCP 3.5532 nm
+magnitude_only flat_control LP LCP 8.9736 nm
+magnitude_only flat_control LP RCP 8.4583 nm
+magnitude_only flat_control RCP RCP 0.6451 nm
+magnitude_only defocus LCP LCP 5.2574 nm
+magnitude_only defocus LP LCP 9.4032 nm
+magnitude_only defocus LP RCP 8.2635 nm
+magnitude_only defocus RCP RCP 4.0723 nm
+magnitude_only astigmatism LCP LCP 6.7148 nm
+magnitude_only astigmatism LP LCP 10.1653 nm
+magnitude_only astigmatism LP RCP 9.2717 nm
+magnitude_only astigmatism RCP RCP 5.2882 nm
+FORWARD phase_only flat_control
+FORWARD phase_only defocus
+FORWARD phase_only astigmatism
+phase_only flat_control LCP LCP 2.5873 nm
+phase_only flat_control LP LCP 7.8211 nm
+phase_only flat_control LP RCP 5.6481 nm
+phase_only flat_control RCP RCP 3.6644 nm
+phase_only defocus LCP LCP 5.1234 nm
+phase_only defocus LP LCP 11.1849 nm
+phase_only defocus LP RCP 6.4783 nm
+phase_only defocus RCP RCP 5.2983 nm
+phase_only astigmatism LCP LCP 6.2883 nm
+phase_only astigmatism LP LCP 10.1918 nm
+phase_only astigmatism LP RCP 8.1369 nm
+phase_only astigmatism RCP RCP 6.2416 nm

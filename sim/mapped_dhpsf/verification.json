@@ -1,0 +1,13 @@
+{
+  "geometry_rows": 41073,
+  "accepted_library_count": 11,
+  "main_lobe_before": [
+    0.5331560248492028,
+    0.5298599806368941
+  ],
+  "main_lobe_after": [
+    0.6015475957404415,
+    0.59880703139909
+  ],
+  "checks": "PASS: row count, library energy, geometry bounds, enclosing-cell dimensions, power closure, improvement"
+}

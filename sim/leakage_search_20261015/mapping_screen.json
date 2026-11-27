@@ -1,0 +1,39 @@
+{
+  "rows": [
+    {
+      "weight": 0.0,
+      "co_pupil_fraction": 0.22088696739985222,
+      "cross_pupil_fraction": 0.7640582727728972,
+      "mode_overlap_LCP": 0.7488046498558516,
+      "mode_overlap_RCP": 0.7488046498537184,
+      "phase_RMS_deg": 7.565411936869494
+    },
+    {
+      "weight": 0.5,
+      "co_pupil_fraction": 0.21067215780655682,
+      "cross_pupil_fraction": 0.7744249473443662,
+      "mode_overlap_LCP": 0.7569186901087254,
+      "mode_overlap_RCP": 0.7569186901089584,
+      "phase_RMS_deg": 8.28261916132436
+    },
+    {
+      "weight": 1.0,
+      "co_pupil_fraction": 0.20280771400497713,
+      "cross_pupil_fraction": 0.7824183078156237,
+      "mode_overlap_LCP": 0.7613234142141136,
+      "mode_overlap_RCP": 0.7613234142209548,
+      "phase_RMS_deg": 9.265538362931187
+    },
+    {
+      "weight": 2.0,
+      "co_pupil_fraction": 0.19674090571740657,
+      "cross_pupil_fraction": 0.7887701127686959,
+      "mode_overlap_LCP": 0.7633205565521521,
+      "mode_overlap_RCP": 0.7633205565527844,
+      "phase_RMS_deg": 10.234339145335024
+    }
+  ],
+  "screened_weight": 2.0,
+  "phase_RMS_screen_limit_deg": 12.0,
+  "note": "Screening only. A chosen weight must pass whole-chip fixed-ROI energy and PSF-shape checks. No FDTD or material data are changed."
+}

@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "relative_mean_output_vector_error": 2.8311508096914776e-05,
+  "method": "Two true linear sources predict independently recorded circular-input transmitted mean field at same 800 fs."
+}

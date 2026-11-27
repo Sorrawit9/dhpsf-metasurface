@@ -1,0 +1,19 @@
+BUILD dx=12.5 nm grid=(1, 28, 28, 280) steps=629666
+BUILD dx=12.5 nm grid=(1, 28, 28, 280) steps=629666
+n2.250_id04 x 13000 fs
+n2.250_id04 x 13200 fs
+n2.250_id04 x 13400 fs
+n2.250_id04 x 13600 fs
+n2.250_id04 x 13800 fs
+n2.250_id04 x 14000 fs
+n2.250_id04 x 14200 fs
+n2.250_id04 x 14400 fs
+n2.250_id04 y 13000 fs
+n2.250_id04 y 13200 fs
+n2.250_id04 y 13400 fs
+n2.250_id04 y 13600 fs
+n2.250_id04 y 13800 fs
+n2.250_id04 y 14000 fs
+n2.250_id04 y 14200 fs
+n2.250_id04 y 14400 fs
+ENTRY n2.250_id04 accepted=True

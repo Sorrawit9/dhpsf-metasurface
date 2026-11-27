@@ -1,0 +1,35 @@
+{
+  "status": "PASS_EDGE_AND_ENERGY_ACCOUNTING",
+  "complete_apertures": 613,
+  "registration_flags": 0,
+  "stable_relaxed_optimizer_retries": 12,
+  "independent_template_controls": [
+    {
+      "cases": 6,
+      "max_angle_error_deg": 0.01436101402735468
+    },
+    {
+      "cases": 6,
+      "max_angle_error_deg": 0.014361848095496343
+    }
+  ],
+  "ROI_and_FFT_controls": "PASS",
+  "energy_partition_and_monotonic_ROI_checks": "PASS",
+  "original_camera_hash_unchanged": true,
+  "comparison": [
+    {
+      "channel": "LCP",
+      "centre_count": 16,
+      "perimeter_count": 68,
+      "perimeter_minus_centre_useful_local_percentage_points": -0.1585089906364523
+    },
+    {
+      "channel": "RCP",
+      "centre_count": 25,
+      "perimeter_count": 64,
+      "perimeter_minus_centre_useful_local_percentage_points": 0.36418255754012696
+    }
+  ],
+  "steps_3_4_run": false,
+  "scope": "Defined camera-resolution scalar energy estimate; no grid convergence or physical Maxwell efficiency claim."
+}

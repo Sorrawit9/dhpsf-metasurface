@@ -1,0 +1,67 @@
+{
+  "pillar_count": 41073,
+  "changed_pillars": 1,
+  "changes": [
+    {
+      "site": "center_change",
+      "x_um": 0.0,
+      "y_um": 0.0,
+      "old_width_nm": 137.5,
+      "old_length_nm": 250.0,
+      "new_width_nm": 62.5,
+      "new_length_nm": 262.5
+    }
+  ],
+  "local_tests": [
+    {
+      "site": "center_change",
+      "comparisons": [
+        {
+          "proposal": "replace_62",
+          "joint_target_error": 0.05805447618722273,
+          "valid": true,
+          "target_error_by_hand": {
+            "1": 0.06019771750226679,
+            "-1": 0.05591123487217867
+          },
+          "phase_to_target_by_hand": {
+            "1": 20.014741029512273,
+            "-1": 19.315246741735894
+          },
+          "nonworsening_both_inputs": true
+        },
+        {
+          "proposal": "baseline",
+          "joint_target_error": 0.11877645146523065,
+          "valid": true,
+          "target_error_by_hand": {
+            "1": 0.11866141058681816,
+            "-1": 0.11889149234364314
+          },
+          "phase_to_target_by_hand": {
+            "1": -28.581952431838868,
+            "-1": -28.50564662817158
+          },
+          "nonworsening_both_inputs": true
+        },
+        {
+          "proposal": "replace_75",
+          "joint_target_error": 0.08269060999854018,
+          "valid": true,
+          "target_error_by_hand": {
+            "1": 0.08555398534975939,
+            "-1": 0.07982723464732097
+          },
+          "phase_to_target_by_hand": {
+            "1": 22.34719098745726,
+            "-1": 21.57580929731385
+          },
+          "nonworsening_both_inputs": true
+        }
+      ],
+      "selected_proposal": "replace_62",
+      "improves_both_input_average": true
+    }
+  ],
+  "status": "Draft with sparse local Maxwell-supported changes; other sites and full 2D neighborhoods remain uncorrected."
+}

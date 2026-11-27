@@ -1,0 +1,69 @@
+FORWARD camera_n2.25 flat_control
+FORWARD camera_n2.25 defocus
+FORWARD camera_n2.25 astigmatism
+A_nominal_9a27a51b4e726771 flat_control LCP LCP 0.0000 nm
+A_nominal_9a27a51b4e726771 flat_control LP LCP 0.0000 nm
+A_nominal_9a27a51b4e726771 flat_control LP RCP 0.0000 nm
+A_nominal_9a27a51b4e726771 flat_control RCP RCP 0.0000 nm
+A_nominal_9a27a51b4e726771 defocus LCP LCP 4.3885 nm
+A_nominal_9a27a51b4e726771 defocus LP LCP 4.8866 nm
+A_nominal_9a27a51b4e726771 defocus LP RCP 4.3442 nm
+A_nominal_9a27a51b4e726771 defocus RCP RCP 4.0515 nm
+A_nominal_9a27a51b4e726771 astigmatism LCP LCP 6.0410 nm
+A_nominal_9a27a51b4e726771 astigmatism LP LCP 6.3608 nm
+A_nominal_9a27a51b4e726771 astigmatism LP RCP 5.2432 nm
+A_nominal_9a27a51b4e726771 astigmatism RCP RCP 5.1648 nm
+B_mismatch_9a27a51b4e726771 flat_control LCP LCP 6.3098 nm
+B_mismatch_9a27a51b4e726771 flat_control LP LCP 25.3561 nm
+B_mismatch_9a27a51b4e726771 flat_control LP RCP 18.1480 nm
+B_mismatch_9a27a51b4e726771 flat_control RCP RCP 3.1401 nm
+B_mismatch_9a27a51b4e726771 defocus LCP LCP 7.2458 nm
+B_mismatch_9a27a51b4e726771 defocus LP LCP 27.5331 nm
+B_mismatch_9a27a51b4e726771 defocus LP RCP 19.6882 nm
+B_mismatch_9a27a51b4e726771 defocus RCP RCP 4.9267 nm
+B_mismatch_9a27a51b4e726771 astigmatism LCP LCP 8.0230 nm
+B_mismatch_9a27a51b4e726771 astigmatism LP LCP 26.0700 nm
+B_mismatch_9a27a51b4e726771 astigmatism LP RCP 19.7843 nm
+B_mismatch_9a27a51b4e726771 astigmatism RCP RCP 5.8146 nm
+C_recalibrated_9a27a51b4e726771 flat_control LCP LCP 0.0000 nm
+C_recalibrated_9a27a51b4e726771 flat_control LP LCP 0.0000 nm
+C_recalibrated_9a27a51b4e726771 flat_control LP RCP 0.0000 nm
+C_recalibrated_9a27a51b4e726771 flat_control RCP RCP 0.0000 nm
+C_recalibrated_9a27a51b4e726771 defocus LCP LCP 4.4256 nm
+C_recalibrated_9a27a51b4e726771 defocus LP LCP 6.0058 nm
+C_recalibrated_9a27a51b4e726771 defocus LP RCP 4.3101 nm
+C_recalibrated_9a27a51b4e726771 defocus RCP RCP 4.1494 nm
+C_recalibrated_9a27a51b4e726771 astigmatism LCP LCP 6.1050 nm
+C_recalibrated_9a27a51b4e726771 astigmatism LP LCP 6.6194 nm
+C_recalibrated_9a27a51b4e726771 astigmatism LP RCP 5.4664 nm
+C_recalibrated_9a27a51b4e726771 astigmatism RCP RCP 5.3156 nm
+VERIFIED 36 decoded cases
+FORWARD tilts_n2.25 tilt_x_plus
+FORWARD tilts_n2.25 tilt_x_minus
+FORWARD tilts_n2.25 tilt_y_plus
+FORWARD tilts_n2.25 tilt_y_minus
+TILT TRANSFER defocus LCP LCP 4.4256401503706115 4.365818848937603
+TILT TRANSFER astigmatism LCP LCP 6.104959455792498 6.0559885566988845
+TILT TRANSFER defocus LP LCP 6.005798338692996 5.904440141666656
+TILT TRANSFER astigmatism LP LCP 6.619441900589844 6.5675553386542544
+TILT TRANSFER defocus LP RCP 4.310061504355604 3.7281569459690465
+TILT TRANSFER astigmatism LP RCP 5.4663620222166545 5.315556672345375
+TILT TRANSFER defocus RCP RCP 4.14943149436682 3.598487269973342
+TILT TRANSFER astigmatism RCP RCP 5.3155931369284195 5.169389178941464
+NOISE 100 defocus LCP LCP
+NOISE 100 astigmatism LCP LCP
+NOISE 100 defocus LP LCP
+NOISE 100 astigmatism LP LCP
+NOISE 100 defocus LP RCP
+NOISE 100 astigmatism LP RCP
+NOISE 100 defocus RCP RCP
+NOISE 100 astigmatism RCP RCP
+NOISE 1000 defocus LCP LCP
+NOISE 1000 astigmatism LCP LCP
+NOISE 1000 defocus LP LCP
+NOISE 1000 astigmatism LP LCP
+NOISE 1000 defocus LP RCP
+NOISE 1000 astigmatism LP RCP
+NOISE 1000 defocus RCP RCP
+NOISE 1000 astigmatism RCP RCP
+VERIFIED 36 decoded cases

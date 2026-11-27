@@ -1,0 +1,1670 @@
+{
+  "layout": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\repaired_layout\\geometry.npz",
+  "cases": [
+    {
+      "channel": "LCP",
+      "name": "flat",
+      "kind": "flat",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -3.4042278720882065e-05,
+        5.957798466731513e-05
+      ],
+      "separation_um": 7.815759548164355,
+      "angle_deg": 0.024855040349161195,
+      "two_spot_window_fraction": 0.4185883962870081,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        0.0,
+        0.0
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.0,
+      "rotation_from_flat_deg": 0.0
+    },
+    {
+      "channel": "LCP",
+      "name": "tilt_x_-1",
+      "kind": "tilt",
+      "tilt_x_deg": -1.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -8.199720647373423,
+        5.929157398728463e-05
+      ],
+      "separation_um": 8.014978413930642,
+      "angle_deg": 0.02499193491284546,
+      "two_spot_window_fraction": 0.4203579995881272,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -8.199686605094703,
+        -2.864106800305001e-07
+      ],
+      "expected_tilt_shift_um": [
+        -8.202631025523251,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.002944420442478175,
+      "rotation_from_flat_deg": 0.00013689456368126685
+    },
+    {
+      "channel": "LCP",
+      "name": "tilt_x_-0.5",
+      "kind": "tilt",
+      "tilt_x_deg": -0.5,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -4.050295714418,
+        8.139533369519026e-05
+      ],
+      "separation_um": 8.014814022304117,
+      "angle_deg": 0.024952948805478357,
+      "two_spot_window_fraction": 0.41986528192317574,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -4.050261672139278,
+        2.181734902787513e-05
+      ],
+      "expected_tilt_shift_um": [
+        -4.101471684235749,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.05121001674396712,
+      "rotation_from_flat_deg": 9.790845631130196e-05
+    },
+    {
+      "channel": "LCP",
+      "name": "tilt_x_0.5",
+      "kind": "tilt",
+      "tilt_x_deg": 0.5,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        4.050229655618381,
+        3.4515411481582556e-05
+      ],
+      "separation_um": 8.014812001938592,
+      "angle_deg": 0.02497637851638501,
+      "two_spot_window_fraction": 0.4198669254780035,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        4.050263697897102,
+        -2.5062573185732573e-05
+      ],
+      "expected_tilt_shift_um": [
+        4.101471684235749,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.05120799247179712,
+      "rotation_from_flat_deg": 0.00012133816721870971
+    },
+    {
+      "channel": "LCP",
+      "name": "tilt_x_1",
+      "kind": "tilt",
+      "tilt_x_deg": 1.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        8.199654612130512,
+        5.659443648952999e-05
+      ],
+      "separation_um": 8.014978297815295,
+      "angle_deg": 0.02499328159453998,
+      "two_spot_window_fraction": 0.4203580941481415,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        8.199688654409233,
+        -2.9835481777851352e-06
+      ],
+      "expected_tilt_shift_um": [
+        8.202631025523251,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.0029423726266689858,
+      "rotation_from_flat_deg": 0.00013824124538075466
+    },
+    {
+      "channel": "LCP",
+      "name": "tilt_y_-1",
+      "kind": "tilt",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": -1.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -1.018846264145995e-05,
+        -8.19841589178946
+      ],
+      "separation_um": 7.8218188798038195,
+      "angle_deg": 2.07816761653611,
+      "two_spot_window_fraction": 0.4177678035604004,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        2.3853816079422114e-05,
+        -8.198475469774127
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        -8.202631025523251
+      ],
+      "tilt_shift_error_um": 0.0041556242116701034,
+      "rotation_from_flat_deg": 2.053312576186954
+    },
+    {
+      "channel": "LCP",
+      "name": "tilt_y_1",
+      "kind": "tilt",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 1.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -6.118656497164029e-05,
+        8.198537984310114
+      ],
+      "separation_um": 7.821819062074332,
+      "angle_deg": 2.0781663136463635,
+      "two_spot_window_fraction": 0.4177676150810305,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -2.7144286250758228e-05,
+        8.198478406325448
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        8.202631025523251
+      ],
+      "tilt_shift_error_um": 0.0041527079134274945,
+      "rotation_from_flat_deg": 2.053311273297197
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_-32mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.03125,
+      "radius_mm": -32.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -3.479481558113872e-05,
+        6.044357227473658e-05
+      ],
+      "separation_um": 8.240098083635388,
+      "angle_deg": 4.603405526739743,
+      "two_spot_window_fraction": 0.41716694529366316,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -7.525368602566581e-07,
+        8.655876074214534e-07
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 1.146975863811678e-06,
+      "rotation_from_flat_deg": 4.578550486390583
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_-16mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.0625,
+      "radius_mm": -16.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -3.6646550110366996e-05,
+        6.372022074285742e-05
+      ],
+      "separation_um": 7.846985954191953,
+      "angle_deg": 5.4672361963143405,
+      "two_spot_window_fraction": 0.4144307598478284,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -2.6042713894849315e-06,
+        4.142236075542289e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 4.8928876111774486e-06,
+      "rotation_from_flat_deg": 5.44238115596518
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_-8mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.125,
+      "radius_mm": -8.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -4.13597771461634e-05,
+        6.920532123110557e-05
+      ],
+      "separation_um": 8.071148177877632,
+      "angle_deg": 14.658799808228451,
+      "two_spot_window_fraction": 0.40207741057802876,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -7.317498425281338e-06,
+        9.627336563790443e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 1.2092617273216383e-05,
+      "rotation_from_flat_deg": 14.633944767879285
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_-4mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.25,
+      "radius_mm": -4.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -4.543194278679245e-05,
+        7.237868160695967e-05
+      ],
+      "separation_um": 8.481105482160114,
+      "angle_deg": 24.114150152056617,
+      "two_spot_window_fraction": 0.3510900022271724,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -1.1389664065910383e-05,
+        1.2800696939644538e-05
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 1.713424318944129e-05,
+      "rotation_from_flat_deg": 24.089295111707457
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_4mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.25,
+      "radius_mm": 4.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -1.9544115549438535e-05,
+        3.660289156623496e-05
+      ],
+      "separation_um": 8.477579080339712,
+      "angle_deg": 155.8580142475374,
+      "two_spot_window_fraction": 0.35052950184180465,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        1.449816317144353e-05,
+        -2.2975093101080166e-05
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 2.7167105814736743e-05,
+      "rotation_from_flat_deg": -24.16684079281177
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_8mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.125,
+      "radius_mm": 8.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.4342749013021316e-05,
+        4.688950356886401e-05
+      ],
+      "separation_um": 8.066766428654827,
+      "angle_deg": 165.3589025898937,
+      "two_spot_window_fraction": 0.4012977589380572,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        9.699529707860748e-06,
+        -1.268848109845112e-05
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 1.597117494548928e-05,
+      "rotation_from_flat_deg": -14.665952450455478
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_16mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0625,
+      "radius_mm": 16.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -3.140356329267417e-05,
+        5.4854393501446834e-05
+      ],
+      "separation_um": 7.844653670192584,
+      "angle_deg": 174.57723019750804,
+      "two_spot_window_fraction": 0.4140772132177786,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        2.6387154282078978e-06,
+        -4.723591165868294e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 5.410649925224454e-06,
+      "rotation_from_flat_deg": -5.447624842841151
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_32mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.03125,
+      "radius_mm": 32.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -3.08467413976479e-05,
+        5.575040978435268e-05
+      ],
+      "separation_um": 7.843273971004374,
+      "angle_deg": 175.24870105603773,
+      "two_spot_window_fraction": 0.41701801429650537,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        3.195537323234164e-06,
+        -3.827574882962451e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 4.986159671417231e-06,
+      "rotation_from_flat_deg": -4.776153984311463
+    },
+    {
+      "channel": "RCP",
+      "name": "flat",
+      "kind": "flat",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.7353377345992324e-05,
+        7.214698586319049e-05
+      ],
+      "separation_um": 15.971986224877517,
+      "angle_deg": 179.99572553686846,
+      "two_spot_window_fraction": 0.4145636299118081,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        0.0,
+        0.0
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.0,
+      "rotation_from_flat_deg": 0.0
+    },
+    {
+      "channel": "RCP",
+      "name": "tilt_x_-1",
+      "kind": "tilt",
+      "tilt_x_deg": -1.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -8.199962423194236,
+        7.281231455718902e-05
+      ],
+      "separation_um": 15.790932230928153,
+      "angle_deg": 179.9953790568372,
+      "two_spot_window_fraction": 0.41487078661731475,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -8.19993506981689,
+        6.653286939985273e-07
+      ],
+      "expected_tilt_shift_um": [
+        -8.202631025523251,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.002695955788458741,
+      "rotation_from_flat_deg": -0.0003464800312542593
+    },
+    {
+      "channel": "RCP",
+      "name": "tilt_x_-0.5",
+      "kind": "tilt",
+      "tilt_x_deg": -0.5,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -4.145162003155034,
+        5.6195883495722883e-05
+      ],
+      "separation_um": 15.971826701030864,
+      "angle_deg": 179.99570909744997,
+      "two_spot_window_fraction": 0.4141139510074579,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -4.145134649777687,
+        -1.5951102367467608e-05
+      ],
+      "expected_tilt_shift_um": [
+        -4.101471684235749,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.043662968455593525,
+      "rotation_from_flat_deg": -1.64394184878347e-05
+    },
+    {
+      "channel": "RCP",
+      "name": "tilt_x_0.5",
+      "kind": "tilt",
+      "tilt_x_deg": 0.5,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        4.1451072948717504,
+        8.812466159246644e-05
+      ],
+      "separation_um": 15.971825845582082,
+      "angle_deg": 179.99571499263956,
+      "two_spot_window_fraction": 0.41411279834210846,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        4.145134648249097,
+        1.5977675729275946e-05
+      ],
+      "expected_tilt_shift_um": [
+        4.101471684235749,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.043662966936719,
+      "rotation_from_flat_deg": -1.0544228899789232e-05
+    },
+    {
+      "channel": "RCP",
+      "name": "tilt_x_1",
+      "kind": "tilt",
+      "tilt_x_deg": 1.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        8.199908590287528,
+        6.989999572713474e-05
+      ],
+      "separation_um": 15.790932281953642,
+      "angle_deg": 179.99537874192902,
+      "two_spot_window_fraction": 0.41487086022574077,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        8.199935943664874,
+        -2.2469901360557513e-06
+      ],
+      "expected_tilt_shift_um": [
+        8.202631025523251,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.002695082795076605,
+      "rotation_from_flat_deg": -0.00034679493944622664
+    },
+    {
+      "channel": "RCP",
+      "name": "tilt_y_-1",
+      "kind": "tilt",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": -1.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -6.13903895743033e-05,
+        -8.341647617598682
+      ],
+      "separation_um": 15.971734340446487,
+      "angle_deg": 179.99576198026713,
+      "two_spot_window_fraction": 0.4138043817606712,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -3.4037012228310974e-05,
+        -8.341719764584544
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        -8.202631025523251
+      ],
+      "tilt_shift_error_um": 0.13908874322596598,
+      "rotation_from_flat_deg": 3.644339867037161e-05
+    },
+    {
+      "channel": "RCP",
+      "name": "tilt_y_1",
+      "kind": "tilt",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 1.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        6.79231894440104e-06,
+        8.341791775449984
+      ],
+      "separation_um": 15.971737323233128,
+      "angle_deg": 179.99574835595863,
+      "two_spot_window_fraction": 0.4138116243417533,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        3.4145696290393364e-05,
+        8.341719628464121
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        8.202631025523251
+      ],
+      "tilt_shift_error_um": 0.1390886071321857,
+      "rotation_from_flat_deg": 2.2819090162329303e-05
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_-32mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.03125,
+      "radius_mm": -32.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.5925734219086347e-05,
+        6.945953698137713e-05
+      ],
+      "separation_um": 15.980469000116175,
+      "angle_deg": 2.302999758678121,
+      "two_spot_window_fraction": 0.4122591738138148,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        1.4276431269059768e-06,
+        -2.687448881813362e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 3.0431145870903e-06,
+      "rotation_from_flat_deg": 2.3072742218096494
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_-16mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.0625,
+      "radius_mm": -16.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.64183615228839e-05,
+        6.887726696244711e-05
+      ],
+      "separation_um": 15.979528001657641,
+      "angle_deg": 2.5554169352383194,
+      "two_spot_window_fraction": 0.4075501909227143,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        9.350158231084251e-07,
+        -3.269718900743377e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 3.400781715920856e-06,
+      "rotation_from_flat_deg": 2.559691398369864
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_-8mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.125,
+      "radius_mm": -8.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.5274608446625862e-05,
+        6.522819435364285e-05
+      ],
+      "separation_um": 16.00258446820461,
+      "angle_deg": 5.116154915941355,
+      "two_spot_window_fraction": 0.386951051737917,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        2.0787688993664614e-06,
+        -6.918791509547646e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 7.224330840262082e-06,
+      "rotation_from_flat_deg": 5.1204293790729025
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_-4mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.25,
+      "radius_mm": -4.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.0482515270018274e-05,
+        5.2423015961599944e-05
+      ],
+      "separation_um": 15.784487404557543,
+      "angle_deg": 12.664254521103166,
+      "two_spot_window_fraction": 0.31866186450534534,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        6.870862075974049e-06,
+        -1.9723969901590547e-05
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 2.0886448581458464e-05,
+      "rotation_from_flat_deg": 12.668528984234712
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_4mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.25,
+      "radius_mm": 4.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.739590534900279e-05,
+        8.253562927800386e-05
+      ],
+      "separation_um": 15.781586891966425,
+      "angle_deg": 167.308533787724,
+      "two_spot_window_fraction": 0.31860649002803154,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -4.252800301046515e-08,
+        1.0388643414813368e-05
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 1.0388730462919192e-05,
+      "rotation_from_flat_deg": -12.68719174914446
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_8mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.125,
+      "radius_mm": 8.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.929337772191251e-05,
+        7.761179027443498e-05
+      ],
+      "separation_um": 16.001233123720095,
+      "angle_deg": 174.87204493818632,
+      "two_spot_window_fraction": 0.38651303216366334,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -1.9400003759201864e-06,
+        5.464804411244484e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 5.798938584924627e-06,
+      "rotation_from_flat_deg": -5.123680598682142
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_16mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0625,
+      "radius_mm": 16.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.8250088319899363e-05,
+        7.505222348533753e-05
+      ],
+      "separation_um": 15.97881879481884,
+      "angle_deg": 177.4352533410658,
+      "two_spot_window_fraction": 0.4072980928089456,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -8.967109739070394e-07,
+        2.9052376221470433e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 3.040476313320648e-06,
+      "rotation_from_flat_deg": -2.5604721958026744
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_32mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.03125,
+      "radius_mm": 32.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.8354061067838577e-05,
+        7.446886702317115e-05
+      ],
+      "separation_um": 15.980014710405836,
+      "angle_deg": 177.68825736118694,
+      "two_spot_window_fraction": 0.412202901101777,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -1.0006837218462538e-06,
+        2.3218811599806546e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 2.5283393823300662e-06,
+      "rotation_from_flat_deg": -2.307468175681521
+    }
+  ],
+  "camera_cases": [
+    {
+      "channel": "LCP",
+      "name": "flat",
+      "kind": "flat",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -3.425343536736793e-05,
+        5.889617383828407e-05
+      ],
+      "separation_um": 7.814533024025083,
+      "angle_deg": 0.022532646069759014,
+      "two_spot_window_fraction": 0.32108518719920265,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        0.0,
+        0.0
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.0,
+      "rotation_from_flat_deg": 0.0
+    },
+    {
+      "channel": "LCP",
+      "name": "tilt_x_-1",
+      "kind": "tilt",
+      "tilt_x_deg": -1.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -8.199717411375186,
+        5.9456717742852194e-05
+      ],
+      "separation_um": 8.014010741802691,
+      "angle_deg": 0.023137841752236234,
+      "two_spot_window_fraction": 0.3224155791837547,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -8.199683157939818,
+        5.605439045681211e-07
+      ],
+      "expected_tilt_shift_um": [
+        -8.202631025523251,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.002947867636727716,
+      "rotation_from_flat_deg": 0.0006051956824819626
+    },
+    {
+      "channel": "LCP",
+      "name": "tilt_x_-0.5",
+      "kind": "tilt",
+      "tilt_x_deg": -0.5,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -4.050233574081439,
+        9.54901916260013e-05
+      ],
+      "separation_um": 8.013842173890671,
+      "angle_deg": 0.023098438462579265,
+      "two_spot_window_fraction": 0.32203836521207047,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -4.050199320646072,
+        3.659401778771723e-05
+      ],
+      "expected_tilt_shift_um": [
+        -4.101471684235749,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.0512723766485836,
+      "rotation_from_flat_deg": 0.0005657923928197306
+    },
+    {
+      "channel": "LCP",
+      "name": "tilt_x_0.5",
+      "kind": "tilt",
+      "tilt_x_deg": 0.5,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        4.050166817462893,
+        1.905139957305619e-05
+      ],
+      "separation_um": 8.01384043440193,
+      "angle_deg": 0.023121924650951087,
+      "two_spot_window_fraction": 0.3220396438564827,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        4.05020107089826,
+        -3.984477426522788e-05
+      ],
+      "expected_tilt_shift_um": [
+        4.101471684235749,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.0512706288200987,
+      "rotation_from_flat_deg": 0.0005892785811880685
+    },
+    {
+      "channel": "LCP",
+      "name": "tilt_x_1",
+      "kind": "tilt",
+      "tilt_x_deg": 1.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        8.199650677184788,
+        5.506080419264689e-05
+      ],
+      "separation_um": 8.014010641832451,
+      "angle_deg": 0.023139191688656066,
+      "two_spot_window_fraction": 0.3224156527494479,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        8.199684930620156,
+        -3.835369645637185e-06
+      ],
+      "expected_tilt_shift_um": [
+        8.202631025523251,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.002946097399629154,
+      "rotation_from_flat_deg": 0.0006065456188935059
+    },
+    {
+      "channel": "LCP",
+      "name": "tilt_y_-1",
+      "kind": "tilt",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": -1.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -9.813684988683514e-06,
+        -8.198413038757407
+      ],
+      "separation_um": 7.820636941816276,
+      "angle_deg": 2.0778748912174594,
+      "two_spot_window_fraction": 0.32045164220364514,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        2.4439750378684415e-05,
+        -8.198471934931245
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        -8.202631025523251
+      ],
+      "tilt_shift_error_um": 0.00415916239811749,
+      "rotation_from_flat_deg": 2.055342245147699
+    },
+    {
+      "channel": "LCP",
+      "name": "tilt_y_1",
+      "kind": "tilt",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 1.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -6.199755148399432e-05,
+        8.198533879509192
+      ],
+      "separation_um": 7.82063712544826,
+      "angle_deg": 2.077873542812881,
+      "two_spot_window_fraction": 0.3204514994384185,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -2.774411611662639e-05,
+        8.198474983335354
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        8.202631025523251
+      ],
+      "tilt_shift_error_um": 0.004156134791313238,
+      "rotation_from_flat_deg": 2.055340896743118
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_-32mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.03125,
+      "radius_mm": -32.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -3.7139575997799856e-05,
+        6.241368714754427e-05
+      ],
+      "separation_um": 7.843520571320821,
+      "angle_deg": 4.797663711055218,
+      "two_spot_window_fraction": 0.32022033698105357,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -2.886140630431927e-06,
+        3.5175133092601963e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 4.550022815267262e-06,
+      "rotation_from_flat_deg": 4.775131064985459
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_-16mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.0625,
+      "radius_mm": -16.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -3.6940289240744076e-05,
+        6.284900371034856e-05
+      ],
+      "separation_um": 7.845328615247659,
+      "angle_deg": 5.464995182773856,
+      "two_spot_window_fraction": 0.3180893962735511,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -2.6868538733761473e-06,
+        3.952829872064492e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 4.7795447204060966e-06,
+      "rotation_from_flat_deg": 5.442462536704099
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_-8mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.125,
+      "radius_mm": -8.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -4.179788026702555e-05,
+        6.827212763410587e-05
+      ],
+      "separation_um": 8.068891444103759,
+      "angle_deg": 14.663405310370011,
+      "two_spot_window_fraction": 0.30876196122966887,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -7.5444448996576225e-06,
+        9.375953795821794e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 1.2034415583041621e-05,
+      "rotation_from_flat_deg": 14.640872664300247
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_-4mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.25,
+      "radius_mm": -4.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -4.548910276515905e-05,
+        7.143629746520714e-05
+      ],
+      "separation_um": 8.477839061398956,
+      "angle_deg": 24.12315851342107,
+      "two_spot_window_fraction": 0.269688130165165,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -1.1235667397791122e-05,
+        1.2540123626923069e-05
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 1.683730745850715e-05,
+      "rotation_from_flat_deg": 24.10062586735131
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_4mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.25,
+      "radius_mm": 4.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -1.8395527717961305e-05,
+        3.623712245645372e-05
+      ],
+      "separation_um": 8.477350959825332,
+      "angle_deg": 155.85277935926914,
+      "two_spot_window_fraction": 0.2687027539524613,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        1.5857907649406624e-05,
+        -2.265905138183035e-05
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 2.7656931220609725e-05,
+      "rotation_from_flat_deg": -24.169753286800614
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_8mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.125,
+      "radius_mm": 8.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.42752453499413e-05,
+        4.650804539645521e-05
+      ],
+      "separation_um": 8.066274523186665,
+      "angle_deg": 165.35503293211627,
+      "two_spot_window_fraction": 0.3075391433372802,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        9.97819001742663e-06,
+        -1.238812844182886e-05
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 1.5906916807323838e-05,
+      "rotation_from_flat_deg": -14.667499713953475
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_16mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0625,
+      "radius_mm": 16.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -3.148049794933792e-05,
+        5.4369355315548116e-05
+      ],
+      "separation_um": 7.843748570126938,
+      "angle_deg": 174.57538986937067,
+      "two_spot_window_fraction": 0.31744641966779263,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        2.772937418030007e-06,
+        -4.526818522735956e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 5.308603193128704e-06,
+      "rotation_from_flat_deg": -5.447142776699081
+    },
+    {
+      "channel": "LCP",
+      "name": "curvature_R_32mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.03125,
+      "radius_mm": 32.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -3.10204891122686e-05,
+        5.511266786741871e-05
+      ],
+      "separation_um": 7.842192158866153,
+      "angle_deg": 175.24477524410517,
+      "two_spot_window_fraction": 0.3197931612756752,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        3.232946255099327e-06,
+        -3.783505970865365e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 4.976631282296754e-06,
+      "rotation_from_flat_deg": -4.77775740196455
+    },
+    {
+      "channel": "RCP",
+      "name": "flat",
+      "kind": "flat",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.6855702696528894e-05,
+        7.192807930571299e-05
+      ],
+      "separation_um": 15.97157828171781,
+      "angle_deg": 179.99571486280308,
+      "two_spot_window_fraction": 0.31703526946855237,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        0.0,
+        0.0
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.0,
+      "rotation_from_flat_deg": 0.0
+    },
+    {
+      "channel": "RCP",
+      "name": "tilt_x_-1",
+      "kind": "tilt",
+      "tilt_x_deg": -1.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -8.199957194222888,
+        7.197557004744481e-05
+      ],
+      "separation_um": 15.790206689525755,
+      "angle_deg": 179.99551944498458,
+      "two_spot_window_fraction": 0.31728323676187437,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -8.199930338520192,
+        4.7490741731818836e-08
+      ],
+      "expected_tilt_shift_um": [
+        -8.202631025523251,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.0027006870034772534,
+      "rotation_from_flat_deg": -0.00019541781850307416
+    },
+    {
+      "channel": "RCP",
+      "name": "tilt_x_-0.5",
+      "kind": "tilt",
+      "tilt_x_deg": -0.5,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -4.145237670274987,
+        6.652669902366219e-05
+      ],
+      "separation_um": 15.971418552231167,
+      "angle_deg": 179.99569659889252,
+      "two_spot_window_fraction": 0.31669221691222627,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -4.145210814572291,
+        -5.4013802820508016e-06
+      ],
+      "expected_tilt_shift_um": [
+        -4.101471684235749,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.04373913067005237,
+      "rotation_from_flat_deg": -1.826391056169996e-05
+    },
+    {
+      "channel": "RCP",
+      "name": "tilt_x_0.5",
+      "kind": "tilt",
+      "tilt_x_deg": 0.5,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        4.145183963808743,
+        7.735435392579178e-05
+      ],
+      "separation_um": 15.97141787478853,
+      "angle_deg": 179.99570262970778,
+      "two_spot_window_fraction": 0.31669135932185183,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        4.14521081951144,
+        5.426274620078792e-06
+      ],
+      "expected_tilt_shift_um": [
+        4.101471684235749,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.04373913561228228,
+      "rotation_from_flat_deg": -1.2233095304736707e-05
+    },
+    {
+      "channel": "RCP",
+      "name": "tilt_x_1",
+      "kind": "tilt",
+      "tilt_x_deg": 1.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        8.199904196042288,
+        7.025302765026913e-05
+      ],
+      "separation_um": 15.79020673198772,
+      "angle_deg": 179.99551911877475,
+      "two_spot_window_fraction": 0.3172832920184249,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        8.199931051744985,
+        -1.6750516554438655e-06
+      ],
+      "expected_tilt_shift_um": [
+        8.202631025523251,
+        0.0
+      ],
+      "tilt_shift_error_um": 0.0026999742978639227,
+      "rotation_from_flat_deg": -0.0001957440283320011
+    },
+    {
+      "channel": "RCP",
+      "name": "tilt_y_-1",
+      "kind": "tilt",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": -1.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -3.8751011913162306e-05,
+        -8.341665822336441
+      ],
+      "separation_um": 15.971325630063319,
+      "angle_deg": 179.9957554774906,
+      "two_spot_window_fraction": 0.3164550366768214,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -1.1895309216633412e-05,
+        -8.341737750415747
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        -8.202631025523251
+      ],
+      "tilt_shift_error_um": 0.13910672540109267,
+      "rotation_from_flat_deg": 4.061468752070141e-05
+    },
+    {
+      "channel": "RCP",
+      "name": "tilt_y_1",
+      "kind": "tilt",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 1.0,
+      "curvature_inv_mm": 0.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -1.4849181425112123e-05,
+        8.341809539882576
+      ],
+      "separation_um": 15.971328673349968,
+      "angle_deg": 179.99574183869922,
+      "two_spot_window_fraction": 0.3164605528457928,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        1.2006521271416771e-05,
+        8.34173761180327
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        8.202631025523251
+      ],
+      "tilt_shift_error_um": 0.1391065867981697,
+      "rotation_from_flat_deg": 2.6975896133762944e-05
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_-32mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.03125,
+      "radius_mm": -32.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.545262894525712e-05,
+        6.924735453299352e-05
+      ],
+      "separation_um": 15.97998557151875,
+      "angle_deg": 2.303213397615775,
+      "two_spot_window_fraction": 0.3152452833830497,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        1.4030737512717726e-06,
+        -2.680724772719469e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 3.025706737041727e-06,
+      "rotation_from_flat_deg": 2.30749853481268
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_-16mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.0625,
+      "radius_mm": -16.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.6023356301081105e-05,
+        6.867101273399869e-05
+      ],
+      "separation_um": 15.979114098075545,
+      "angle_deg": 2.555581600516207,
+      "two_spot_window_fraction": 0.31162615752359846,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        8.323463954477885e-07,
+        -3.2570665717143e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 3.3617381180861885e-06,
+      "rotation_from_flat_deg": 2.559866737713122
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_-8mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.125,
+      "radius_mm": -8.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.5022431389991253e-05,
+        6.499803611276029e-05
+      ],
+      "separation_um": 16.00244691398417,
+      "angle_deg": 5.116511955343167,
+      "two_spot_window_fraction": 0.295877556057729,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        1.8332713065376412e-06,
+        -6.930043192952703e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 7.168429558806052e-06,
+      "rotation_from_flat_deg": 5.120797092540073
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_-4mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": -0.25,
+      "radius_mm": -4.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.0696748064459342e-05,
+        5.186175215178877e-05
+      ],
+      "separation_um": 15.785023358505914,
+      "angle_deg": 12.664858219756445,
+      "two_spot_window_fraction": 0.24385517108822954,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        6.158954632069552e-06,
+        -2.0066327153924218e-05
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 2.0990240770610694e-05,
+      "rotation_from_flat_deg": 12.669143356953356
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_4mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.25,
+      "radius_mm": 4.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.7924360410051655e-05,
+        8.214202932780039e-05
+      ],
+      "separation_um": 15.783340650792606,
+      "angle_deg": 167.30665781384738,
+      "two_spot_window_fraction": 0.24398674501332887,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -1.0686577135227615e-06,
+        1.0213950022087398e-05
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 1.0269703226596708e-05,
+      "rotation_from_flat_deg": -12.689057048955704
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_8mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.125,
+      "radius_mm": 8.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.8762673300497706e-05,
+        7.731892406243789e-05
+      ],
+      "separation_um": 16.001810194258844,
+      "angle_deg": 174.87155363393808,
+      "two_spot_window_fraction": 0.29575095767814735,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -1.9069706039688116e-06,
+        5.3908447567248995e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 5.718194127126983e-06,
+      "rotation_from_flat_deg": -5.124161228865006
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_16mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.0625,
+      "radius_mm": 16.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.7707889071855387e-05,
+        7.479922378694289e-05
+      ],
+      "separation_um": 15.978729417364855,
+      "angle_deg": 177.43503872120215,
+      "two_spot_window_fraction": 0.3115551223083858,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -8.521863753264925e-07,
+        2.8711444812298977e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 2.9949444486315607e-06,
+      "rotation_from_flat_deg": -2.5606761416009363
+    },
+    {
+      "channel": "RCP",
+      "name": "curvature_R_32mm",
+      "kind": "curvature",
+      "tilt_x_deg": 0.0,
+      "tilt_y_deg": 0.0,
+      "curvature_inv_mm": 0.03125,
+      "radius_mm": 32.0,
+      "two_comparable_lobes": true,
+      "midpoint_um": [
+        -2.783750852562299e-05,
+        7.42318963826439e-05
+      ],
+      "separation_um": 15.979782123513033,
+      "angle_deg": 177.68796832006066,
+      "two_spot_window_fraction": 0.3152671098279184,
+      "third_peak_ratio": 0.0,
+      "shift_um": [
+        -9.818058290940956e-07,
+        2.303817076930903e-06
+      ],
+      "expected_tilt_shift_um": [
+        0.0,
+        0.0
+      ],
+      "tilt_shift_error_um": 2.5042994649205982e-06,
+      "rotation_from_flat_deg": -2.3077465427424215
+    }
+  ],
+  "max_tilt_shift_error_um": 0.13908874322596598,
+  "curvature_cases_with_two_lobes": 16,
+  "unfiltered_curvature_cases_with_two_lobes": 16,
+  "unfiltered_max_tilt_shift_error_um": 0.13910672540109267,
+  "verification": "FFT Parseval per probe; flat two-lobe detection; tilt displacement compared to f*sin(angle).",
+  "limitations": [
+    "Local Jones/Fresnel forward model; includes no neighbor correction or full-lens Maxwell solve.",
+    "Pillar angular response uses local normal-incidence coefficients, not tilted-input unit-cell simulations.",
+    "Tilt is defined by imposed optical-path slope; physical incidence inside silica has a different angle.",
+    "No camera-pixel integration, noise, decoder or wavefront reconstruction is tested."
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "channel": "LCP",
+    "radius_um": 2.7,
+    "count": 324,
+    "resolved": 324,
+    "median_abs_angle_error_deg": 4.424477563946546,
+    "p95_abs_angle_error_deg": 9.308879279290998,
+    "median_separation_um": 8.188879846268964
+  },
+  {
+    "channel": "LCP",
+    "radius_um": 4.5,
+    "count": 324,
+    "resolved": 324,
+    "median_abs_angle_error_deg": 1.730564860152441,
+    "p95_abs_angle_error_deg": 4.331035816791699,
+    "median_separation_um": 8.028084349287209
+  },
+  {
+    "channel": "RCP",
+    "radius_um": 2.7,
+    "count": 289,
+    "resolved": 289,
+    "median_abs_angle_error_deg": 0.11422157627089291,
+    "p95_abs_angle_error_deg": 2.5607401351829933,
+    "median_separation_um": 15.710574097575565
+  },
+  {
+    "channel": "RCP",
+    "radius_um": 4.5,
+    "count": 289,
+    "resolved": 289,
+    "median_abs_angle_error_deg": 0.23831297528863615,
+    "p95_abs_angle_error_deg": 1.3983828029028016,
+    "median_separation_um": 15.675890032235788
+  }
+]

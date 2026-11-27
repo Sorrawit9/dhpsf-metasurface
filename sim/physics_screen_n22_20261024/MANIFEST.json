@@ -1,0 +1,284 @@
+{
+  "jobs": [
+    {
+      "name": "rotation_22.5",
+      "kind": "rotation",
+      "angle": 0,
+      "periods": [
+        1,
+        1
+      ],
+      "scene": [
+        {
+          "width_nm": 100,
+          "length_nm": 225,
+          "rotation_deg": 22.5
+        }
+      ]
+    },
+    {
+      "name": "rotation_67.5",
+      "kind": "rotation",
+      "angle": 0,
+      "periods": [
+        1,
+        1
+      ],
+      "scene": [
+        {
+          "width_nm": 100,
+          "length_nm": 225,
+          "rotation_deg": 67.5
+        }
+      ]
+    },
+    {
+      "name": "width_nm_87.5",
+      "kind": "dimension",
+      "angle": 0,
+      "periods": [
+        1,
+        1
+      ],
+      "scene": [
+        {
+          "width_nm": 87.5,
+          "length_nm": 225,
+          "height_nm": 1000
+        }
+      ]
+    },
+    {
+      "name": "width_nm_112.5",
+      "kind": "dimension",
+      "angle": 0,
+      "periods": [
+        1,
+        1
+      ],
+      "scene": [
+        {
+          "width_nm": 112.5,
+          "length_nm": 225,
+          "height_nm": 1000
+        }
+      ]
+    },
+    {
+      "name": "length_nm_212.5",
+      "kind": "dimension",
+      "angle": 0,
+      "periods": [
+        1,
+        1
+      ],
+      "scene": [
+        {
+          "width_nm": 100,
+          "length_nm": 212.5,
+          "height_nm": 1000
+        }
+      ]
+    },
+    {
+      "name": "length_nm_237.5",
+      "kind": "dimension",
+      "angle": 0,
+      "periods": [
+        1,
+        1
+      ],
+      "scene": [
+        {
+          "width_nm": 100,
+          "length_nm": 237.5,
+          "height_nm": 1000
+        }
+      ]
+    },
+    {
+      "name": "height_nm_987.5",
+      "kind": "dimension",
+      "angle": 0,
+      "periods": [
+        1,
+        1
+      ],
+      "scene": [
+        {
+          "width_nm": 100,
+          "length_nm": 225,
+          "height_nm": 987.5
+        }
+      ]
+    },
+    {
+      "name": "height_nm_1012.5",
+      "kind": "dimension",
+      "angle": 0,
+      "periods": [
+        1,
+        1
+      ],
+      "scene": [
+        {
+          "width_nm": 100,
+          "length_nm": 225,
+          "height_nm": 1012.5
+        }
+      ]
+    },
+    {
+      "name": "index_2.15",
+      "kind": "material",
+      "angle": 0,
+      "periods": [
+        1,
+        1
+      ],
+      "scene": [
+        {
+          "width_nm": 100,
+          "length_nm": 225,
+          "n": 2.15
+        }
+      ]
+    },
+    {
+      "name": "index_2.25",
+      "kind": "material",
+      "angle": 0,
+      "periods": [
+        1,
+        1
+      ],
+      "scene": [
+        {
+          "width_nm": 100,
+          "length_nm": 225,
+          "n": 2.25
+        }
+      ]
+    },
+    {
+      "name": "neighbor_smooth",
+      "kind": "neighbor",
+      "angle": 0,
+      "periods": [
+        2,
+        1
+      ],
+      "scene": [
+        {
+          "width_nm": 112.5,
+          "length_nm": 250,
+          "rotation_deg": -77.67030893931123,
+          "cell_x": 0
+        },
+        {
+          "width_nm": 112.5,
+          "length_nm": 250,
+          "rotation_deg": -80.4079717020574,
+          "cell_x": 1
+        }
+      ],
+      "predicted_jones_real": [
+        [
+          0.8157831260360562,
+          0.3492782031568702
+        ],
+        [
+          0.3492782031568703,
+          -0.9200288832165888
+        ]
+      ],
+      "predicted_jones_imag": [
+        [
+          0.2578683869710855,
+          0.0618979838799156
+        ],
+        [
+          0.0618979838799156,
+          -0.0497467541862584
+        ]
+      ],
+      "layout_index": [
+        2057,
+        2054
+      ]
+    },
+    {
+      "name": "neighbor_contrast",
+      "kind": "neighbor",
+      "angle": 0,
+      "periods": [
+        2,
+        1
+      ],
+      "scene": [
+        {
+          "width_nm": 75,
+          "length_nm": 250,
+          "rotation_deg": 14.131339520091744,
+          "cell_x": 0
+        },
+        {
+          "width_nm": 125,
+          "length_nm": 200,
+          "rotation_deg": 14.131341227639037,
+          "cell_x": 1
+        }
+      ],
+      "predicted_jones_real": [
+        [
+          -0.3786214781088618,
+          -0.15227299196125216
+        ],
+        [
+          -0.15227299196125219,
+          0.18786535408527053
+        ]
+      ],
+      "predicted_jones_imag": [
+        [
+          0.3049745751774212,
+          0.2710302545395161
+        ],
+        [
+          0.2710302545395159,
+          -0.7033138582581394
+        ]
+      ],
+      "layout_index": [
+        2056,
+        2056
+      ]
+    },
+    {
+      "name": "oblique_glass9.4",
+      "kind": "oblique",
+      "angle": 9.4,
+      "periods": [
+        1,
+        1
+      ],
+      "scene": [
+        {
+          "width_nm": 100,
+          "length_nm": 225
+        }
+      ]
+    }
+  ],
+  "grid_nm": 12.5,
+  "durations_fs": [
+    800,
+    1600,
+    3200
+  ],
+  "temporal_power": 0.005,
+  "temporal_phase_deg": 2,
+  "energy_error": 0.005,
+  "no_power_overshoot": true,
+  "scope": "Representative screening, not all shapes/angles/materials or fabrication qualification. Oblique uses source tilt plus Bloch boundaries; bare Fresnel gate precedes post conclusions."
+}

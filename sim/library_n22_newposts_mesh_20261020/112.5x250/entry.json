@@ -1,0 +1,61 @@
+{
+  "jones_real": [
+    [
+      -0.9909433964260549,
+      -1.7052222312725566e-17
+    ],
+    [
+      -7.73259789120214e-17,
+      0.8862268824230386
+    ]
+  ],
+  "jones_imag": [
+    [
+      -0.022001236403546613,
+      -8.648743829090787e-17
+    ],
+    [
+      -4.585175779986806e-17,
+      0.25499552634257994
+    ]
+  ],
+  "transmission_x": 0.98245286932369,
+  "transmission_y": 0.8504208055839875,
+  "reflection_x": 0.01755357894698278,
+  "reflection_y": 0.14913601275154773,
+  "energy_x": 1.0000064482706728,
+  "energy_y": 0.9995568183355352,
+  "max_axis_energy_error": 0.0004431816644647757,
+  "amplitude_x": 0.9911876055135527,
+  "amplitude_y": 0.9221826313610486,
+  "phase_x_deg": -178.728110076868,
+  "phase_y_deg": 16.052202004817122,
+  "cross_plus_to_minus": 0.9001238655915539,
+  "cross_minus_to_plus": 0.9001238655915539,
+  "co_plus": 0.016312971862284545,
+  "co_minus": 0.016312971862284545,
+  "cross_power_mean": 0.9001238655915539,
+  "phase_mod_pi_deg": 8.394036828808167,
+  "off_diagonal_power_max": 8.081690708040142e-33,
+  "raw_power_overshoot": false,
+  "duration_fs": 1600,
+  "tail_x": 1.5640470110156457e-06,
+  "tail_y": 0.03507303074002266,
+  "width_nm": 112.5,
+  "length_nm": 250,
+  "n": 2.2,
+  "grid_nm": 6.25,
+  "temporal_check": {
+    "max_power_change": 0.0009795876037641538,
+    "max_diagonal_phase_change_deg": 0.010219500680420879,
+    "axis_energy_gate": true,
+    "passed": true
+  },
+  "accepted_for_trial": true,
+  "source_folder": "C:\\Users\\User\\Downloads\\dhpsf_research\\unitcell_sim\\library_n22_newposts_mesh_20261020\\112.5x250",
+  "source_durations_fs": [
+    800,
+    1600
+  ],
+  "mesh_validated": false
+}

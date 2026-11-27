@@ -1,0 +1,11 @@
+Failed to find real location of C:\Users\User\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\python.exe
+BUILD dx=12.5 nm grid=(1, 28, 28, 280) steps=34981
+RUN dx=12.5 homogeneous 0x0 nm: 69.48 s
+RUN dx=12.5 bare 0x0 nm: 50.32 s
+INPUT circular check Ey/Ex=(-7.776966981509759e-07-0.999999463558197j)
+{"kind": "bare", "width_x_nm": 0, "width_y_nm": 0, "grid_nm": 12.5, "transmission": 0.9644718632491646, "reflection": 0.035528986413553273, "energy_balance": 1.0000008496627177, "phase_relative_bare_deg": -0.0, "amplitude_relative_bare": 1.0, "runtime_s": 0, "final_max_e": 9.316842408679804e-08, "circular_cross_power": 7.866917194776171e-13, "circular_co_power": 0.9644718632491646}
+RUN dx=12.5 pillar 87.5x262.5 nm: 73.52 s
+{"kind": "pillar", "width_x_nm": 87.5, "width_y_nm": 262.5, "grid_nm": 12.5, "transmission": 0.9765891864898644, "reflection": 0.023580388487319408, "energy_balance": 1.0001695749771837, "phase_relative_bare_deg": 93.39311834510677, "amplitude_relative_bare": 1.0091412715827763, "runtime_s": 73.51791359999879, "final_max_e": 0.028699545189738274, "circular_cross_power": 0.8018143952637953, "circular_co_power": 0.17477477667375624}
+RUN dx=12.5 pillar 112.5x262.5 nm: 75.02 s
+{"kind": "pillar", "width_x_nm": 112.5, "width_y_nm": 262.5, "grid_nm": 12.5, "transmission": 0.9958504738625622, "reflection": 0.0038019919591885474, "energy_balance": 0.9996524658217507, "phase_relative_bare_deg": 146.16430659321944, "amplitude_relative_bare": 1.0154678947665257, "runtime_s": 75.01862149999943, "final_max_e": 0.11397169530391693, "circular_cross_power": 0.8692512363180429, "circular_co_power": 0.1265992672231762}
+DONE

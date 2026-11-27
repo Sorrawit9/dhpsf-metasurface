@@ -1,0 +1,163 @@
+{
+  "status": "COMPLETE_SCREENING",
+  "entries": [
+    {
+      "name": "rotation_22.5",
+      "status": "TIME_SCREEN_PASSED",
+      "accepted": true,
+      "conversion": 0.9886555501798153,
+      "transmission_x": 0.9989572946213667,
+      "transmission_y": 0.9984731006626344,
+      "energy_error": 0.0007899137648961219,
+      "cross_power_difference_pp": 0.4591823356170588,
+      "cross_phase_difference_deg": 7.15717294395827,
+      "comparison": "analytic rotation",
+      "agrees_2pp_5deg": false
+    },
+    {
+      "name": "rotation_67.5",
+      "status": "TIME_SCREEN_PASSED",
+      "accepted": true,
+      "conversion": 0.9886555525002774,
+      "transmission_x": 0.99847321377794,
+      "transmission_y": 0.9989571814512205,
+      "energy_error": 0.0007900490480214906,
+      "cross_power_difference_pp": 0.4591814701152108,
+      "cross_phase_difference_deg": 7.1571746541496095,
+      "comparison": "analytic rotation",
+      "agrees_2pp_5deg": false
+    },
+    {
+      "name": "width_nm_87.5",
+      "status": "TIME_SCREEN_FAILED_AT_CAP",
+      "accepted": false,
+      "conversion": 0.9608661651823475,
+      "transmission_x": 0.9907256545174044,
+      "transmission_y": 0.9926870154306557,
+      "energy_error": 0.006869063588310853,
+      "cross_power_difference_pp": 3.1807298169036713,
+      "cross_phase_difference_deg": 37.159662551917044,
+      "comparison": "unperturbed 100x225 reference"
+    },
+    {
+      "name": "width_nm_112.5",
+      "status": "TIME_SCREEN_PASSED",
+      "accepted": true,
+      "conversion": 0.5962256271278054,
+      "transmission_x": 0.9892402185195079,
+      "transmission_y": 0.4581997711803471,
+      "energy_error": 0.0008261264054685302,
+      "cross_power_difference_pp": 39.644783622357885,
+      "cross_phase_difference_deg": 23.11483672812179,
+      "comparison": "unperturbed 100x225 reference"
+    },
+    {
+      "name": "length_nm_212.5",
+      "status": "TIME_SCREEN_FAILED_AT_CAP",
+      "accepted": false,
+      "conversion": 0.9391494563755703,
+      "transmission_x": 0.9988423070117065,
+      "transmission_y": 1.0191254394593703,
+      "energy_error": 0.03063413397318171,
+      "cross_power_difference_pp": 5.352400697581383,
+      "cross_phase_difference_deg": 17.348986210847904,
+      "comparison": "unperturbed 100x225 reference"
+    },
+    {
+      "name": "length_nm_237.5",
+      "status": "TIME_SCREEN_PASSED",
+      "accepted": true,
+      "conversion": 0.9473303110855392,
+      "transmission_x": 0.9990048757012262,
+      "transmission_y": 0.9737071514015062,
+      "energy_error": 0.00020565715751341695,
+      "cross_power_difference_pp": 4.5343152265844955,
+      "cross_phase_difference_deg": 21.121523527458606,
+      "comparison": "unperturbed 100x225 reference"
+    },
+    {
+      "name": "height_nm_987.5",
+      "status": "TIME_SCREEN_PASSED",
+      "accepted": true,
+      "conversion": 0.9916138903137023,
+      "transmission_x": 0.9986795117456161,
+      "transmission_y": 0.9974617762536225,
+      "energy_error": 0.0008121103007333597,
+      "cross_power_difference_pp": 0.10595730376818935,
+      "cross_phase_difference_deg": 2.5001627246774274,
+      "comparison": "unperturbed 100x225 reference"
+    },
+    {
+      "name": "height_nm_1012.5",
+      "status": "TIME_SCREEN_FAILED_AT_CAP",
+      "accepted": false,
+      "conversion": 0.9929859365056851,
+      "transmission_x": 0.9979165151435849,
+      "transmission_y": 0.9941096895572796,
+      "energy_error": 0.0012073963165903923,
+      "cross_power_difference_pp": 0.031247315430160683,
+      "cross_phase_difference_deg": 2.572237967339822,
+      "comparison": "unperturbed 100x225 reference"
+    },
+    {
+      "name": "index_2.15",
+      "status": "TIME_SCREEN_FAILED_AT_CAP",
+      "accepted": false,
+      "conversion": 0.9304512736887014,
+      "transmission_x": 0.9987354761585936,
+      "transmission_y": 1.0076371023170965,
+      "energy_error": 0.017940560072012834,
+      "cross_power_difference_pp": 6.222218966268278,
+      "cross_phase_difference_deg": 18.94124940174298,
+      "comparison": "unperturbed 100x225 reference"
+    },
+    {
+      "name": "index_2.25",
+      "status": "TIME_SCREEN_PASSED",
+      "accepted": true,
+      "conversion": 0.7221684179616956,
+      "transmission_x": 0.9987682164730683,
+      "transmission_y": 0.7606886069043085,
+      "energy_error": 0.0007660552989512404,
+      "cross_power_difference_pp": 27.050504538968855,
+      "cross_phase_difference_deg": 34.66179314797711,
+      "comparison": "unperturbed 100x225 reference"
+    },
+    {
+      "name": "neighbor_smooth",
+      "status": "TIME_SCREEN_PASSED",
+      "accepted": true,
+      "conversion": 0.9094126773003554,
+      "transmission_x": 0.8517405921020955,
+      "transmission_y": 0.9798245728317299,
+      "energy_error": 7.696534223033957e-05,
+      "cross_power_difference_pp": 1.0967998554045844,
+      "cross_phase_difference_deg": 5.2933183444682905,
+      "comparison": "local Jones mean",
+      "agrees_2pp_5deg": false
+    },
+    {
+      "name": "neighbor_contrast",
+      "status": "TIME_SCREEN_PASSED",
+      "accepted": true,
+      "conversion": 0.22670717311838837,
+      "transmission_x": 0.9601414972768288,
+      "transmission_y": 0.9283331586803029,
+      "energy_error": 0.0035935380266850503,
+      "cross_power_difference_pp": 21.764144707910862,
+      "cross_phase_difference_deg": 24.161184484019014,
+      "comparison": "local Jones mean",
+      "agrees_2pp_5deg": false
+    },
+    {
+      "name": "oblique_glass9.4",
+      "status": "TIME_SCREEN_PASSED",
+      "accepted": true,
+      "conversion": null,
+      "transmission_x": 0.9778745638796886,
+      "transmission_y": 0.8483403556284026,
+      "energy_error": 0.00022639524916412412
+    }
+  ],
+  "note": "Reference baseline comes from the prior dx125 rotation run; references were acquired separately. Perturbed geometry differences are sensitivities, not errors. Oblique circular conversion is not inferred."
+}
