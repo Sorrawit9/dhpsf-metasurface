@@ -91,3 +91,7 @@ Figures: `python figures/dhpsf_figures.py` from the repository root.
 
 Measure the real film n, k; repeat the whole-chip run with the 8.33 nm library; add angle-dependent
 Jones data and neighbour coupling; and calibrate the flat reference image on a real chip.
+
+## Related
+
+- [metasurface](https://github.com/Sorrawit9/metasurface): four-channel full-Stokes metasurface polarization grating at 460.7 nm (TiO₂, RCWA + COMSOL)
